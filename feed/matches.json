@@ -1,12 +1,16 @@
 {
  "meta": {
   "sample": false,
-  "generatedAt": "2026-12-14T18:01:30+02:00",
+  "generatedAt": "2026-12-14T23:38:01+02:00",
   "timezone": "Africa/Cairo",
   "source": "ESPN scoreboard (per-league) + TheSportsDB (Egyptian PL); broadcast channels: Tarkibti curated rights mapping",
   "note": "مباريات حقيقية — القنوات الناقلة حسب حقوق البث المعتادة لكل بطولة، ورقم قناة beIN الدقيق بيعلنه الناقل قبل الماتش.",
   "schema": "football-data.org-like + broadcast[] curated layer",
-  "errors": []
+  "errors": [
+   "thesportsdb egypt 2026-12-13: HTTP Error 404: Not Found",
+   "thesportsdb egypt 2026-12-14: HTTP Error 404: Not Found",
+   "thesportsdb egypt 2026-12-15: HTTP Error 404: Not Found"
+  ]
  },
  "matches": [
   {
@@ -1929,111 +1933,11 @@
    "score": "3 - 2"
   },
   {
-   "id": 2561170,
-   "dayOffset": 0,
-   "date": "2026-12-14",
-   "time": "17:00",
-   "status": "live",
-   "competition": {
-    "code": "EGY",
-    "name": "الدوري المصري"
-   },
-   "homeTeam": {
-    "name": "سموحة",
-    "nameEn": "Smouha",
-    "crest": "feed_bd32430371",
-    "crestUrl": "https://r2.thesportsdb.com/images/media/team/badge/qq4pkd1589807413.png"
-   },
-   "awayTeam": {
-    "name": "الزمالك",
-    "nameEn": "Zamalek",
-    "crest": "zamalek",
-    "crestUrl": "https://r2.thesportsdb.com/images/media/team/badge/tgekj81580930027.png"
-   },
-   "stadium": "Alexandria Stadium",
-   "broadcast": [
-    {
-     "badgeColor": "#7C3AED",
-     "channel": "ON Sport",
-     "encryptionSystem": "",
-     "free": true,
-     "frequency": 11977,
-     "polarization": "V",
-     "quality": "HD",
-     "satelliteId": "nilesat7",
-     "symbolRate": 27500
-    },
-    {
-     "badgeColor": "#7C3AED",
-     "channel": "ON Sport Max",
-     "encryptionSystem": "",
-     "free": true,
-     "frequency": 11977,
-     "polarization": "V",
-     "quality": "HD",
-     "satelliteId": "nilesat7",
-     "symbolRate": 27500
-    }
-   ],
-   "source": "thesportsdb",
-   "score": "0 - 0"
-  },
-  {
-   "id": 2561172,
-   "dayOffset": 0,
-   "date": "2026-12-14",
-   "time": "17:00",
-   "status": "live",
-   "competition": {
-    "code": "EGY",
-    "name": "الدوري المصري"
-   },
-   "homeTeam": {
-    "name": "زد",
-    "nameEn": "ZED",
-    "crest": "feed_70e519e34a",
-    "crestUrl": "https://r2.thesportsdb.com/images/media/team/badge/dfpdle1729784943.png"
-   },
-   "awayTeam": {
-    "name": "بتروجيت",
-    "nameEn": "Petrojet",
-    "crest": "feed_c15f291e49",
-    "crestUrl": "https://r2.thesportsdb.com/images/media/team/badge/gy9ge11729783347.png"
-   },
-   "stadium": "Cairo International Stadium",
-   "broadcast": [
-    {
-     "badgeColor": "#7C3AED",
-     "channel": "ON Sport",
-     "encryptionSystem": "",
-     "free": true,
-     "frequency": 11977,
-     "polarization": "V",
-     "quality": "HD",
-     "satelliteId": "nilesat7",
-     "symbolRate": 27500
-    },
-    {
-     "badgeColor": "#7C3AED",
-     "channel": "ON Sport Max",
-     "encryptionSystem": "",
-     "free": true,
-     "frequency": 11977,
-     "polarization": "V",
-     "quality": "HD",
-     "satelliteId": "nilesat7",
-     "symbolRate": 27500
-    }
-   ],
-   "source": "thesportsdb",
-   "score": "1 - 1"
-  },
-  {
    "id": 401888228,
    "dayOffset": 0,
    "date": "2026-12-14",
    "time": "19:00",
-   "status": "upcoming",
+   "status": "finished",
    "competition": {
     "code": "TUR",
     "name": "الدوري التركي"
@@ -2086,14 +1990,15 @@
      "symbolRate": 30000
     }
    ],
-   "source": "espn"
+   "source": "espn",
+   "score": "1 - 3"
   },
   {
    "id": 401875032,
    "dayOffset": 0,
    "date": "2026-12-14",
    "time": "19:30",
-   "status": "upcoming",
+   "status": "finished",
    "competition": {
     "code": "SA",
     "name": "الدوري الإيطالي"
@@ -2135,63 +2040,15 @@
      "symbolRate": 30000
     }
    ],
-   "source": "espn"
-  },
-  {
-   "id": 2561171,
-   "dayOffset": 0,
-   "date": "2026-12-14",
-   "time": "20:00",
-   "status": "upcoming",
-   "competition": {
-    "code": "EGY",
-    "name": "الدوري المصري"
-   },
-   "homeTeam": {
-    "name": "بيراميدز",
-    "nameEn": "Pyramids",
-    "crest": "pyramids",
-    "crestUrl": "https://r2.thesportsdb.com/images/media/team/badge/8liy611607352549.png"
-   },
-   "awayTeam": {
-    "name": "البنك الأهلي",
-    "nameEn": "National Bank of Egypt",
-    "crest": "feed_adafecd800",
-    "crestUrl": "https://r2.thesportsdb.com/images/media/team/badge/p0j65z1614891546.png"
-   },
-   "stadium": "30 June Stadium",
-   "broadcast": [
-    {
-     "badgeColor": "#7C3AED",
-     "channel": "ON Sport",
-     "encryptionSystem": "",
-     "free": true,
-     "frequency": 11977,
-     "polarization": "V",
-     "quality": "HD",
-     "satelliteId": "nilesat7",
-     "symbolRate": 27500
-    },
-    {
-     "badgeColor": "#7C3AED",
-     "channel": "ON Sport Max",
-     "encryptionSystem": "",
-     "free": true,
-     "frequency": 11977,
-     "polarization": "V",
-     "quality": "HD",
-     "satelliteId": "nilesat7",
-     "symbolRate": 27500
-    }
-   ],
-   "source": "thesportsdb"
+   "source": "espn",
+   "score": "3 - 0"
   },
   {
    "id": 401874783,
    "dayOffset": 0,
    "date": "2026-12-14",
    "time": "21:45",
-   "status": "upcoming",
+   "status": "live",
    "competition": {
     "code": "SA",
     "name": "الدوري الإيطالي"
@@ -2233,14 +2090,16 @@
      "symbolRate": 30000
     }
    ],
-   "source": "espn"
+   "source": "espn",
+   "score": "1 - 2",
+   "minute": "90'+5'"
   },
   {
    "id": 401882772,
    "dayOffset": 0,
    "date": "2026-12-14",
    "time": "22:00",
-   "status": "upcoming",
+   "status": "live",
    "competition": {
     "code": "PD",
     "name": "الدوري الإسباني"
@@ -2293,14 +2152,16 @@
      "symbolRate": 30000
     }
    ],
-   "source": "espn"
+   "source": "espn",
+   "score": "1 - 0",
+   "minute": "78'"
   },
   {
    "id": 401879205,
    "dayOffset": 0,
    "date": "2026-12-14",
    "time": "22:00",
-   "status": "upcoming",
+   "status": "live",
    "competition": {
     "code": "PL",
     "name": "الدوري الإنجليزي"
@@ -2375,14 +2236,16 @@
      "symbolRate": 30000
     }
    ],
-   "source": "espn"
+   "source": "espn",
+   "score": "2 - 0",
+   "minute": "78'"
   },
   {
    "id": 401885368,
    "dayOffset": 0,
    "date": "2026-12-14",
    "time": "22:15",
-   "status": "upcoming",
+   "status": "live",
    "competition": {
     "code": "POR",
     "name": "الدوري البرتغالي"
@@ -2424,7 +2287,9 @@
      "symbolRate": 27500
     }
    ],
-   "source": "espn"
+   "source": "espn",
+   "score": "2 - 2",
+   "minute": "63'"
   },
   {
    "id": 401900851,
@@ -2465,55 +2330,6 @@
    "source": "espn"
   },
   {
-   "id": 2561173,
-   "dayOffset": 1,
-   "date": "2026-12-15",
-   "time": "17:00",
-   "status": "upcoming",
-   "competition": {
-    "code": "EGY",
-    "name": "الدوري المصري"
-   },
-   "homeTeam": {
-    "name": "الجونة",
-    "nameEn": "El Gouna",
-    "crest": "feed_349755748d",
-    "crestUrl": "https://r2.thesportsdb.com/images/media/team/badge/6vdj631589807310.png"
-   },
-   "awayTeam": {
-    "name": "أبو قير للأسمدة",
-    "nameEn": "Abou Qir Fertilizers",
-    "crest": "feed_74ebcabeb7",
-    "crestUrl": "https://r2.thesportsdb.com/images/media/team/badge/i7rxde1786059556.png"
-   },
-   "stadium": "Khaled Bichara Stadium",
-   "broadcast": [
-    {
-     "badgeColor": "#7C3AED",
-     "channel": "ON Sport",
-     "encryptionSystem": "",
-     "free": true,
-     "frequency": 11977,
-     "polarization": "V",
-     "quality": "HD",
-     "satelliteId": "nilesat7",
-     "symbolRate": 27500
-    },
-    {
-     "badgeColor": "#7C3AED",
-     "channel": "ON Sport Max",
-     "encryptionSystem": "",
-     "free": true,
-     "frequency": 11977,
-     "polarization": "V",
-     "quality": "HD",
-     "satelliteId": "nilesat7",
-     "symbolRate": 27500
-    }
-   ],
-   "source": "thesportsdb"
-  },
-  {
    "id": 401900854,
    "dayOffset": 1,
    "date": "2026-12-15",
@@ -2550,104 +2366,6 @@
     }
    ],
    "source": "espn"
-  },
-  {
-   "id": 2561175,
-   "dayOffset": 1,
-   "date": "2026-12-15",
-   "time": "20:00",
-   "status": "upcoming",
-   "competition": {
-    "code": "EGY",
-    "name": "الدوري المصري"
-   },
-   "homeTeam": {
-    "name": "وادي دجلة",
-    "nameEn": "Wadi Degla",
-    "crest": "feed_fc4f55181b",
-    "crestUrl": "https://r2.thesportsdb.com/images/media/team/badge/2rchzz1589807440.png"
-   },
-   "awayTeam": {
-    "name": "سيراميكا كليوباترا",
-    "nameEn": "Ceramica Cleopatra",
-    "crest": "feed_070eae9962",
-    "crestUrl": "https://r2.thesportsdb.com/images/media/team/badge/xy4shs1751422167.png"
-   },
-   "stadium": "Petrosport Stadium",
-   "broadcast": [
-    {
-     "badgeColor": "#7C3AED",
-     "channel": "ON Sport",
-     "encryptionSystem": "",
-     "free": true,
-     "frequency": 11977,
-     "polarization": "V",
-     "quality": "HD",
-     "satelliteId": "nilesat7",
-     "symbolRate": 27500
-    },
-    {
-     "badgeColor": "#7C3AED",
-     "channel": "ON Sport Max",
-     "encryptionSystem": "",
-     "free": true,
-     "frequency": 11977,
-     "polarization": "V",
-     "quality": "HD",
-     "satelliteId": "nilesat7",
-     "symbolRate": 27500
-    }
-   ],
-   "source": "thesportsdb"
-  },
-  {
-   "id": 2561176,
-   "dayOffset": 1,
-   "date": "2026-12-15",
-   "time": "20:00",
-   "status": "upcoming",
-   "competition": {
-    "code": "EGY",
-    "name": "الدوري المصري"
-   },
-   "homeTeam": {
-    "name": "القناة",
-    "nameEn": "El Qanah",
-    "crest": "feed_78f48fef81",
-    "crestUrl": "https://r2.thesportsdb.com/images/media/team/badge/9amngv1786057661.png"
-   },
-   "awayTeam": {
-    "name": "الاتحاد السكندري",
-    "nameEn": "Al Ittihad Alexandria",
-    "crest": "ittihad_alex",
-    "crestUrl": "https://r2.thesportsdb.com/images/media/team/badge/bqnmfm1786058466.png"
-   },
-   "stadium": "Suez Stadium",
-   "broadcast": [
-    {
-     "badgeColor": "#7C3AED",
-     "channel": "ON Sport",
-     "encryptionSystem": "",
-     "free": true,
-     "frequency": 11977,
-     "polarization": "V",
-     "quality": "HD",
-     "satelliteId": "nilesat7",
-     "symbolRate": 27500
-    },
-    {
-     "badgeColor": "#7C3AED",
-     "channel": "ON Sport Max",
-     "encryptionSystem": "",
-     "free": true,
-     "frequency": 11977,
-     "polarization": "V",
-     "quality": "HD",
-     "satelliteId": "nilesat7",
-     "symbolRate": 27500
-    }
-   ],
-   "source": "thesportsdb"
   },
   {
    "id": 401938086,
