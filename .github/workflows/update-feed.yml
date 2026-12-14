@@ -1,1 +1,26 @@
-
+name: Regenerate match feed
+on:
+  schedule:
+    - cron: "*/30 8-23 * * *"
+  workflow_dispatch: {}
+permissions:
+  contents: write
+jobs:
+  feed:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Generate feed
+        env:
+          THESPORTSDB_KEY: ${{ secrets.THESPORTSDB_KEY }}
+        run: python3 tools/feed/generate_feed.py --out feed/matches.json
+      - name: Commit if changed
+        run: |
+          git config user.name "tarkibti-feed-bot"
+          git config user.email "actions@github.com"
+          git add feed/matches.json
+          git diff --cached --quiet || git commit -m "feed: $(date -u +%FT%TZ)"
+          git push
