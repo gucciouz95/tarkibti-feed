@@ -1,0 +1,239 @@
+{
+ "_note": "Curated broadcast-rights mapping (league code -> channels per satellite). Frequencies verified 2026-12-14 against LyngSat/KingOfSat/SatBeams public listings (see channels.json meta + README v1.0). Exact per-match beIN channel numbering is assigned by the broadcaster close to kick-off, so beIN entries are labelled generically. SSC closed in 2026; Saudi league FTA home is Thmanyah. No BISS/sharing/IPTV ever.",
+ "channels": {
+  "abu_dhabi_premium": {
+   "badgeColor": "#0B6E4F",
+   "channel": "Abu Dhabi Sports",
+   "encryptionSystem": "Irdeto",
+   "free": false,
+   "frequency": 11411,
+   "polarization": "H",
+   "quality": "HD",
+   "satelliteId": "nilesat7",
+   "symbolRate": 30000
+  },
+  "arena_1": {
+   "badgeColor": "#0EA5E9",
+   "channel": "Arena Sport 1",
+   "encryptionSystem": "Conax",
+   "free": false,
+   "frequency": 11366,
+   "polarization": "V",
+   "quality": "HD",
+   "satelliteId": "eutelsat16",
+   "symbolRate": 30000
+  },
+  "bein_badr": {
+   "badgeColor": "#5C2D91",
+   "channel": "beIN Sports",
+   "encryptionSystem": "Irdeto",
+   "free": false,
+   "frequency": 10810,
+   "polarization": "H",
+   "quality": "HD",
+   "satelliteId": "badr26",
+   "symbolRate": 27500
+  },
+  "bein_nile": {
+   "badgeColor": "#5C2D91",
+   "channel": "beIN Sports",
+   "encryptionSystem": "Irdeto",
+   "free": false,
+   "frequency": 11013,
+   "polarization": "H",
+   "quality": "HD",
+   "satelliteId": "nilesat7",
+   "symbolRate": 27500
+  },
+  "irib_varzesh": {
+   "badgeColor": "#239F40",
+   "channel": "IRIB Varzesh",
+   "encryptionSystem": "",
+   "free": true,
+   "frequency": 11564,
+   "polarization": "H",
+   "quality": "HD",
+   "satelliteId": "eutelsat21",
+   "symbolRate": 4000
+  },
+  "on_time_1": {
+   "badgeColor": "#7C3AED",
+   "channel": "ON Sport",
+   "encryptionSystem": "",
+   "free": true,
+   "frequency": 11977,
+   "polarization": "V",
+   "quality": "HD",
+   "satelliteId": "nilesat7",
+   "symbolRate": 27500
+  },
+  "on_time_2": {
+   "badgeColor": "#7C3AED",
+   "channel": "ON Sport Max",
+   "encryptionSystem": "",
+   "free": true,
+   "frequency": 11977,
+   "polarization": "V",
+   "quality": "HD",
+   "satelliteId": "nilesat7",
+   "symbolRate": 27500
+  },
+  "polsat_sport": {
+   "badgeColor": "#0057B8",
+   "channel": "Polsat Sport",
+   "encryptionSystem": "Nagra",
+   "free": false,
+   "frequency": 12265,
+   "polarization": "V",
+   "quality": "HD",
+   "satelliteId": "hotbird13",
+   "symbolRate": 27500
+  },
+  "sport_1_amos": {
+   "badgeColor": "#F26522",
+   "channel": "Sport 1",
+   "encryptionSystem": "Conax",
+   "free": false,
+   "frequency": 10972,
+   "polarization": "V",
+   "quality": "HD",
+   "satelliteId": "amos4",
+   "symbolRate": 30000
+  },
+  "sport_5_amos": {
+   "badgeColor": "#F26522",
+   "channel": "Sport 5",
+   "encryptionSystem": "Conax",
+   "free": false,
+   "frequency": 11030,
+   "polarization": "V",
+   "quality": "HD",
+   "satelliteId": "amos4",
+   "symbolRate": 27500
+  },
+  "thmanyah": {
+   "badgeColor": "#00A651",
+   "channel": "ثمانية Thmanyah",
+   "encryptionSystem": "",
+   "free": true,
+   "frequency": 11919,
+   "polarization": "H",
+   "quality": "HD",
+   "satelliteId": "badr26",
+   "symbolRate": 27500
+  },
+  "trt_1": {
+   "badgeColor": "#E30A17",
+   "channel": "TRT 1",
+   "encryptionSystem": "",
+   "free": true,
+   "frequency": 11054,
+   "polarization": "V",
+   "quality": "HD",
+   "satelliteId": "turksat42",
+   "symbolRate": 30000
+  },
+  "trt_spor": {
+   "badgeColor": "#E30A17",
+   "channel": "TRT Spor",
+   "encryptionSystem": "",
+   "free": true,
+   "frequency": 11054,
+   "polarization": "V",
+   "quality": "HD",
+   "satelliteId": "turksat42",
+   "symbolRate": 30000
+  }
+ },
+ "leagues": {
+  "BL": [
+   "bein_nile",
+   "bein_badr",
+   "arena_1"
+  ],
+  "CAF_CC": [
+   "bein_nile",
+   "bein_badr"
+  ],
+  "CAF_CL": [
+   "bein_nile",
+   "bein_badr"
+  ],
+  "CDF": [
+   "bein_nile",
+   "bein_badr"
+  ],
+  "CDR": [
+   "bein_nile",
+   "bein_badr"
+  ],
+  "CIT": [
+   "abu_dhabi_premium"
+  ],
+  "CL": [
+   "bein_nile",
+   "bein_badr",
+   "trt_1",
+   "irib_varzesh",
+   "sport_5_amos"
+  ],
+  "DFB": [
+   "bein_nile",
+   "bein_badr"
+  ],
+  "ECL": [
+   "bein_nile",
+   "bein_badr"
+  ],
+  "EGY": [
+   "on_time_1",
+   "on_time_2"
+  ],
+  "EL": [
+   "bein_nile",
+   "bein_badr",
+   "trt_spor"
+  ],
+  "FAC": [
+   "bein_nile",
+   "bein_badr"
+  ],
+  "FL1": [
+   "bein_nile",
+   "bein_badr",
+   "arena_1"
+  ],
+  "KSA": [
+   "thmanyah"
+  ],
+  "NED": [
+   "bein_nile",
+   "bein_badr"
+  ],
+  "PD": [
+   "bein_nile",
+   "bein_badr",
+   "arena_1"
+  ],
+  "PL": [
+   "bein_nile",
+   "bein_badr",
+   "irib_varzesh",
+   "polsat_sport",
+   "sport_1_amos"
+  ],
+  "POR": [
+   "bein_nile",
+   "bein_badr"
+  ],
+  "SA": [
+   "abu_dhabi_premium",
+   "arena_1"
+  ],
+  "TUR": [
+   "bein_nile",
+   "bein_badr",
+   "trt_spor"
+  ]
+ }
+}
