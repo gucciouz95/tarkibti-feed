@@ -1,376 +1,21 @@
 {
  "meta": {
   "sample": false,
-  "generatedAt": "2026-12-15T23:02:55+02:00",
+  "generatedAt": "2026-12-16T00:45:34+02:00",
   "timezone": "Africa/Cairo",
   "source": "ESPN scoreboard (per-league) + TheSportsDB (Egyptian PL); broadcast channels: Tarkibti curated rights mapping",
   "note": "مباريات حقيقية — القنوات الناقلة حسب حقوق البث المعتادة لكل بطولة، ورقم قناة beIN الدقيق بيعلنه الناقل قبل الماتش.",
   "schema": "football-data.org-like + broadcast[] curated layer",
   "errors": [
-   "thesportsdb egypt 2026-12-14: HTTP Error 404: Not Found",
    "thesportsdb egypt 2026-12-15: HTTP Error 404: Not Found",
-   "thesportsdb egypt 2026-12-16: HTTP Error 404: Not Found"
+   "thesportsdb egypt 2026-12-16: HTTP Error 404: Not Found",
+   "thesportsdb egypt 2026-12-17: HTTP Error 404: Not Found"
   ]
  },
  "matches": [
   {
-   "id": 401888228,
-   "dayOffset": -1,
-   "date": "2026-12-14",
-   "time": "19:00",
-   "status": "finished",
-   "competition": {
-    "code": "TUR",
-    "name": "الدوري التركي"
-   },
-   "homeTeam": {
-    "name": "غازي عنتاب",
-    "nameEn": "Gaziantep FK",
-    "crest": "feed_69be16d751",
-    "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/20070.png"
-   },
-   "awayTeam": {
-    "name": "بشكتاش",
-    "nameEn": "Besiktas",
-    "crest": "feed_97518921fe",
-    "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/1895.png"
-   },
-   "stadium": "Gaziantep Stadium",
-   "broadcast": [
-    {
-     "badgeColor": "#5C2D91",
-     "channel": "beIN Sports",
-     "encryptionSystem": "Irdeto",
-     "free": false,
-     "frequency": 11013,
-     "polarization": "H",
-     "quality": "HD",
-     "satelliteId": "nilesat7",
-     "symbolRate": 27500
-    },
-    {
-     "badgeColor": "#5C2D91",
-     "channel": "beIN Sports",
-     "encryptionSystem": "Irdeto",
-     "free": false,
-     "frequency": 10810,
-     "polarization": "H",
-     "quality": "HD",
-     "satelliteId": "badr26",
-     "symbolRate": 27500
-    },
-    {
-     "badgeColor": "#E30A17",
-     "channel": "TRT Spor",
-     "encryptionSystem": "",
-     "free": true,
-     "frequency": 11054,
-     "polarization": "V",
-     "quality": "HD",
-     "satelliteId": "turksat42",
-     "symbolRate": 30000
-    }
-   ],
-   "source": "espn",
-   "score": "1 - 3"
-  },
-  {
-   "id": 401875032,
-   "dayOffset": -1,
-   "date": "2026-12-14",
-   "time": "19:30",
-   "status": "finished",
-   "competition": {
-    "code": "SA",
-    "name": "الدوري الإيطالي"
-   },
-   "homeTeam": {
-    "name": "أتالانتا",
-    "nameEn": "Atalanta",
-    "crest": "feed_e341c0b208",
-    "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/105.png"
-   },
-   "awayTeam": {
-    "name": "جنوى",
-    "nameEn": "Genoa",
-    "crest": "feed_5e59a42459",
-    "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/3263.png"
-   },
-   "stadium": "New Balance Arena",
-   "broadcast": [
-    {
-     "badgeColor": "#0B6E4F",
-     "channel": "Abu Dhabi Sports",
-     "encryptionSystem": "Irdeto",
-     "free": false,
-     "frequency": 11411,
-     "polarization": "H",
-     "quality": "HD",
-     "satelliteId": "nilesat7",
-     "symbolRate": 30000
-    },
-    {
-     "badgeColor": "#0EA5E9",
-     "channel": "Arena Sport 1",
-     "encryptionSystem": "Conax",
-     "free": false,
-     "frequency": 11366,
-     "polarization": "V",
-     "quality": "HD",
-     "satelliteId": "eutelsat16",
-     "symbolRate": 30000
-    }
-   ],
-   "source": "espn",
-   "score": "3 - 0"
-  },
-  {
-   "id": 401874783,
-   "dayOffset": -1,
-   "date": "2026-12-14",
-   "time": "21:45",
-   "status": "finished",
-   "competition": {
-    "code": "SA",
-    "name": "الدوري الإيطالي"
-   },
-   "homeTeam": {
-    "name": "يوفنتوس",
-    "nameEn": "Juventus",
-    "crest": "juventus",
-    "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/111.png"
-   },
-   "awayTeam": {
-    "name": "مونزا",
-    "nameEn": "Monza",
-    "crest": "feed_f99eb1abb2",
-    "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/4007.png"
-   },
-   "stadium": "Allianz Stadium",
-   "broadcast": [
-    {
-     "badgeColor": "#0B6E4F",
-     "channel": "Abu Dhabi Sports",
-     "encryptionSystem": "Irdeto",
-     "free": false,
-     "frequency": 11411,
-     "polarization": "H",
-     "quality": "HD",
-     "satelliteId": "nilesat7",
-     "symbolRate": 30000
-    },
-    {
-     "badgeColor": "#0EA5E9",
-     "channel": "Arena Sport 1",
-     "encryptionSystem": "Conax",
-     "free": false,
-     "frequency": 11366,
-     "polarization": "V",
-     "quality": "HD",
-     "satelliteId": "eutelsat16",
-     "symbolRate": 30000
-    }
-   ],
-   "source": "espn",
-   "score": "1 - 2"
-  },
-  {
-   "id": 401882772,
-   "dayOffset": -1,
-   "date": "2026-12-14",
-   "time": "22:00",
-   "status": "finished",
-   "competition": {
-    "code": "PD",
-    "name": "الدوري الإسباني"
-   },
-   "homeTeam": {
-    "name": "إسبانيول",
-    "nameEn": "Espanyol",
-    "crest": "feed_d069e7f8b5",
-    "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/88.png"
-   },
-   "awayTeam": {
-    "name": "سيلتا فيجو",
-    "nameEn": "Celta Vigo",
-    "crest": "feed_720795a0f3",
-    "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/85.png"
-   },
-   "stadium": "RCDE Stadium",
-   "broadcast": [
-    {
-     "badgeColor": "#5C2D91",
-     "channel": "beIN Sports",
-     "encryptionSystem": "Irdeto",
-     "free": false,
-     "frequency": 11013,
-     "polarization": "H",
-     "quality": "HD",
-     "satelliteId": "nilesat7",
-     "symbolRate": 27500
-    },
-    {
-     "badgeColor": "#5C2D91",
-     "channel": "beIN Sports",
-     "encryptionSystem": "Irdeto",
-     "free": false,
-     "frequency": 10810,
-     "polarization": "H",
-     "quality": "HD",
-     "satelliteId": "badr26",
-     "symbolRate": 27500
-    },
-    {
-     "badgeColor": "#0EA5E9",
-     "channel": "Arena Sport 1",
-     "encryptionSystem": "Conax",
-     "free": false,
-     "frequency": 11366,
-     "polarization": "V",
-     "quality": "HD",
-     "satelliteId": "eutelsat16",
-     "symbolRate": 30000
-    }
-   ],
-   "source": "espn",
-   "score": "1 - 1"
-  },
-  {
-   "id": 401879205,
-   "dayOffset": -1,
-   "date": "2026-12-14",
-   "time": "22:00",
-   "status": "finished",
-   "competition": {
-    "code": "PL",
-    "name": "الدوري الإنجليزي"
-   },
-   "homeTeam": {
-    "name": "هال سيتي",
-    "nameEn": "Hull City",
-    "crest": "feed_1ff8487117",
-    "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/306.png"
-   },
-   "awayTeam": {
-    "name": "توتنهام",
-    "nameEn": "Tottenham Hotspur",
-    "crest": "feed_97b4fdb3df",
-    "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/367.png"
-   },
-   "stadium": "The MKM Stadium",
-   "broadcast": [
-    {
-     "badgeColor": "#5C2D91",
-     "channel": "beIN Sports",
-     "encryptionSystem": "Irdeto",
-     "free": false,
-     "frequency": 11013,
-     "polarization": "H",
-     "quality": "HD",
-     "satelliteId": "nilesat7",
-     "symbolRate": 27500
-    },
-    {
-     "badgeColor": "#5C2D91",
-     "channel": "beIN Sports",
-     "encryptionSystem": "Irdeto",
-     "free": false,
-     "frequency": 10810,
-     "polarization": "H",
-     "quality": "HD",
-     "satelliteId": "badr26",
-     "symbolRate": 27500
-    },
-    {
-     "badgeColor": "#239F40",
-     "channel": "IRIB Varzesh",
-     "encryptionSystem": "",
-     "free": true,
-     "frequency": 11564,
-     "polarization": "H",
-     "quality": "HD",
-     "satelliteId": "eutelsat21",
-     "symbolRate": 4000
-    },
-    {
-     "badgeColor": "#0057B8",
-     "channel": "Polsat Sport",
-     "encryptionSystem": "Nagra",
-     "free": false,
-     "frequency": 12265,
-     "polarization": "V",
-     "quality": "HD",
-     "satelliteId": "hotbird13",
-     "symbolRate": 27500
-    },
-    {
-     "badgeColor": "#F26522",
-     "channel": "Sport 1",
-     "encryptionSystem": "Conax",
-     "free": false,
-     "frequency": 10972,
-     "polarization": "V",
-     "quality": "HD",
-     "satelliteId": "amos4",
-     "symbolRate": 30000
-    }
-   ],
-   "source": "espn",
-   "score": "2 - 0"
-  },
-  {
-   "id": 401885368,
-   "dayOffset": -1,
-   "date": "2026-12-14",
-   "time": "22:15",
-   "status": "finished",
-   "competition": {
-    "code": "POR",
-    "name": "الدوري البرتغالي"
-   },
-   "homeTeam": {
-    "name": "بنفيكا",
-    "nameEn": "Benfica",
-    "crest": "feed_e4bbc3bef6",
-    "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/1929.png"
-   },
-   "awayTeam": {
-    "name": "براجا",
-    "nameEn": "Braga",
-    "crest": "feed_7153e01852",
-    "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/2994.png"
-   },
-   "stadium": "Estádio da Luz",
-   "broadcast": [
-    {
-     "badgeColor": "#5C2D91",
-     "channel": "beIN Sports",
-     "encryptionSystem": "Irdeto",
-     "free": false,
-     "frequency": 11013,
-     "polarization": "H",
-     "quality": "HD",
-     "satelliteId": "nilesat7",
-     "symbolRate": 27500
-    },
-    {
-     "badgeColor": "#5C2D91",
-     "channel": "beIN Sports",
-     "encryptionSystem": "Irdeto",
-     "free": false,
-     "frequency": 10810,
-     "polarization": "H",
-     "quality": "HD",
-     "satelliteId": "badr26",
-     "symbolRate": 27500
-    }
-   ],
-   "source": "espn",
-   "score": "3 - 2"
-  },
-  {
    "id": 401900851,
-   "dayOffset": 0,
+   "dayOffset": -1,
    "date": "2026-12-15",
    "time": "16:50",
    "status": "finished",
@@ -409,7 +54,7 @@
   },
   {
    "id": 401900854,
-   "dayOffset": 0,
+   "dayOffset": -1,
    "date": "2026-12-15",
    "time": "19:00",
    "status": "finished",
@@ -448,7 +93,7 @@
   },
   {
    "id": 401938086,
-   "dayOffset": 0,
+   "dayOffset": -1,
    "date": "2026-12-15",
    "time": "20:00",
    "status": "finished",
@@ -497,7 +142,7 @@
   },
   {
    "id": 401938071,
-   "dayOffset": 0,
+   "dayOffset": -1,
    "date": "2026-12-15",
    "time": "20:00",
    "status": "finished",
@@ -546,10 +191,10 @@
   },
   {
    "id": 401912258,
-   "dayOffset": 0,
+   "dayOffset": -1,
    "date": "2026-12-15",
    "time": "22:00",
-   "status": "live",
+   "status": "finished",
    "competition": {
     "code": "CIT",
     "name": "كأس إيطاليا"
@@ -581,15 +226,14 @@
     }
    ],
    "source": "espn",
-   "score": "1 - 0",
-   "minute": "45'+2'"
+   "score": "1 - 1"
   },
   {
    "id": 401938087,
-   "dayOffset": 0,
+   "dayOffset": -1,
    "date": "2026-12-15",
    "time": "22:00",
-   "status": "live",
+   "status": "finished",
    "competition": {
     "code": "CDR",
     "name": "كأس ملك إسبانيا"
@@ -631,12 +275,11 @@
     }
    ],
    "source": "espn",
-   "score": "0 - 1",
-   "minute": "47'"
+   "score": "1 - 1"
   },
   {
    "id": 401938072,
-   "dayOffset": 0,
+   "dayOffset": -1,
    "date": "2026-12-15",
    "time": "22:00",
    "status": "live",
@@ -682,15 +325,15 @@
     }
    ],
    "source": "espn",
-   "score": "0 - 1",
-   "minute": "45'+4'"
+   "score": "1 - 1",
+   "minute": "120'"
   },
   {
    "id": 401938080,
-   "dayOffset": 0,
+   "dayOffset": -1,
    "date": "2026-12-15",
    "time": "22:00",
-   "status": "live",
+   "status": "finished",
    "competition": {
     "code": "CDR",
     "name": "كأس ملك إسبانيا"
@@ -733,12 +376,11 @@
     }
    ],
    "source": "espn",
-   "score": "0 - 3",
-   "minute": "45'+4'"
+   "score": "0 - 3"
   },
   {
    "id": 401900853,
-   "dayOffset": 1,
+   "dayOffset": 0,
    "date": "2026-12-16",
    "time": "16:30",
    "status": "upcoming",
@@ -776,7 +418,7 @@
   },
   {
    "id": 401900847,
-   "dayOffset": 1,
+   "dayOffset": 0,
    "date": "2026-12-16",
    "time": "16:45",
    "status": "upcoming",
@@ -814,7 +456,7 @@
   },
   {
    "id": 401900852,
-   "dayOffset": 1,
+   "dayOffset": 0,
    "date": "2026-12-16",
    "time": "18:00",
    "status": "upcoming",
@@ -852,7 +494,7 @@
   },
   {
    "id": 401938088,
-   "dayOffset": 1,
+   "dayOffset": 0,
    "date": "2026-12-16",
    "time": "20:00",
    "status": "upcoming",
@@ -901,7 +543,7 @@
   },
   {
    "id": 401938085,
-   "dayOffset": 1,
+   "dayOffset": 0,
    "date": "2026-12-16",
    "time": "20:00",
    "status": "upcoming",
@@ -950,7 +592,7 @@
   },
   {
    "id": 401938082,
-   "dayOffset": 1,
+   "dayOffset": 0,
    "date": "2026-12-16",
    "time": "20:00",
    "status": "upcoming",
@@ -998,7 +640,7 @@
   },
   {
    "id": 401912251,
-   "dayOffset": 1,
+   "dayOffset": 0,
    "date": "2026-12-16",
    "time": "22:00",
    "status": "upcoming",
@@ -1036,7 +678,7 @@
   },
   {
    "id": 401938081,
-   "dayOffset": 1,
+   "dayOffset": 0,
    "date": "2026-12-16",
    "time": "22:00",
    "status": "upcoming",
@@ -1084,7 +726,7 @@
   },
   {
    "id": 401938084,
-   "dayOffset": 1,
+   "dayOffset": 0,
    "date": "2026-12-16",
    "time": "22:00",
    "status": "upcoming",
@@ -1133,7 +775,7 @@
   },
   {
    "id": 401938067,
-   "dayOffset": 1,
+   "dayOffset": 0,
    "date": "2026-12-16",
    "time": "22:00",
    "status": "upcoming",
@@ -1182,7 +824,7 @@
   },
   {
    "id": 401938069,
-   "dayOffset": 1,
+   "dayOffset": 0,
    "date": "2026-12-16",
    "time": "22:00",
    "status": "upcoming",
@@ -1202,6 +844,1159 @@
     "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/94.png"
    },
    "stadium": "Narcís Sala",
+   "broadcast": [
+    {
+     "badgeColor": "#5C2D91",
+     "channel": "beIN Sports",
+     "encryptionSystem": "Irdeto",
+     "free": false,
+     "frequency": 11013,
+     "polarization": "H",
+     "quality": "HD",
+     "satelliteId": "nilesat7",
+     "symbolRate": 27500
+    },
+    {
+     "badgeColor": "#5C2D91",
+     "channel": "beIN Sports",
+     "encryptionSystem": "Irdeto",
+     "free": false,
+     "frequency": 10810,
+     "polarization": "H",
+     "quality": "HD",
+     "satelliteId": "badr26",
+     "symbolRate": 27500
+    }
+   ],
+   "source": "espn"
+  },
+  {
+   "id": 401900848,
+   "dayOffset": 1,
+   "date": "2026-12-17",
+   "time": "16:45",
+   "status": "upcoming",
+   "competition": {
+    "code": "KSA",
+    "name": "الدوري السعودي"
+   },
+   "homeTeam": {
+    "name": "Al Riyadh",
+    "nameEn": "Al Riyadh",
+    "crest": "",
+    "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/21965.png"
+   },
+   "awayTeam": {
+    "name": "الاتحاد السعودي",
+    "nameEn": "Al Ittihad",
+    "crest": "",
+    "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/2276.png"
+   },
+   "stadium": "Prince Faisal bin Fahd Stadium",
+   "broadcast": [
+    {
+     "badgeColor": "#00A651",
+     "channel": "ثمانية Thmanyah",
+     "encryptionSystem": "",
+     "free": true,
+     "frequency": 11919,
+     "polarization": "H",
+     "quality": "HD",
+     "satelliteId": "badr26",
+     "symbolRate": 27500
+    }
+   ],
+   "source": "espn"
+  },
+  {
+   "id": 401900850,
+   "dayOffset": 1,
+   "date": "2026-12-17",
+   "time": "18:00",
+   "status": "upcoming",
+   "competition": {
+    "code": "KSA",
+    "name": "الدوري السعودي"
+   },
+   "homeTeam": {
+    "name": "الهلال",
+    "nameEn": "Al Hilal",
+    "crest": "",
+    "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/929.png"
+   },
+   "awayTeam": {
+    "name": "Abha",
+    "nameEn": "Abha",
+    "crest": "",
+    "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/21833.png"
+   },
+   "stadium": "Kingdom Arena",
+   "broadcast": [
+    {
+     "badgeColor": "#00A651",
+     "channel": "ثمانية Thmanyah",
+     "encryptionSystem": "",
+     "free": true,
+     "frequency": 11919,
+     "polarization": "H",
+     "quality": "HD",
+     "satelliteId": "badr26",
+     "symbolRate": 27500
+    }
+   ],
+   "source": "espn"
+  },
+  {
+   "id": 401938068,
+   "dayOffset": 1,
+   "date": "2026-12-17",
+   "time": "20:00",
+   "status": "upcoming",
+   "competition": {
+    "code": "CDR",
+    "name": "كأس ملك إسبانيا"
+   },
+   "homeTeam": {
+    "name": "Cádiz",
+    "nameEn": "Cádiz",
+    "crest": "",
+    "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/3842.png"
+   },
+   "awayTeam": {
+    "name": "Sporting Gijón",
+    "nameEn": "Sporting Gijón",
+    "crest": "",
+    "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/3788.png"
+   },
+   "stadium": "Nuevo Mirandilla",
+   "broadcast": [
+    {
+     "badgeColor": "#5C2D91",
+     "channel": "beIN Sports",
+     "encryptionSystem": "Irdeto",
+     "free": false,
+     "frequency": 11013,
+     "polarization": "H",
+     "quality": "HD",
+     "satelliteId": "nilesat7",
+     "symbolRate": 27500
+    },
+    {
+     "badgeColor": "#5C2D91",
+     "channel": "beIN Sports",
+     "encryptionSystem": "Irdeto",
+     "free": false,
+     "frequency": 10810,
+     "polarization": "H",
+     "quality": "HD",
+     "satelliteId": "badr26",
+     "symbolRate": 27500
+    }
+   ],
+   "source": "espn"
+  },
+  {
+   "id": 401938073,
+   "dayOffset": 1,
+   "date": "2026-12-17",
+   "time": "20:00",
+   "status": "upcoming",
+   "competition": {
+    "code": "CDR",
+    "name": "كأس ملك إسبانيا"
+   },
+   "homeTeam": {
+    "name": "FC Andorra",
+    "nameEn": "FC Andorra",
+    "crest": "",
+    "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/20179.png"
+   },
+   "awayTeam": {
+    "name": "Tenerife",
+    "nameEn": "Tenerife",
+    "crest": "",
+    "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/245.png"
+   },
+   "stadium": "Estadi Nacional d'Andorra",
+   "broadcast": [
+    {
+     "badgeColor": "#5C2D91",
+     "channel": "beIN Sports",
+     "encryptionSystem": "Irdeto",
+     "free": false,
+     "frequency": 11013,
+     "polarization": "H",
+     "quality": "HD",
+     "satelliteId": "nilesat7",
+     "symbolRate": 27500
+    },
+    {
+     "badgeColor": "#5C2D91",
+     "channel": "beIN Sports",
+     "encryptionSystem": "Irdeto",
+     "free": false,
+     "frequency": 10810,
+     "polarization": "H",
+     "quality": "HD",
+     "satelliteId": "badr26",
+     "symbolRate": 27500
+    }
+   ],
+   "source": "espn"
+  },
+  {
+   "id": 401915731,
+   "dayOffset": 1,
+   "date": "2026-12-17",
+   "time": "22:00",
+   "status": "upcoming",
+   "competition": {
+    "code": "ECL",
+    "name": "دوري المؤتمر الأوروبي"
+   },
+   "homeTeam": {
+    "name": "أياكس",
+    "nameEn": "Ajax Amsterdam",
+    "crest": "feed_2d10bd9d88",
+    "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/139.png"
+   },
+   "awayTeam": {
+    "name": "خيتافي",
+    "nameEn": "Getafe",
+    "crest": "feed_7273a8875a",
+    "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/2922.png"
+   },
+   "stadium": "Johan Cruijff Arena",
+   "broadcast": [
+    {
+     "badgeColor": "#5C2D91",
+     "channel": "beIN Sports",
+     "encryptionSystem": "Irdeto",
+     "free": false,
+     "frequency": 11013,
+     "polarization": "H",
+     "quality": "HD",
+     "satelliteId": "nilesat7",
+     "symbolRate": 27500
+    },
+    {
+     "badgeColor": "#5C2D91",
+     "channel": "beIN Sports",
+     "encryptionSystem": "Irdeto",
+     "free": false,
+     "frequency": 10810,
+     "polarization": "H",
+     "quality": "HD",
+     "satelliteId": "badr26",
+     "symbolRate": 27500
+    }
+   ],
+   "source": "espn"
+  },
+  {
+   "id": 401915627,
+   "dayOffset": 1,
+   "date": "2026-12-17",
+   "time": "22:00",
+   "status": "upcoming",
+   "competition": {
+    "code": "ECL",
+    "name": "دوري المؤتمر الأوروبي"
+   },
+   "homeTeam": {
+    "name": "موناكو",
+    "nameEn": "AS Monaco",
+    "crest": "feed_d2c242b776",
+    "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/174.png"
+   },
+   "awayTeam": {
+    "name": "Lincoln Red Imps",
+    "nameEn": "Lincoln Red Imps",
+    "crest": "",
+    "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/17856.png"
+   },
+   "stadium": "Stade Louis II",
+   "broadcast": [
+    {
+     "badgeColor": "#5C2D91",
+     "channel": "beIN Sports",
+     "encryptionSystem": "Irdeto",
+     "free": false,
+     "frequency": 11013,
+     "polarization": "H",
+     "quality": "HD",
+     "satelliteId": "nilesat7",
+     "symbolRate": 27500
+    },
+    {
+     "badgeColor": "#5C2D91",
+     "channel": "beIN Sports",
+     "encryptionSystem": "Irdeto",
+     "free": false,
+     "frequency": 10810,
+     "polarization": "H",
+     "quality": "HD",
+     "satelliteId": "badr26",
+     "symbolRate": 27500
+    }
+   ],
+   "source": "espn"
+  },
+  {
+   "id": 401915626,
+   "dayOffset": 1,
+   "date": "2026-12-17",
+   "time": "22:00",
+   "status": "upcoming",
+   "competition": {
+    "code": "ECL",
+    "name": "دوري المؤتمر الأوروبي"
+   },
+   "homeTeam": {
+    "name": "أتالانتا",
+    "nameEn": "Atalanta",
+    "crest": "feed_e341c0b208",
+    "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/105.png"
+   },
+   "awayTeam": {
+    "name": "Mjällby AIF",
+    "nameEn": "Mjällby AIF",
+    "crest": "",
+    "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/20301.png"
+   },
+   "stadium": "New Balance Arena",
+   "broadcast": [
+    {
+     "badgeColor": "#5C2D91",
+     "channel": "beIN Sports",
+     "encryptionSystem": "Irdeto",
+     "free": false,
+     "frequency": 11013,
+     "polarization": "H",
+     "quality": "HD",
+     "satelliteId": "nilesat7",
+     "symbolRate": 27500
+    },
+    {
+     "badgeColor": "#5C2D91",
+     "channel": "beIN Sports",
+     "encryptionSystem": "Irdeto",
+     "free": false,
+     "frequency": 10810,
+     "polarization": "H",
+     "quality": "HD",
+     "satelliteId": "badr26",
+     "symbolRate": 27500
+    }
+   ],
+   "source": "espn"
+  },
+  {
+   "id": 401915623,
+   "dayOffset": 1,
+   "date": "2026-12-17",
+   "time": "22:00",
+   "status": "upcoming",
+   "competition": {
+    "code": "ECL",
+    "name": "دوري المؤتمر الأوروبي"
+   },
+   "homeTeam": {
+    "name": "Borac Banja Luka",
+    "nameEn": "Borac Banja Luka",
+    "crest": "",
+    "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/20710.png"
+   },
+   "awayTeam": {
+    "name": "Riga FC",
+    "nameEn": "Riga FC",
+    "crest": "",
+    "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/19246.png"
+   },
+   "stadium": "Gradski Stadion Banja Luka",
+   "broadcast": [
+    {
+     "badgeColor": "#5C2D91",
+     "channel": "beIN Sports",
+     "encryptionSystem": "Irdeto",
+     "free": false,
+     "frequency": 11013,
+     "polarization": "H",
+     "quality": "HD",
+     "satelliteId": "nilesat7",
+     "symbolRate": 27500
+    },
+    {
+     "badgeColor": "#5C2D91",
+     "channel": "beIN Sports",
+     "encryptionSystem": "Irdeto",
+     "free": false,
+     "frequency": 10810,
+     "polarization": "H",
+     "quality": "HD",
+     "satelliteId": "badr26",
+     "symbolRate": 27500
+    }
+   ],
+   "source": "espn"
+  },
+  {
+   "id": 401915614,
+   "dayOffset": 1,
+   "date": "2026-12-17",
+   "time": "22:00",
+   "status": "upcoming",
+   "competition": {
+    "code": "ECL",
+    "name": "دوري المؤتمر الأوروبي"
+   },
+   "homeTeam": {
+    "name": "براجا",
+    "nameEn": "Braga",
+    "crest": "feed_7153e01852",
+    "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/2994.png"
+   },
+   "awayTeam": {
+    "name": "Egnatia",
+    "nameEn": "Egnatia",
+    "crest": "",
+    "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/21943.png"
+   },
+   "stadium": "Estádio Municipal de Braga",
+   "broadcast": [
+    {
+     "badgeColor": "#5C2D91",
+     "channel": "beIN Sports",
+     "encryptionSystem": "Irdeto",
+     "free": false,
+     "frequency": 11013,
+     "polarization": "H",
+     "quality": "HD",
+     "satelliteId": "nilesat7",
+     "symbolRate": 27500
+    },
+    {
+     "badgeColor": "#5C2D91",
+     "channel": "beIN Sports",
+     "encryptionSystem": "Irdeto",
+     "free": false,
+     "frequency": 10810,
+     "polarization": "H",
+     "quality": "HD",
+     "satelliteId": "badr26",
+     "symbolRate": 27500
+    }
+   ],
+   "source": "espn"
+  },
+  {
+   "id": 401915615,
+   "dayOffset": 1,
+   "date": "2026-12-17",
+   "time": "22:00",
+   "status": "upcoming",
+   "competition": {
+    "code": "ECL",
+    "name": "دوري المؤتمر الأوروبي"
+   },
+   "homeTeam": {
+    "name": "CSKA Sofia",
+    "nameEn": "CSKA Sofia",
+    "crest": "",
+    "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/10834.png"
+   },
+   "awayTeam": {
+    "name": "FC Thun",
+    "nameEn": "FC Thun",
+    "crest": "",
+    "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/3024.png"
+   },
+   "stadium": "Balgarska Armia Stadium",
+   "broadcast": [
+    {
+     "badgeColor": "#5C2D91",
+     "channel": "beIN Sports",
+     "encryptionSystem": "Irdeto",
+     "free": false,
+     "frequency": 11013,
+     "polarization": "H",
+     "quality": "HD",
+     "satelliteId": "nilesat7",
+     "symbolRate": 27500
+    },
+    {
+     "badgeColor": "#5C2D91",
+     "channel": "beIN Sports",
+     "encryptionSystem": "Irdeto",
+     "free": false,
+     "frequency": 10810,
+     "polarization": "H",
+     "quality": "HD",
+     "satelliteId": "badr26",
+     "symbolRate": 27500
+    }
+   ],
+   "source": "espn"
+  },
+  {
+   "id": 401915625,
+   "dayOffset": 1,
+   "date": "2026-12-17",
+   "time": "22:00",
+   "status": "upcoming",
+   "competition": {
+    "code": "ECL",
+    "name": "دوري المؤتمر الأوروبي"
+   },
+   "homeTeam": {
+    "name": "FC Lugano",
+    "nameEn": "FC Lugano",
+    "crest": "",
+    "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/7672.png"
+   },
+   "awayTeam": {
+    "name": "Sint-Truidense",
+    "nameEn": "Sint-Truidense",
+    "crest": "",
+    "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/936.png"
+   },
+   "stadium": "AIL Arena",
+   "broadcast": [
+    {
+     "badgeColor": "#5C2D91",
+     "channel": "beIN Sports",
+     "encryptionSystem": "Irdeto",
+     "free": false,
+     "frequency": 11013,
+     "polarization": "H",
+     "quality": "HD",
+     "satelliteId": "nilesat7",
+     "symbolRate": 27500
+    },
+    {
+     "badgeColor": "#5C2D91",
+     "channel": "beIN Sports",
+     "encryptionSystem": "Irdeto",
+     "free": false,
+     "frequency": 10810,
+     "polarization": "H",
+     "quality": "HD",
+     "satelliteId": "badr26",
+     "symbolRate": 27500
+    }
+   ],
+   "source": "espn"
+  },
+  {
+   "id": 401915730,
+   "dayOffset": 1,
+   "date": "2026-12-17",
+   "time": "22:00",
+   "status": "upcoming",
+   "competition": {
+    "code": "ECL",
+    "name": "دوري المؤتمر الأوروبي"
+   },
+   "homeTeam": {
+    "name": "FC Midtjylland",
+    "nameEn": "FC Midtjylland",
+    "crest": "",
+    "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/572.png"
+   },
+   "awayTeam": {
+    "name": "Hajduk Split",
+    "nameEn": "Hajduk Split",
+    "crest": "",
+    "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/489.png"
+   },
+   "stadium": "MCH Arena",
+   "broadcast": [
+    {
+     "badgeColor": "#5C2D91",
+     "channel": "beIN Sports",
+     "encryptionSystem": "Irdeto",
+     "free": false,
+     "frequency": 11013,
+     "polarization": "H",
+     "quality": "HD",
+     "satelliteId": "nilesat7",
+     "symbolRate": 27500
+    },
+    {
+     "badgeColor": "#5C2D91",
+     "channel": "beIN Sports",
+     "encryptionSystem": "Irdeto",
+     "free": false,
+     "frequency": 10810,
+     "polarization": "H",
+     "quality": "HD",
+     "satelliteId": "badr26",
+     "symbolRate": 27500
+    }
+   ],
+   "source": "espn"
+  },
+  {
+   "id": 401915729,
+   "dayOffset": 1,
+   "date": "2026-12-17",
+   "time": "22:00",
+   "status": "upcoming",
+   "competition": {
+    "code": "ECL",
+    "name": "دوري المؤتمر الأوروبي"
+   },
+   "homeTeam": {
+    "name": "FC Nordsjælland",
+    "nameEn": "FC Nordsjælland",
+    "crest": "",
+    "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/3101.png"
+   },
+   "awayTeam": {
+    "name": "KuPS Kuopio",
+    "nameEn": "KuPS Kuopio",
+    "crest": "",
+    "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/8169.png"
+   },
+   "stadium": "Right to Dream Park",
+   "broadcast": [
+    {
+     "badgeColor": "#5C2D91",
+     "channel": "beIN Sports",
+     "encryptionSystem": "Irdeto",
+     "free": false,
+     "frequency": 11013,
+     "polarization": "H",
+     "quality": "HD",
+     "satelliteId": "nilesat7",
+     "symbolRate": 27500
+    },
+    {
+     "badgeColor": "#5C2D91",
+     "channel": "beIN Sports",
+     "encryptionSystem": "Irdeto",
+     "free": false,
+     "frequency": 10810,
+     "polarization": "H",
+     "quality": "HD",
+     "satelliteId": "badr26",
+     "symbolRate": 27500
+    }
+   ],
+   "source": "espn"
+  },
+  {
+   "id": 401915624,
+   "dayOffset": 1,
+   "date": "2026-12-17",
+   "time": "22:00",
+   "status": "upcoming",
+   "competition": {
+    "code": "ECL",
+    "name": "دوري المؤتمر الأوروبي"
+   },
+   "homeTeam": {
+    "name": "تفينتي",
+    "nameEn": "FC Twente",
+    "crest": "",
+    "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/152.png"
+   },
+   "awayTeam": {
+    "name": "Kairat Almaty",
+    "nameEn": "Kairat Almaty",
+    "crest": "",
+    "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/2528.png"
+   },
+   "stadium": "De Grolsch Veste",
+   "broadcast": [
+    {
+     "badgeColor": "#5C2D91",
+     "channel": "beIN Sports",
+     "encryptionSystem": "Irdeto",
+     "free": false,
+     "frequency": 11013,
+     "polarization": "H",
+     "quality": "HD",
+     "satelliteId": "nilesat7",
+     "symbolRate": 27500
+    },
+    {
+     "badgeColor": "#5C2D91",
+     "channel": "beIN Sports",
+     "encryptionSystem": "Irdeto",
+     "free": false,
+     "frequency": 10810,
+     "polarization": "H",
+     "quality": "HD",
+     "satelliteId": "badr26",
+     "symbolRate": 27500
+    }
+   ],
+   "source": "espn"
+  },
+  {
+   "id": 401915619,
+   "dayOffset": 1,
+   "date": "2026-12-17",
+   "time": "22:00",
+   "status": "upcoming",
+   "competition": {
+    "code": "ECL",
+    "name": "دوري المؤتمر الأوروبي"
+   },
+   "homeTeam": {
+    "name": "Inter D'Escaldes",
+    "nameEn": "Inter D'Escaldes",
+    "crest": "",
+    "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/20703.png"
+   },
+   "awayTeam": {
+    "name": "AGF",
+    "nameEn": "AGF",
+    "crest": "",
+    "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/7853.png"
+   },
+   "stadium": "Estadi de la FAF d'Encamp",
+   "broadcast": [
+    {
+     "badgeColor": "#5C2D91",
+     "channel": "beIN Sports",
+     "encryptionSystem": "Irdeto",
+     "free": false,
+     "frequency": 11013,
+     "polarization": "H",
+     "quality": "HD",
+     "satelliteId": "nilesat7",
+     "symbolRate": 27500
+    },
+    {
+     "badgeColor": "#5C2D91",
+     "channel": "beIN Sports",
+     "encryptionSystem": "Irdeto",
+     "free": false,
+     "frequency": 10810,
+     "polarization": "H",
+     "quality": "HD",
+     "satelliteId": "badr26",
+     "symbolRate": 27500
+    }
+   ],
+   "source": "espn"
+  },
+  {
+   "id": 401915621,
+   "dayOffset": 1,
+   "date": "2026-12-17",
+   "time": "22:00",
+   "status": "upcoming",
+   "competition": {
+    "code": "ECL",
+    "name": "دوري المؤتمر الأوروبي"
+   },
+   "homeTeam": {
+    "name": "Jablonec",
+    "nameEn": "Jablonec",
+    "crest": "",
+    "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/7922.png"
+   },
+   "awayTeam": {
+    "name": "Iberia 1999",
+    "nameEn": "Iberia 1999",
+    "crest": "",
+    "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/20025.png"
+   },
+   "stadium": "Stadion Strelnice",
+   "broadcast": [
+    {
+     "badgeColor": "#5C2D91",
+     "channel": "beIN Sports",
+     "encryptionSystem": "Irdeto",
+     "free": false,
+     "frequency": 11013,
+     "polarization": "H",
+     "quality": "HD",
+     "satelliteId": "nilesat7",
+     "symbolRate": 27500
+    },
+    {
+     "badgeColor": "#5C2D91",
+     "channel": "beIN Sports",
+     "encryptionSystem": "Irdeto",
+     "free": false,
+     "frequency": 10810,
+     "polarization": "H",
+     "quality": "HD",
+     "satelliteId": "badr26",
+     "symbolRate": 27500
+    }
+   ],
+   "source": "espn"
+  },
+  {
+   "id": 401915618,
+   "dayOffset": 1,
+   "date": "2026-12-17",
+   "time": "22:00",
+   "status": "upcoming",
+   "competition": {
+    "code": "ECL",
+    "name": "دوري المؤتمر الأوروبي"
+   },
+   "homeTeam": {
+    "name": "KAA Gent",
+    "nameEn": "KAA Gent",
+    "crest": "",
+    "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/3611.png"
+   },
+   "awayTeam": {
+    "name": "SK Brann",
+    "nameEn": "SK Brann",
+    "crest": "",
+    "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/620.png"
+   },
+   "stadium": "Ghelamco Arena",
+   "broadcast": [
+    {
+     "badgeColor": "#5C2D91",
+     "channel": "beIN Sports",
+     "encryptionSystem": "Irdeto",
+     "free": false,
+     "frequency": 11013,
+     "polarization": "H",
+     "quality": "HD",
+     "satelliteId": "nilesat7",
+     "symbolRate": 27500
+    },
+    {
+     "badgeColor": "#5C2D91",
+     "channel": "beIN Sports",
+     "encryptionSystem": "Irdeto",
+     "free": false,
+     "frequency": 10810,
+     "polarization": "H",
+     "quality": "HD",
+     "satelliteId": "badr26",
+     "symbolRate": 27500
+    }
+   ],
+   "source": "espn"
+  },
+  {
+   "id": 401915620,
+   "dayOffset": 1,
+   "date": "2026-12-17",
+   "time": "22:00",
+   "status": "upcoming",
+   "competition": {
+    "code": "ECL",
+    "name": "دوري المؤتمر الأوروبي"
+   },
+   "homeTeam": {
+    "name": "Kauno Zalgiris",
+    "nameEn": "Kauno Zalgiris",
+    "crest": "",
+    "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/20028.png"
+   },
+   "awayTeam": {
+    "name": "فرايبورج",
+    "nameEn": "SC Freiburg",
+    "crest": "feed_d705da2425",
+    "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/126.png"
+   },
+   "stadium": "S. Darius and S. Gireno Stadium",
+   "broadcast": [
+    {
+     "badgeColor": "#5C2D91",
+     "channel": "beIN Sports",
+     "encryptionSystem": "Irdeto",
+     "free": false,
+     "frequency": 11013,
+     "polarization": "H",
+     "quality": "HD",
+     "satelliteId": "nilesat7",
+     "symbolRate": 27500
+    },
+    {
+     "badgeColor": "#5C2D91",
+     "channel": "beIN Sports",
+     "encryptionSystem": "Irdeto",
+     "free": false,
+     "frequency": 10810,
+     "polarization": "H",
+     "quality": "HD",
+     "satelliteId": "badr26",
+     "symbolRate": 27500
+    }
+   ],
+   "source": "espn"
+  },
+  {
+   "id": 401915617,
+   "dayOffset": 1,
+   "date": "2026-12-17",
+   "time": "22:00",
+   "status": "upcoming",
+   "competition": {
+    "code": "ECL",
+    "name": "دوري المؤتمر الأوروبي"
+   },
+   "homeTeam": {
+    "name": "Pafos",
+    "nameEn": "Pafos",
+    "crest": "",
+    "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/22281.png"
+   },
+   "awayTeam": {
+    "name": "Heart of Midlothian",
+    "nameEn": "Heart of Midlothian",
+    "crest": "",
+    "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/262.png"
+   },
+   "stadium": "Alphamega Stadium",
+   "broadcast": [
+    {
+     "badgeColor": "#5C2D91",
+     "channel": "beIN Sports",
+     "encryptionSystem": "Irdeto",
+     "free": false,
+     "frequency": 11013,
+     "polarization": "H",
+     "quality": "HD",
+     "satelliteId": "nilesat7",
+     "symbolRate": 27500
+    },
+    {
+     "badgeColor": "#5C2D91",
+     "channel": "beIN Sports",
+     "encryptionSystem": "Irdeto",
+     "free": false,
+     "frequency": 10810,
+     "polarization": "H",
+     "quality": "HD",
+     "satelliteId": "badr26",
+     "symbolRate": 27500
+    }
+   ],
+   "source": "espn"
+  },
+  {
+   "id": 401915616,
+   "dayOffset": 1,
+   "date": "2026-12-17",
+   "time": "22:00",
+   "status": "upcoming",
+   "competition": {
+    "code": "ECL",
+    "name": "دوري المؤتمر الأوروبي"
+   },
+   "homeTeam": {
+    "name": "Panathinaikos",
+    "nameEn": "Panathinaikos",
+    "crest": "",
+    "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/443.png"
+   },
+   "awayTeam": {
+    "name": "برايتون",
+    "nameEn": "Brighton & Hove Albion",
+    "crest": "feed_f53f6a679f",
+    "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/331.png"
+   },
+   "stadium": "Athens Olympic Stadium",
+   "broadcast": [
+    {
+     "badgeColor": "#5C2D91",
+     "channel": "beIN Sports",
+     "encryptionSystem": "Irdeto",
+     "free": false,
+     "frequency": 11013,
+     "polarization": "H",
+     "quality": "HD",
+     "satelliteId": "nilesat7",
+     "symbolRate": 27500
+    },
+    {
+     "badgeColor": "#5C2D91",
+     "channel": "beIN Sports",
+     "encryptionSystem": "Irdeto",
+     "free": false,
+     "frequency": 10810,
+     "polarization": "H",
+     "quality": "HD",
+     "satelliteId": "badr26",
+     "symbolRate": 27500
+    }
+   ],
+   "source": "espn"
+  },
+  {
+   "id": 401915622,
+   "dayOffset": 1,
+   "date": "2026-12-17",
+   "time": "22:00",
+   "status": "upcoming",
+   "competition": {
+    "code": "ECL",
+    "name": "دوري المؤتمر الأوروبي"
+   },
+   "homeTeam": {
+    "name": "Red Star Belgrade",
+    "nameEn": "Red Star Belgrade",
+    "crest": "",
+    "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/2290.png"
+   },
+   "awayTeam": {
+    "name": "طرابزون سبور",
+    "nameEn": "Trabzonspor",
+    "crest": "feed_2a13f6de98",
+    "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/997.png"
+   },
+   "stadium": "Rajko Mitic Stadium",
+   "broadcast": [
+    {
+     "badgeColor": "#5C2D91",
+     "channel": "beIN Sports",
+     "encryptionSystem": "Irdeto",
+     "free": false,
+     "frequency": 11013,
+     "polarization": "H",
+     "quality": "HD",
+     "satelliteId": "nilesat7",
+     "symbolRate": 27500
+    },
+    {
+     "badgeColor": "#5C2D91",
+     "channel": "beIN Sports",
+     "encryptionSystem": "Irdeto",
+     "free": false,
+     "frequency": 10810,
+     "polarization": "H",
+     "quality": "HD",
+     "satelliteId": "badr26",
+     "symbolRate": 27500
+    }
+   ],
+   "source": "espn"
+  },
+  {
+   "id": 401915613,
+   "dayOffset": 1,
+   "date": "2026-12-17",
+   "time": "22:00",
+   "status": "upcoming",
+   "competition": {
+    "code": "ECL",
+    "name": "دوري المؤتمر الأوروبي"
+   },
+   "homeTeam": {
+    "name": "Universitatea Craiova",
+    "nameEn": "Universitatea Craiova",
+    "crest": "",
+    "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/8089.png"
+   },
+   "awayTeam": {
+    "name": "F.C. København",
+    "nameEn": "F.C. København",
+    "crest": "",
+    "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/909.png"
+   },
+   "stadium": "Stadionul Ion Oblemenco",
+   "broadcast": [
+    {
+     "badgeColor": "#5C2D91",
+     "channel": "beIN Sports",
+     "encryptionSystem": "Irdeto",
+     "free": false,
+     "frequency": 11013,
+     "polarization": "H",
+     "quality": "HD",
+     "satelliteId": "nilesat7",
+     "symbolRate": 27500
+    },
+    {
+     "badgeColor": "#5C2D91",
+     "channel": "beIN Sports",
+     "encryptionSystem": "Irdeto",
+     "free": false,
+     "frequency": 10810,
+     "polarization": "H",
+     "quality": "HD",
+     "satelliteId": "badr26",
+     "symbolRate": 27500
+    }
+   ],
+   "source": "espn"
+  },
+  {
+   "id": 401938070,
+   "dayOffset": 1,
+   "date": "2026-12-17",
+   "time": "22:00",
+   "status": "upcoming",
+   "competition": {
+    "code": "CDR",
+    "name": "كأس ملك إسبانيا"
+   },
+   "homeTeam": {
+    "name": "Granada",
+    "nameEn": "Granada",
+    "crest": "",
+    "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/3747.png"
+   },
+   "awayTeam": {
+    "name": "أتلتيك بيلباو",
+    "nameEn": "Athletic Club",
+    "crest": "feed_0587f59e01",
+    "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/93.png"
+   },
+   "stadium": "Nuevo Estadio de Los Cármenes",
+   "broadcast": [
+    {
+     "badgeColor": "#5C2D91",
+     "channel": "beIN Sports",
+     "encryptionSystem": "Irdeto",
+     "free": false,
+     "frequency": 11013,
+     "polarization": "H",
+     "quality": "HD",
+     "satelliteId": "nilesat7",
+     "symbolRate": 27500
+    },
+    {
+     "badgeColor": "#5C2D91",
+     "channel": "beIN Sports",
+     "encryptionSystem": "Irdeto",
+     "free": false,
+     "frequency": 10810,
+     "polarization": "H",
+     "quality": "HD",
+     "satelliteId": "badr26",
+     "symbolRate": 27500
+    }
+   ],
+   "source": "espn"
+  },
+  {
+   "id": 401938083,
+   "dayOffset": 1,
+   "date": "2026-12-17",
+   "time": "22:00",
+   "status": "upcoming",
+   "competition": {
+    "code": "CDR",
+    "name": "كأس ملك إسبانيا"
+   },
+   "homeTeam": {
+    "name": "Real Ávila",
+    "nameEn": "Real Ávila",
+    "crest": ""
+   },
+   "awayTeam": {
+    "name": "ريال مدريد",
+    "nameEn": "Real Madrid",
+    "crest": "real_madrid",
+    "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/86.png"
+   },
+   "stadium": "Municipal Adolfo Suárez",
    "broadcast": [
     {
      "badgeColor": "#5C2D91",
