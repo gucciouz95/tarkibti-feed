@@ -1,7 +1,7 @@
 {
  "meta": {
   "sample": false,
-  "generatedAt": "2026-12-16T20:05:50+02:00",
+  "generatedAt": "2026-12-16T21:13:43+02:00",
   "timezone": "Africa/Cairo",
   "source": "ESPN scoreboard (per-league) + TheSportsDB (Egyptian PL); broadcast channels: Tarkibti curated rights mapping",
   "note": "مباريات حقيقية — القنوات الناقلة حسب حقوق البث المعتادة لكل بطولة، ورقم قناة beIN الدقيق بيعلنه الناقل قبل الماتش.",
@@ -542,8 +542,8 @@
     }
    ],
    "source": "espn",
-   "score": "0 - 0",
-   "minute": "4'"
+   "score": "2 - 1",
+   "minute": "54'"
   },
   {
    "id": 401938085,
@@ -593,8 +593,8 @@
     }
    ],
    "source": "espn",
-   "score": "0 - 0",
-   "minute": "3'"
+   "score": "0 - 2",
+   "minute": "53'"
   },
   {
    "id": 401938082,
@@ -643,8 +643,8 @@
     }
    ],
    "source": "espn",
-   "score": "0 - 0",
-   "minute": "3'"
+   "score": "1 - 1",
+   "minute": "54'"
   },
   {
    "id": 401912251,
