@@ -1,385 +1,21 @@
 {
  "meta": {
   "sample": false,
-  "generatedAt": "2026-12-16T23:32:52+02:00",
+  "generatedAt": "2026-12-17T00:29:34+02:00",
   "timezone": "Africa/Cairo",
   "source": "ESPN scoreboard (per-league) + TheSportsDB (Egyptian PL); broadcast channels: Tarkibti curated rights mapping",
   "note": "مباريات حقيقية — القنوات الناقلة حسب حقوق البث المعتادة لكل بطولة، ورقم قناة beIN الدقيق بيعلنه الناقل قبل الماتش.",
   "schema": "football-data.org-like + broadcast[] curated layer",
   "errors": [
-   "thesportsdb egypt 2026-12-15: HTTP Error 404: Not Found",
    "thesportsdb egypt 2026-12-16: HTTP Error 404: Not Found",
-   "thesportsdb egypt 2026-12-17: HTTP Error 404: Not Found"
+   "thesportsdb egypt 2026-12-17: HTTP Error 404: Not Found",
+   "thesportsdb egypt 2026-12-18: HTTP Error 404: Not Found"
   ]
  },
  "matches": [
   {
-   "id": 401900851,
-   "dayOffset": -1,
-   "date": "2026-12-15",
-   "time": "16:50",
-   "status": "finished",
-   "competition": {
-    "code": "KSA",
-    "name": "الدوري السعودي"
-   },
-   "homeTeam": {
-    "name": "الحزم",
-    "nameEn": "Al Hazem",
-    "crest": "feed_a1540241bf",
-    "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/21964.png"
-   },
-   "awayTeam": {
-    "name": "القادسية",
-    "nameEn": "Al Qadsiah",
-    "crest": "feed_01903233f5",
-    "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/22022.png"
-   },
-   "stadium": "Al-Hazm Club Stadium",
-   "broadcast": [
-    {
-     "badgeColor": "#00A651",
-     "channel": "ثمانية Thmanyah",
-     "encryptionSystem": "",
-     "free": true,
-     "frequency": 11919,
-     "polarization": "H",
-     "quality": "HD",
-     "satelliteId": "badr26",
-     "symbolRate": 27500
-    }
-   ],
-   "source": "espn",
-   "score": "1 - 6"
-  },
-  {
-   "id": 401900854,
-   "dayOffset": -1,
-   "date": "2026-12-15",
-   "time": "19:00",
-   "status": "finished",
-   "competition": {
-    "code": "KSA",
-    "name": "الدوري السعودي"
-   },
-   "homeTeam": {
-    "name": "الأهلي السعودي",
-    "nameEn": "Al Ahli",
-    "crest": "feed_055f3eff91",
-    "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/8346.png"
-   },
-   "awayTeam": {
-    "name": "الاتفاق",
-    "nameEn": "Al Ettifaq",
-    "crest": "feed_cf3e1b6bc2",
-    "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/8363.png"
-   },
-   "stadium": "Prince Abdullah Al-Faisal Stadium",
-   "broadcast": [
-    {
-     "badgeColor": "#00A651",
-     "channel": "ثمانية Thmanyah",
-     "encryptionSystem": "",
-     "free": true,
-     "frequency": 11919,
-     "polarization": "H",
-     "quality": "HD",
-     "satelliteId": "badr26",
-     "symbolRate": 27500
-    }
-   ],
-   "source": "espn",
-   "score": "3 - 1"
-  },
-  {
-   "id": 401938086,
-   "dayOffset": -1,
-   "date": "2026-12-15",
-   "time": "20:00",
-   "status": "finished",
-   "competition": {
-    "code": "CDR",
-    "name": "كأس ملك إسبانيا"
-   },
-   "homeTeam": {
-    "name": "أوروبا",
-    "nameEn": "CE Europa",
-    "crest": ""
-   },
-   "awayTeam": {
-    "name": "مالاجا",
-    "nameEn": "Málaga",
-    "crest": "feed_9282ad4f29",
-    "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/99.png"
-   },
-   "stadium": "Camp Municipal de Futbol Nou Sardenya",
-   "broadcast": [
-    {
-     "badgeColor": "#5C2D91",
-     "channel": "beIN Sports",
-     "encryptionSystem": "Irdeto",
-     "free": false,
-     "frequency": 11013,
-     "polarization": "H",
-     "quality": "HD",
-     "satelliteId": "nilesat7",
-     "symbolRate": 27500
-    },
-    {
-     "badgeColor": "#5C2D91",
-     "channel": "beIN Sports",
-     "encryptionSystem": "Irdeto",
-     "free": false,
-     "frequency": 10810,
-     "polarization": "H",
-     "quality": "HD",
-     "satelliteId": "badr26",
-     "symbolRate": 27500
-    }
-   ],
-   "source": "espn",
-   "score": "1 - 0"
-  },
-  {
-   "id": 401938071,
-   "dayOffset": -1,
-   "date": "2026-12-15",
-   "time": "20:00",
-   "status": "finished",
-   "competition": {
-    "code": "CDR",
-    "name": "كأس ملك إسبانيا"
-   },
-   "homeTeam": {
-    "name": "زامورا",
-    "nameEn": "Zamora CF",
-    "crest": ""
-   },
-   "awayTeam": {
-    "name": "ريال بيتيس",
-    "nameEn": "Real Betis",
-    "crest": "feed_7c63172413",
-    "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/244.png"
-   },
-   "stadium": "Estadio Ruta de la Plata",
-   "broadcast": [
-    {
-     "badgeColor": "#5C2D91",
-     "channel": "beIN Sports",
-     "encryptionSystem": "Irdeto",
-     "free": false,
-     "frequency": 11013,
-     "polarization": "H",
-     "quality": "HD",
-     "satelliteId": "nilesat7",
-     "symbolRate": 27500
-    },
-    {
-     "badgeColor": "#5C2D91",
-     "channel": "beIN Sports",
-     "encryptionSystem": "Irdeto",
-     "free": false,
-     "frequency": 10810,
-     "polarization": "H",
-     "quality": "HD",
-     "satelliteId": "badr26",
-     "symbolRate": 27500
-    }
-   ],
-   "source": "espn",
-   "score": "0 - 3"
-  },
-  {
-   "id": 401912258,
-   "dayOffset": -1,
-   "date": "2026-12-15",
-   "time": "22:00",
-   "status": "finished",
-   "competition": {
-    "code": "CIT",
-    "name": "كأس إيطاليا"
-   },
-   "homeTeam": {
-    "name": "بولونيا",
-    "nameEn": "Bologna",
-    "crest": "feed_7014d01819",
-    "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/107.png"
-   },
-   "awayTeam": {
-    "name": "باليرمو",
-    "nameEn": "Palermo",
-    "crest": "feed_8191692ba6",
-    "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/2923.png"
-   },
-   "stadium": "Renato Dall'Ara",
-   "broadcast": [
-    {
-     "badgeColor": "#0B6E4F",
-     "channel": "Abu Dhabi Sports",
-     "encryptionSystem": "Irdeto",
-     "free": false,
-     "frequency": 11411,
-     "polarization": "H",
-     "quality": "HD",
-     "satelliteId": "nilesat7",
-     "symbolRate": 30000
-    }
-   ],
-   "source": "espn",
-   "score": "1 - 1"
-  },
-  {
-   "id": 401938087,
-   "dayOffset": -1,
-   "date": "2026-12-15",
-   "time": "22:00",
-   "status": "finished",
-   "competition": {
-    "code": "CDR",
-    "name": "كأس ملك إسبانيا"
-   },
-   "homeTeam": {
-    "name": "أنتكيرا",
-    "nameEn": "Antequera CF",
-    "crest": ""
-   },
-   "awayTeam": {
-    "name": "فياريال",
-    "nameEn": "Villarreal",
-    "crest": "feed_27ac674b21",
-    "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/102.png"
-   },
-   "stadium": "Estadio El Maulí",
-   "broadcast": [
-    {
-     "badgeColor": "#5C2D91",
-     "channel": "beIN Sports",
-     "encryptionSystem": "Irdeto",
-     "free": false,
-     "frequency": 11013,
-     "polarization": "H",
-     "quality": "HD",
-     "satelliteId": "nilesat7",
-     "symbolRate": 27500
-    },
-    {
-     "badgeColor": "#5C2D91",
-     "channel": "beIN Sports",
-     "encryptionSystem": "Irdeto",
-     "free": false,
-     "frequency": 10810,
-     "polarization": "H",
-     "quality": "HD",
-     "satelliteId": "badr26",
-     "symbolRate": 27500
-    }
-   ],
-   "source": "espn",
-   "score": "1 - 1"
-  },
-  {
-   "id": 401938072,
-   "dayOffset": -1,
-   "date": "2026-12-15",
-   "time": "22:00",
-   "status": "finished",
-   "competition": {
-    "code": "CDR",
-    "name": "كأس ملك إسبانيا"
-   },
-   "homeTeam": {
-    "name": "قرطاجنة",
-    "nameEn": "FC Cartagena",
-    "crest": "feed_6ff64d084b",
-    "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/5419.png"
-   },
-   "awayTeam": {
-    "name": "إشبيلية",
-    "nameEn": "Sevilla",
-    "crest": "sevilla",
-    "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/243.png"
-   },
-   "stadium": "Estadio Cartagonova",
-   "broadcast": [
-    {
-     "badgeColor": "#5C2D91",
-     "channel": "beIN Sports",
-     "encryptionSystem": "Irdeto",
-     "free": false,
-     "frequency": 11013,
-     "polarization": "H",
-     "quality": "HD",
-     "satelliteId": "nilesat7",
-     "symbolRate": 27500
-    },
-    {
-     "badgeColor": "#5C2D91",
-     "channel": "beIN Sports",
-     "encryptionSystem": "Irdeto",
-     "free": false,
-     "frequency": 10810,
-     "polarization": "H",
-     "quality": "HD",
-     "satelliteId": "badr26",
-     "symbolRate": 27500
-    }
-   ],
-   "source": "espn",
-   "score": "1 - 1"
-  },
-  {
-   "id": 401938080,
-   "dayOffset": -1,
-   "date": "2026-12-15",
-   "time": "22:00",
-   "status": "finished",
-   "competition": {
-    "code": "CDR",
-    "name": "كأس ملك إسبانيا"
-   },
-   "homeTeam": {
-    "name": "ريال سرقسطة",
-    "nameEn": "Real Zaragoza",
-    "crest": "feed_d5d4bbaed6",
-    "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/91.png"
-   },
-   "awayTeam": {
-    "name": "برشلونة",
-    "nameEn": "Barcelona",
-    "crest": "barcelona",
-    "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/83.png"
-   },
-   "stadium": "Ibercaja Estadio",
-   "broadcast": [
-    {
-     "badgeColor": "#5C2D91",
-     "channel": "beIN Sports",
-     "encryptionSystem": "Irdeto",
-     "free": false,
-     "frequency": 11013,
-     "polarization": "H",
-     "quality": "HD",
-     "satelliteId": "nilesat7",
-     "symbolRate": 27500
-    },
-    {
-     "badgeColor": "#5C2D91",
-     "channel": "beIN Sports",
-     "encryptionSystem": "Irdeto",
-     "free": false,
-     "frequency": 10810,
-     "polarization": "H",
-     "quality": "HD",
-     "satelliteId": "badr26",
-     "symbolRate": 27500
-    }
-   ],
-   "source": "espn",
-   "score": "0 - 3"
-  },
-  {
    "id": 401900853,
-   "dayOffset": 0,
+   "dayOffset": -1,
    "date": "2026-12-16",
    "time": "16:30",
    "status": "finished",
@@ -418,7 +54,7 @@
   },
   {
    "id": 401900847,
-   "dayOffset": 0,
+   "dayOffset": -1,
    "date": "2026-12-16",
    "time": "16:45",
    "status": "finished",
@@ -457,7 +93,7 @@
   },
   {
    "id": 401900852,
-   "dayOffset": 0,
+   "dayOffset": -1,
    "date": "2026-12-16",
    "time": "18:00",
    "status": "finished",
@@ -496,7 +132,7 @@
   },
   {
    "id": 401938088,
-   "dayOffset": 0,
+   "dayOffset": -1,
    "date": "2026-12-16",
    "time": "20:00",
    "status": "finished",
@@ -546,7 +182,7 @@
   },
   {
    "id": 401938085,
-   "dayOffset": 0,
+   "dayOffset": -1,
    "date": "2026-12-16",
    "time": "20:00",
    "status": "finished",
@@ -596,7 +232,7 @@
   },
   {
    "id": 401938082,
-   "dayOffset": 0,
+   "dayOffset": -1,
    "date": "2026-12-16",
    "time": "20:00",
    "status": "finished",
@@ -645,10 +281,10 @@
   },
   {
    "id": 401912251,
-   "dayOffset": 0,
+   "dayOffset": -1,
    "date": "2026-12-16",
    "time": "22:00",
-   "status": "live",
+   "status": "finished",
    "competition": {
     "code": "CIT",
     "name": "كأس إيطاليا"
@@ -680,15 +316,14 @@
     }
    ],
    "source": "espn",
-   "score": "0 - 1",
-   "minute": "72'"
+   "score": "1 - 1"
   },
   {
    "id": 401938081,
-   "dayOffset": 0,
+   "dayOffset": -1,
    "date": "2026-12-16",
    "time": "22:00",
-   "status": "live",
+   "status": "finished",
    "competition": {
     "code": "CDR",
     "name": "كأس ملك إسبانيا"
@@ -730,15 +365,14 @@
     }
    ],
    "source": "espn",
-   "score": "0 - 4",
-   "minute": "76'"
+   "score": "0 - 5"
   },
   {
    "id": 401938084,
-   "dayOffset": 0,
+   "dayOffset": -1,
    "date": "2026-12-16",
    "time": "22:00",
-   "status": "live",
+   "status": "finished",
    "competition": {
     "code": "CDR",
     "name": "كأس ملك إسبانيا"
@@ -781,15 +415,14 @@
     }
    ],
    "source": "espn",
-   "score": "1 - 0",
-   "minute": "73'"
+   "score": "1 - 2"
   },
   {
    "id": 401938067,
-   "dayOffset": 0,
+   "dayOffset": -1,
    "date": "2026-12-16",
    "time": "22:00",
-   "status": "live",
+   "status": "finished",
    "competition": {
     "code": "CDR",
     "name": "كأس ملك إسبانيا"
@@ -832,15 +465,14 @@
     }
    ],
    "source": "espn",
-   "score": "2 - 1",
-   "minute": "76'"
+   "score": "2 - 1"
   },
   {
    "id": 401938069,
-   "dayOffset": 0,
+   "dayOffset": -1,
    "date": "2026-12-16",
    "time": "22:00",
-   "status": "live",
+   "status": "finished",
    "competition": {
     "code": "CDR",
     "name": "كأس ملك إسبانيا"
@@ -882,12 +514,11 @@
     }
    ],
    "source": "espn",
-   "score": "1 - 1",
-   "minute": "73'"
+   "score": "1 - 2"
   },
   {
    "id": 401900848,
-   "dayOffset": 1,
+   "dayOffset": 0,
    "date": "2026-12-17",
    "time": "16:45",
    "status": "upcoming",
@@ -925,7 +556,7 @@
   },
   {
    "id": 401900850,
-   "dayOffset": 1,
+   "dayOffset": 0,
    "date": "2026-12-17",
    "time": "18:00",
    "status": "upcoming",
@@ -963,7 +594,7 @@
   },
   {
    "id": 401938068,
-   "dayOffset": 1,
+   "dayOffset": 0,
    "date": "2026-12-17",
    "time": "20:00",
    "status": "upcoming",
@@ -1012,7 +643,7 @@
   },
   {
    "id": 401938073,
-   "dayOffset": 1,
+   "dayOffset": 0,
    "date": "2026-12-17",
    "time": "20:00",
    "status": "upcoming",
@@ -1061,7 +692,7 @@
   },
   {
    "id": 401915731,
-   "dayOffset": 1,
+   "dayOffset": 0,
    "date": "2026-12-17",
    "time": "22:00",
    "status": "upcoming",
@@ -1110,7 +741,7 @@
   },
   {
    "id": 401915627,
-   "dayOffset": 1,
+   "dayOffset": 0,
    "date": "2026-12-17",
    "time": "22:00",
    "status": "upcoming",
@@ -1159,7 +790,7 @@
   },
   {
    "id": 401915626,
-   "dayOffset": 1,
+   "dayOffset": 0,
    "date": "2026-12-17",
    "time": "22:00",
    "status": "upcoming",
@@ -1208,7 +839,7 @@
   },
   {
    "id": 401915623,
-   "dayOffset": 1,
+   "dayOffset": 0,
    "date": "2026-12-17",
    "time": "22:00",
    "status": "upcoming",
@@ -1257,7 +888,7 @@
   },
   {
    "id": 401915614,
-   "dayOffset": 1,
+   "dayOffset": 0,
    "date": "2026-12-17",
    "time": "22:00",
    "status": "upcoming",
@@ -1306,7 +937,7 @@
   },
   {
    "id": 401915615,
-   "dayOffset": 1,
+   "dayOffset": 0,
    "date": "2026-12-17",
    "time": "22:00",
    "status": "upcoming",
@@ -1355,7 +986,7 @@
   },
   {
    "id": 401915625,
-   "dayOffset": 1,
+   "dayOffset": 0,
    "date": "2026-12-17",
    "time": "22:00",
    "status": "upcoming",
@@ -1404,7 +1035,7 @@
   },
   {
    "id": 401915730,
-   "dayOffset": 1,
+   "dayOffset": 0,
    "date": "2026-12-17",
    "time": "22:00",
    "status": "upcoming",
@@ -1453,7 +1084,7 @@
   },
   {
    "id": 401915729,
-   "dayOffset": 1,
+   "dayOffset": 0,
    "date": "2026-12-17",
    "time": "22:00",
    "status": "upcoming",
@@ -1502,7 +1133,7 @@
   },
   {
    "id": 401915624,
-   "dayOffset": 1,
+   "dayOffset": 0,
    "date": "2026-12-17",
    "time": "22:00",
    "status": "upcoming",
@@ -1551,7 +1182,7 @@
   },
   {
    "id": 401915619,
-   "dayOffset": 1,
+   "dayOffset": 0,
    "date": "2026-12-17",
    "time": "22:00",
    "status": "upcoming",
@@ -1600,7 +1231,7 @@
   },
   {
    "id": 401915621,
-   "dayOffset": 1,
+   "dayOffset": 0,
    "date": "2026-12-17",
    "time": "22:00",
    "status": "upcoming",
@@ -1649,7 +1280,7 @@
   },
   {
    "id": 401915618,
-   "dayOffset": 1,
+   "dayOffset": 0,
    "date": "2026-12-17",
    "time": "22:00",
    "status": "upcoming",
@@ -1698,7 +1329,7 @@
   },
   {
    "id": 401915620,
-   "dayOffset": 1,
+   "dayOffset": 0,
    "date": "2026-12-17",
    "time": "22:00",
    "status": "upcoming",
@@ -1747,7 +1378,7 @@
   },
   {
    "id": 401915617,
-   "dayOffset": 1,
+   "dayOffset": 0,
    "date": "2026-12-17",
    "time": "22:00",
    "status": "upcoming",
@@ -1796,7 +1427,7 @@
   },
   {
    "id": 401915616,
-   "dayOffset": 1,
+   "dayOffset": 0,
    "date": "2026-12-17",
    "time": "22:00",
    "status": "upcoming",
@@ -1845,7 +1476,7 @@
   },
   {
    "id": 401915622,
-   "dayOffset": 1,
+   "dayOffset": 0,
    "date": "2026-12-17",
    "time": "22:00",
    "status": "upcoming",
@@ -1894,7 +1525,7 @@
   },
   {
    "id": 401915613,
-   "dayOffset": 1,
+   "dayOffset": 0,
    "date": "2026-12-17",
    "time": "22:00",
    "status": "upcoming",
@@ -1943,7 +1574,7 @@
   },
   {
    "id": 401938070,
-   "dayOffset": 1,
+   "dayOffset": 0,
    "date": "2026-12-17",
    "time": "22:00",
    "status": "upcoming",
@@ -1992,7 +1623,7 @@
   },
   {
    "id": 401938083,
-   "dayOffset": 1,
+   "dayOffset": 0,
    "date": "2026-12-17",
    "time": "22:00",
    "status": "upcoming",
@@ -2012,6 +1643,939 @@
     "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/86.png"
    },
    "stadium": "Municipal Adolfo Suárez",
+   "broadcast": [
+    {
+     "badgeColor": "#5C2D91",
+     "channel": "beIN Sports",
+     "encryptionSystem": "Irdeto",
+     "free": false,
+     "frequency": 11013,
+     "polarization": "H",
+     "quality": "HD",
+     "satelliteId": "nilesat7",
+     "symbolRate": 27500
+    },
+    {
+     "badgeColor": "#5C2D91",
+     "channel": "beIN Sports",
+     "encryptionSystem": "Irdeto",
+     "free": false,
+     "frequency": 10810,
+     "polarization": "H",
+     "quality": "HD",
+     "satelliteId": "badr26",
+     "symbolRate": 27500
+    }
+   ],
+   "source": "espn"
+  },
+  {
+   "id": 401900849,
+   "dayOffset": 1,
+   "date": "2026-12-18",
+   "time": "15:00",
+   "status": "upcoming",
+   "competition": {
+    "code": "KSA",
+    "name": "الدوري السعودي"
+   },
+   "homeTeam": {
+    "name": "Al Khaleej",
+    "nameEn": "Al Khaleej",
+    "crest": "",
+    "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/21829.png"
+   },
+   "awayTeam": {
+    "name": "Al Diriyah",
+    "nameEn": "Al Diriyah",
+    "crest": "",
+    "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/131746.png"
+   },
+   "stadium": "Prince Mohammed Bin Fahd Stadium",
+   "broadcast": [
+    {
+     "badgeColor": "#00A651",
+     "channel": "ثمانية Thmanyah",
+     "encryptionSystem": "",
+     "free": true,
+     "frequency": 11919,
+     "polarization": "H",
+     "quality": "HD",
+     "satelliteId": "badr26",
+     "symbolRate": 27500
+    }
+   ],
+   "source": "espn"
+  },
+  {
+   "id": 401900846,
+   "dayOffset": 1,
+   "date": "2026-12-18",
+   "time": "16:45",
+   "status": "upcoming",
+   "competition": {
+    "code": "KSA",
+    "name": "الدوري السعودي"
+   },
+   "homeTeam": {
+    "name": "Al Taawoun",
+    "nameEn": "Al Taawoun",
+    "crest": "",
+    "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/18459.png"
+   },
+   "awayTeam": {
+    "name": "Al Faisaly",
+    "nameEn": "Al Faisaly",
+    "crest": "",
+    "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/21446.png"
+   },
+   "stadium": "Al Taawon Club Stadium",
+   "broadcast": [
+    {
+     "badgeColor": "#00A651",
+     "channel": "ثمانية Thmanyah",
+     "encryptionSystem": "",
+     "free": true,
+     "frequency": 11919,
+     "polarization": "H",
+     "quality": "HD",
+     "satelliteId": "badr26",
+     "symbolRate": 27500
+    }
+   ],
+   "source": "espn"
+  },
+  {
+   "id": 401932134,
+   "dayOffset": 1,
+   "date": "2026-12-18",
+   "time": "18:00",
+   "status": "upcoming",
+   "competition": {
+    "code": "CAF_CL",
+    "name": "دوري أبطال أفريقيا"
+   },
+   "homeTeam": {
+    "name": "Pyramids FC",
+    "nameEn": "Pyramids FC",
+    "crest": ""
+   },
+   "awayTeam": {
+    "name": "Al Hilal Omdurman",
+    "nameEn": "Al Hilal Omdurman",
+    "crest": ""
+   },
+   "stadium": "30 June Stadium",
+   "broadcast": [
+    {
+     "badgeColor": "#5C2D91",
+     "channel": "beIN Sports",
+     "encryptionSystem": "Irdeto",
+     "free": false,
+     "frequency": 11013,
+     "polarization": "H",
+     "quality": "HD",
+     "satelliteId": "nilesat7",
+     "symbolRate": 27500
+    },
+    {
+     "badgeColor": "#5C2D91",
+     "channel": "beIN Sports",
+     "encryptionSystem": "Irdeto",
+     "free": false,
+     "frequency": 10810,
+     "polarization": "H",
+     "quality": "HD",
+     "satelliteId": "badr26",
+     "symbolRate": 27500
+    }
+   ],
+   "source": "espn"
+  },
+  {
+   "id": 401888363,
+   "dayOffset": 1,
+   "date": "2026-12-18",
+   "time": "19:00",
+   "status": "upcoming",
+   "competition": {
+    "code": "TUR",
+    "name": "الدوري التركي"
+   },
+   "homeTeam": {
+    "name": "Amed SFK",
+    "nameEn": "Amed SFK",
+    "crest": "",
+    "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/132335.png"
+   },
+   "awayTeam": {
+    "name": "جوزتبه",
+    "nameEn": "Goztepe",
+    "crest": "feed_6f9df3d8dd",
+    "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/789.png"
+   },
+   "stadium": "Diyarbakir Stadyumu",
+   "broadcast": [
+    {
+     "badgeColor": "#5C2D91",
+     "channel": "beIN Sports",
+     "encryptionSystem": "Irdeto",
+     "free": false,
+     "frequency": 11013,
+     "polarization": "H",
+     "quality": "HD",
+     "satelliteId": "nilesat7",
+     "symbolRate": 27500
+    },
+    {
+     "badgeColor": "#5C2D91",
+     "channel": "beIN Sports",
+     "encryptionSystem": "Irdeto",
+     "free": false,
+     "frequency": 10810,
+     "polarization": "H",
+     "quality": "HD",
+     "satelliteId": "badr26",
+     "symbolRate": 27500
+    },
+    {
+     "badgeColor": "#E30A17",
+     "channel": "TRT Spor",
+     "encryptionSystem": "",
+     "free": true,
+     "frequency": 11054,
+     "polarization": "V",
+     "quality": "HD",
+     "satelliteId": "turksat42",
+     "symbolRate": 30000
+    }
+   ],
+   "source": "espn"
+  },
+  {
+   "id": 401888219,
+   "dayOffset": 1,
+   "date": "2026-12-18",
+   "time": "19:00",
+   "status": "upcoming",
+   "competition": {
+    "code": "TUR",
+    "name": "الدوري التركي"
+   },
+   "homeTeam": {
+    "name": "Kasimpasa",
+    "nameEn": "Kasimpasa",
+    "crest": "",
+    "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/6870.png"
+   },
+   "awayTeam": {
+    "name": "فنربخشة",
+    "nameEn": "Fenerbahce",
+    "crest": "feed_f7f7d85c1f",
+    "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/436.png"
+   },
+   "stadium": "Recep Tayyip Erdogan Stadium",
+   "broadcast": [
+    {
+     "badgeColor": "#5C2D91",
+     "channel": "beIN Sports",
+     "encryptionSystem": "Irdeto",
+     "free": false,
+     "frequency": 11013,
+     "polarization": "H",
+     "quality": "HD",
+     "satelliteId": "nilesat7",
+     "symbolRate": 27500
+    },
+    {
+     "badgeColor": "#5C2D91",
+     "channel": "beIN Sports",
+     "encryptionSystem": "Irdeto",
+     "free": false,
+     "frequency": 10810,
+     "polarization": "H",
+     "quality": "HD",
+     "satelliteId": "badr26",
+     "symbolRate": 27500
+    },
+    {
+     "badgeColor": "#E30A17",
+     "channel": "TRT Spor",
+     "encryptionSystem": "",
+     "free": true,
+     "frequency": 11054,
+     "polarization": "V",
+     "quality": "HD",
+     "satelliteId": "turksat42",
+     "symbolRate": 30000
+    }
+   ],
+   "source": "espn"
+  },
+  {
+   "id": 401937565,
+   "dayOffset": 1,
+   "date": "2026-12-18",
+   "time": "19:00",
+   "status": "upcoming",
+   "competition": {
+    "code": "CDF",
+    "name": "كأس فرنسا"
+   },
+   "homeTeam": {
+    "name": "نيس",
+    "nameEn": "Nice",
+    "crest": "",
+    "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/2502.png"
+   },
+   "awayTeam": {
+    "name": "تولوز",
+    "nameEn": "Toulouse",
+    "crest": "",
+    "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/179.png"
+   },
+   "stadium": "Allianz Riviera",
+   "broadcast": [
+    {
+     "badgeColor": "#5C2D91",
+     "channel": "beIN Sports",
+     "encryptionSystem": "Irdeto",
+     "free": false,
+     "frequency": 11013,
+     "polarization": "H",
+     "quality": "HD",
+     "satelliteId": "nilesat7",
+     "symbolRate": 27500
+    },
+    {
+     "badgeColor": "#5C2D91",
+     "channel": "beIN Sports",
+     "encryptionSystem": "Irdeto",
+     "free": false,
+     "frequency": 10810,
+     "polarization": "H",
+     "quality": "HD",
+     "satelliteId": "badr26",
+     "symbolRate": 27500
+    }
+   ],
+   "source": "espn"
+  },
+  {
+   "id": 401937562,
+   "dayOffset": 1,
+   "date": "2026-12-18",
+   "time": "19:00",
+   "status": "upcoming",
+   "competition": {
+    "code": "CDF",
+    "name": "كأس فرنسا"
+   },
+   "homeTeam": {
+    "name": "Nimes",
+    "nameEn": "Nimes",
+    "crest": "",
+    "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/7730.png"
+   },
+   "awayTeam": {
+    "name": "AS Cannes",
+    "nameEn": "AS Cannes",
+    "crest": ""
+   },
+   "stadium": "Stade des Antonins",
+   "broadcast": [
+    {
+     "badgeColor": "#5C2D91",
+     "channel": "beIN Sports",
+     "encryptionSystem": "Irdeto",
+     "free": false,
+     "frequency": 11013,
+     "polarization": "H",
+     "quality": "HD",
+     "satelliteId": "nilesat7",
+     "symbolRate": 27500
+    },
+    {
+     "badgeColor": "#5C2D91",
+     "channel": "beIN Sports",
+     "encryptionSystem": "Irdeto",
+     "free": false,
+     "frequency": 10810,
+     "polarization": "H",
+     "quality": "HD",
+     "satelliteId": "badr26",
+     "symbolRate": 27500
+    }
+   ],
+   "source": "espn"
+  },
+  {
+   "id": 401937597,
+   "dayOffset": 1,
+   "date": "2026-12-18",
+   "time": "19:00",
+   "status": "upcoming",
+   "competition": {
+    "code": "CDF",
+    "name": "كأس فرنسا"
+   },
+   "homeTeam": {
+    "name": "Stade de Reims",
+    "nameEn": "Stade de Reims",
+    "crest": "",
+    "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/3243.png"
+   },
+   "awayTeam": {
+    "name": "Rouen",
+    "nameEn": "Rouen",
+    "crest": ""
+   },
+   "stadium": "Stade Auguste Delaune",
+   "broadcast": [
+    {
+     "badgeColor": "#5C2D91",
+     "channel": "beIN Sports",
+     "encryptionSystem": "Irdeto",
+     "free": false,
+     "frequency": 11013,
+     "polarization": "H",
+     "quality": "HD",
+     "satelliteId": "nilesat7",
+     "symbolRate": 27500
+    },
+    {
+     "badgeColor": "#5C2D91",
+     "channel": "beIN Sports",
+     "encryptionSystem": "Irdeto",
+     "free": false,
+     "frequency": 10810,
+     "polarization": "H",
+     "quality": "HD",
+     "satelliteId": "badr26",
+     "symbolRate": 27500
+    }
+   ],
+   "source": "espn"
+  },
+  {
+   "id": 401875016,
+   "dayOffset": 1,
+   "date": "2026-12-18",
+   "time": "19:30",
+   "status": "upcoming",
+   "competition": {
+    "code": "SA",
+    "name": "الدوري الإيطالي"
+   },
+   "homeTeam": {
+    "name": "Frosinone",
+    "nameEn": "Frosinone",
+    "crest": "",
+    "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/4057.png"
+   },
+   "awayTeam": {
+    "name": "لاتسيو",
+    "nameEn": "Lazio",
+    "crest": "feed_84d0447bdd",
+    "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/112.png"
+   },
+   "stadium": "Stadio Benito Stirpe",
+   "broadcast": [
+    {
+     "badgeColor": "#0B6E4F",
+     "channel": "Abu Dhabi Sports",
+     "encryptionSystem": "Irdeto",
+     "free": false,
+     "frequency": 11411,
+     "polarization": "H",
+     "quality": "HD",
+     "satelliteId": "nilesat7",
+     "symbolRate": 30000
+    },
+    {
+     "badgeColor": "#0EA5E9",
+     "channel": "Arena Sport 1",
+     "encryptionSystem": "Conax",
+     "free": false,
+     "frequency": 11366,
+     "polarization": "V",
+     "quality": "HD",
+     "satelliteId": "eutelsat16",
+     "symbolRate": 30000
+    }
+   ],
+   "source": "espn"
+  },
+  {
+   "id": 401875503,
+   "dayOffset": 1,
+   "date": "2026-12-18",
+   "time": "21:00",
+   "status": "upcoming",
+   "competition": {
+    "code": "NED",
+    "name": "الدوري الهولندي"
+   },
+   "homeTeam": {
+    "name": "تلستار",
+    "nameEn": "Telstar",
+    "crest": "feed_46db68a2e7",
+    "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/3735.png"
+   },
+   "awayTeam": {
+    "name": "فيليم الثاني",
+    "nameEn": "Willem II",
+    "crest": "feed_3bde066dce",
+    "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/156.png"
+   },
+   "stadium": "711 Stadion",
+   "broadcast": [
+    {
+     "badgeColor": "#5C2D91",
+     "channel": "beIN Sports",
+     "encryptionSystem": "Irdeto",
+     "free": false,
+     "frequency": 11013,
+     "polarization": "H",
+     "quality": "HD",
+     "satelliteId": "nilesat7",
+     "symbolRate": 27500
+    },
+    {
+     "badgeColor": "#5C2D91",
+     "channel": "beIN Sports",
+     "encryptionSystem": "Irdeto",
+     "free": false,
+     "frequency": 10810,
+     "polarization": "H",
+     "quality": "HD",
+     "satelliteId": "badr26",
+     "symbolRate": 27500
+    }
+   ],
+   "source": "espn"
+  },
+  {
+   "id": 401932154,
+   "dayOffset": 1,
+   "date": "2026-12-18",
+   "time": "21:00",
+   "status": "upcoming",
+   "competition": {
+    "code": "CAF_CL",
+    "name": "دوري أبطال أفريقيا"
+   },
+   "homeTeam": {
+    "name": "Esperance Sportive de Tunis",
+    "nameEn": "Esperance Sportive de Tunis",
+    "crest": "",
+    "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/8377.png"
+   },
+   "awayTeam": {
+    "name": "Petro de Luanda",
+    "nameEn": "Petro de Luanda",
+    "crest": ""
+   },
+   "stadium": "Stade Olympique de Radès",
+   "broadcast": [
+    {
+     "badgeColor": "#5C2D91",
+     "channel": "beIN Sports",
+     "encryptionSystem": "Irdeto",
+     "free": false,
+     "frequency": 11013,
+     "polarization": "H",
+     "quality": "HD",
+     "satelliteId": "nilesat7",
+     "symbolRate": 27500
+    },
+    {
+     "badgeColor": "#5C2D91",
+     "channel": "beIN Sports",
+     "encryptionSystem": "Irdeto",
+     "free": false,
+     "frequency": 10810,
+     "polarization": "H",
+     "quality": "HD",
+     "satelliteId": "badr26",
+     "symbolRate": 27500
+    }
+   ],
+   "source": "espn"
+  },
+  {
+   "id": 401884700,
+   "dayOffset": 1,
+   "date": "2026-12-18",
+   "time": "21:30",
+   "status": "upcoming",
+   "competition": {
+    "code": "BL",
+    "name": "الدوري الألماني"
+   },
+   "homeTeam": {
+    "name": "بايرن ميونخ",
+    "nameEn": "Bayern Munich",
+    "crest": "bayern",
+    "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/132.png"
+   },
+   "awayTeam": {
+    "name": "فيردر بريمن",
+    "nameEn": "Werder Bremen",
+    "crest": "feed_d386b44415",
+    "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/137.png"
+   },
+   "stadium": "Allianz Arena",
+   "broadcast": [
+    {
+     "badgeColor": "#5C2D91",
+     "channel": "beIN Sports",
+     "encryptionSystem": "Irdeto",
+     "free": false,
+     "frequency": 11013,
+     "polarization": "H",
+     "quality": "HD",
+     "satelliteId": "nilesat7",
+     "symbolRate": 27500
+    },
+    {
+     "badgeColor": "#5C2D91",
+     "channel": "beIN Sports",
+     "encryptionSystem": "Irdeto",
+     "free": false,
+     "frequency": 10810,
+     "polarization": "H",
+     "quality": "HD",
+     "satelliteId": "badr26",
+     "symbolRate": 27500
+    },
+    {
+     "badgeColor": "#0EA5E9",
+     "channel": "Arena Sport 1",
+     "encryptionSystem": "Conax",
+     "free": false,
+     "frequency": 11366,
+     "polarization": "V",
+     "quality": "HD",
+     "satelliteId": "eutelsat16",
+     "symbolRate": 30000
+    }
+   ],
+   "source": "espn"
+  },
+  {
+   "id": 401874996,
+   "dayOffset": 1,
+   "date": "2026-12-18",
+   "time": "21:45",
+   "status": "upcoming",
+   "competition": {
+    "code": "SA",
+    "name": "الدوري الإيطالي"
+   },
+   "homeTeam": {
+    "name": "ليتشي",
+    "nameEn": "Lecce",
+    "crest": "",
+    "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/113.png"
+   },
+   "awayTeam": {
+    "name": "إنتر",
+    "nameEn": "Internazionale",
+    "crest": "inter",
+    "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/110.png"
+   },
+   "stadium": "Via Del Mare",
+   "broadcast": [
+    {
+     "badgeColor": "#0B6E4F",
+     "channel": "Abu Dhabi Sports",
+     "encryptionSystem": "Irdeto",
+     "free": false,
+     "frequency": 11411,
+     "polarization": "H",
+     "quality": "HD",
+     "satelliteId": "nilesat7",
+     "symbolRate": 30000
+    },
+    {
+     "badgeColor": "#0EA5E9",
+     "channel": "Arena Sport 1",
+     "encryptionSystem": "Conax",
+     "free": false,
+     "frequency": 11366,
+     "polarization": "V",
+     "quality": "HD",
+     "satelliteId": "eutelsat16",
+     "symbolRate": 30000
+    }
+   ],
+   "source": "espn"
+  },
+  {
+   "id": 401937569,
+   "dayOffset": 1,
+   "date": "2026-12-18",
+   "time": "21:45",
+   "status": "upcoming",
+   "competition": {
+    "code": "CDF",
+    "name": "كأس فرنسا"
+   },
+   "homeTeam": {
+    "name": "Bayonne",
+    "nameEn": "Bayonne",
+    "crest": ""
+   },
+   "awayTeam": {
+    "name": "أنجيه",
+    "nameEn": "Angers",
+    "crest": "",
+    "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/7868.png"
+   },
+   "stadium": "Stade Didier-Deschamps",
+   "broadcast": [
+    {
+     "badgeColor": "#5C2D91",
+     "channel": "beIN Sports",
+     "encryptionSystem": "Irdeto",
+     "free": false,
+     "frequency": 11013,
+     "polarization": "H",
+     "quality": "HD",
+     "satelliteId": "nilesat7",
+     "symbolRate": 27500
+    },
+    {
+     "badgeColor": "#5C2D91",
+     "channel": "beIN Sports",
+     "encryptionSystem": "Irdeto",
+     "free": false,
+     "frequency": 10810,
+     "polarization": "H",
+     "quality": "HD",
+     "satelliteId": "badr26",
+     "symbolRate": 27500
+    }
+   ],
+   "source": "espn"
+  },
+  {
+   "id": 401937571,
+   "dayOffset": 1,
+   "date": "2026-12-18",
+   "time": "21:45",
+   "status": "upcoming",
+   "competition": {
+    "code": "CDF",
+    "name": "كأس فرنسا"
+   },
+   "homeTeam": {
+    "name": "Clermont Foot",
+    "nameEn": "Clermont Foot",
+    "crest": "",
+    "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/3171.png"
+   },
+   "awayTeam": {
+    "name": "Red Star FC 93",
+    "nameEn": "Red Star FC 93",
+    "crest": "",
+    "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/11884.png"
+   },
+   "stadium": "Stade Gabriel-Montpied",
+   "broadcast": [
+    {
+     "badgeColor": "#5C2D91",
+     "channel": "beIN Sports",
+     "encryptionSystem": "Irdeto",
+     "free": false,
+     "frequency": 11013,
+     "polarization": "H",
+     "quality": "HD",
+     "satelliteId": "nilesat7",
+     "symbolRate": 27500
+    },
+    {
+     "badgeColor": "#5C2D91",
+     "channel": "beIN Sports",
+     "encryptionSystem": "Irdeto",
+     "free": false,
+     "frequency": 10810,
+     "polarization": "H",
+     "quality": "HD",
+     "satelliteId": "badr26",
+     "symbolRate": 27500
+    }
+   ],
+   "source": "espn"
+  },
+  {
+   "id": 401937581,
+   "dayOffset": 1,
+   "date": "2026-12-18",
+   "time": "21:45",
+   "status": "upcoming",
+   "competition": {
+    "code": "CDF",
+    "name": "كأس فرنسا"
+   },
+   "homeTeam": {
+    "name": "Oberlauterbach",
+    "nameEn": "Oberlauterbach",
+    "crest": ""
+   },
+   "awayTeam": {
+    "name": "ستراسبورج",
+    "nameEn": "Strasbourg",
+    "crest": "",
+    "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/180.png"
+   },
+   "stadium": "Stade de la Meinau",
+   "broadcast": [
+    {
+     "badgeColor": "#5C2D91",
+     "channel": "beIN Sports",
+     "encryptionSystem": "Irdeto",
+     "free": false,
+     "frequency": 11013,
+     "polarization": "H",
+     "quality": "HD",
+     "satelliteId": "nilesat7",
+     "symbolRate": 27500
+    },
+    {
+     "badgeColor": "#5C2D91",
+     "channel": "beIN Sports",
+     "encryptionSystem": "Irdeto",
+     "free": false,
+     "frequency": 10810,
+     "polarization": "H",
+     "quality": "HD",
+     "satelliteId": "badr26",
+     "symbolRate": 27500
+    }
+   ],
+   "source": "espn"
+  },
+  {
+   "id": 401937579,
+   "dayOffset": 1,
+   "date": "2026-12-18",
+   "time": "21:45",
+   "status": "upcoming",
+   "competition": {
+    "code": "CDF",
+    "name": "كأس فرنسا"
+   },
+   "homeTeam": {
+    "name": "Stade Bordelais",
+    "nameEn": "Stade Bordelais",
+    "crest": ""
+   },
+   "awayTeam": {
+    "name": "لوريان",
+    "nameEn": "Lorient",
+    "crest": "feed_d14a6b82c2",
+    "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/273.png"
+   },
+   "stadium": "Stade Sainte-Germaine",
+   "broadcast": [
+    {
+     "badgeColor": "#5C2D91",
+     "channel": "beIN Sports",
+     "encryptionSystem": "Irdeto",
+     "free": false,
+     "frequency": 11013,
+     "polarization": "H",
+     "quality": "HD",
+     "satelliteId": "nilesat7",
+     "symbolRate": 27500
+    },
+    {
+     "badgeColor": "#5C2D91",
+     "channel": "beIN Sports",
+     "encryptionSystem": "Irdeto",
+     "free": false,
+     "frequency": 10810,
+     "polarization": "H",
+     "quality": "HD",
+     "satelliteId": "badr26",
+     "symbolRate": 27500
+    }
+   ],
+   "source": "espn"
+  },
+  {
+   "id": 401937593,
+   "dayOffset": 1,
+   "date": "2026-12-18",
+   "time": "21:45",
+   "status": "upcoming",
+   "competition": {
+    "code": "CDF",
+    "name": "كأس فرنسا"
+   },
+   "homeTeam": {
+    "name": "Versailles 78",
+    "nameEn": "Versailles 78",
+    "crest": "",
+    "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/10675.png"
+   },
+   "awayTeam": {
+    "name": "نانت",
+    "nameEn": "Nantes",
+    "crest": "",
+    "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/165.png"
+   },
+   "stadium": "Stade Sébastien Charléty",
+   "broadcast": [
+    {
+     "badgeColor": "#5C2D91",
+     "channel": "beIN Sports",
+     "encryptionSystem": "Irdeto",
+     "free": false,
+     "frequency": 11013,
+     "polarization": "H",
+     "quality": "HD",
+     "satelliteId": "nilesat7",
+     "symbolRate": 27500
+    },
+    {
+     "badgeColor": "#5C2D91",
+     "channel": "beIN Sports",
+     "encryptionSystem": "Irdeto",
+     "free": false,
+     "frequency": 10810,
+     "polarization": "H",
+     "quality": "HD",
+     "satelliteId": "badr26",
+     "symbolRate": 27500
+    }
+   ],
+   "source": "espn"
+  },
+  {
+   "id": 401937563,
+   "dayOffset": 1,
+   "date": "2026-12-18",
+   "time": "22:00",
+   "status": "upcoming",
+   "competition": {
+    "code": "CDF",
+    "name": "كأس فرنسا"
+   },
+   "homeTeam": {
+    "name": "Pontarlier",
+    "nameEn": "Pontarlier",
+    "crest": ""
+   },
+   "awayTeam": {
+    "name": "Saint-Étienne",
+    "nameEn": "Saint-Étienne",
+    "crest": "",
+    "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/178.png"
+   },
+   "stadium": "Stade Leo Lagrange",
    "broadcast": [
     {
      "badgeColor": "#5C2D91",
