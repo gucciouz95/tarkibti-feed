@@ -1,7 +1,7 @@
 {
  "meta": {
   "sample": false,
-  "generatedAt": "2026-12-16T19:28:50+02:00",
+  "generatedAt": "2026-12-16T20:05:50+02:00",
   "timezone": "Africa/Cairo",
   "source": "ESPN scoreboard (per-league) + TheSportsDB (Egyptian PL); broadcast channels: Tarkibti curated rights mapping",
   "note": "مباريات حقيقية — القنوات الناقلة حسب حقوق البث المعتادة لكل بطولة، ورقم قناة beIN الدقيق بيعلنه الناقل قبل الماتش.",
@@ -460,7 +460,7 @@
    "dayOffset": 0,
    "date": "2026-12-16",
    "time": "18:00",
-   "status": "live",
+   "status": "finished",
    "competition": {
     "code": "KSA",
     "name": "الدوري السعودي"
@@ -492,15 +492,14 @@
     }
    ],
    "source": "espn",
-   "score": "1 - 2",
-   "minute": "68'"
+   "score": "2 - 4"
   },
   {
    "id": 401938088,
    "dayOffset": 0,
    "date": "2026-12-16",
    "time": "20:00",
-   "status": "upcoming",
+   "status": "live",
    "competition": {
     "code": "CDR",
     "name": "كأس ملك إسبانيا"
@@ -542,14 +541,16 @@
      "symbolRate": 27500
     }
    ],
-   "source": "espn"
+   "source": "espn",
+   "score": "0 - 0",
+   "minute": "4'"
   },
   {
    "id": 401938085,
    "dayOffset": 0,
    "date": "2026-12-16",
    "time": "20:00",
-   "status": "upcoming",
+   "status": "live",
    "competition": {
     "code": "CDR",
     "name": "كأس ملك إسبانيا"
@@ -591,14 +592,16 @@
      "symbolRate": 27500
     }
    ],
-   "source": "espn"
+   "source": "espn",
+   "score": "0 - 0",
+   "minute": "3'"
   },
   {
    "id": 401938082,
    "dayOffset": 0,
    "date": "2026-12-16",
    "time": "20:00",
-   "status": "upcoming",
+   "status": "live",
    "competition": {
     "code": "CDR",
     "name": "كأس ملك إسبانيا"
@@ -639,7 +642,9 @@
      "symbolRate": 27500
     }
    ],
-   "source": "espn"
+   "source": "espn",
+   "score": "0 - 0",
+   "minute": "3'"
   },
   {
    "id": 401912251,
