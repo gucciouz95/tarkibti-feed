@@ -1,13 +1,12 @@
 {
  "meta": {
   "sample": false,
-  "generatedAt": "2026-12-18T00:29:31+02:00",
+  "generatedAt": "2026-12-18T01:02:21+02:00",
   "timezone": "Africa/Cairo",
   "source": "ESPN scoreboard (per-league) + TheSportsDB (Egyptian PL); broadcast channels: Tarkibti curated rights mapping",
   "note": "مباريات حقيقية — القنوات الناقلة حسب حقوق البث المعتادة لكل بطولة، ورقم قناة beIN الدقيق بيعلنه الناقل قبل الماتش.",
   "schema": "football-data.org-like + broadcast[] curated layer",
   "errors": [
-   "espn ita.1 2026-12-18: <urlopen error [SSL: TLSV1_ALERT_INTERNAL_ERROR] tlsv1 alert internal error (_ssl.c:1011)>",
    "thesportsdb egypt 2026-12-17: HTTP Error 404: Not Found",
    "thesportsdb egypt 2026-12-18: HTTP Error 404: Not Found",
    "thesportsdb egypt 2026-12-19: HTTP Error 404: Not Found"
@@ -1580,6 +1579,55 @@
    "source": "espn"
   },
   {
+   "id": 401875016,
+   "dayOffset": 0,
+   "date": "2026-12-18",
+   "time": "19:30",
+   "status": "upcoming",
+   "competition": {
+    "code": "SA",
+    "name": "الدوري الإيطالي"
+   },
+   "homeTeam": {
+    "name": "Frosinone",
+    "nameEn": "Frosinone",
+    "crest": "",
+    "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/4057.png"
+   },
+   "awayTeam": {
+    "name": "لاتسيو",
+    "nameEn": "Lazio",
+    "crest": "feed_84d0447bdd",
+    "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/112.png"
+   },
+   "stadium": "Stadio Benito Stirpe",
+   "broadcast": [
+    {
+     "badgeColor": "#0B6E4F",
+     "channel": "Abu Dhabi Sports",
+     "encryptionSystem": "Irdeto",
+     "free": false,
+     "frequency": 11411,
+     "polarization": "H",
+     "quality": "HD",
+     "satelliteId": "nilesat7",
+     "symbolRate": 30000
+    },
+    {
+     "badgeColor": "#0EA5E9",
+     "channel": "Arena Sport 1",
+     "encryptionSystem": "Conax",
+     "free": false,
+     "frequency": 11366,
+     "polarization": "V",
+     "quality": "HD",
+     "satelliteId": "eutelsat16",
+     "symbolRate": 30000
+    }
+   ],
+   "source": "espn"
+  },
+  {
    "id": 401875503,
    "dayOffset": 0,
    "date": "2026-12-18",
@@ -1721,6 +1769,55 @@
      "quality": "HD",
      "satelliteId": "badr26",
      "symbolRate": 27500
+    },
+    {
+     "badgeColor": "#0EA5E9",
+     "channel": "Arena Sport 1",
+     "encryptionSystem": "Conax",
+     "free": false,
+     "frequency": 11366,
+     "polarization": "V",
+     "quality": "HD",
+     "satelliteId": "eutelsat16",
+     "symbolRate": 30000
+    }
+   ],
+   "source": "espn"
+  },
+  {
+   "id": 401874996,
+   "dayOffset": 0,
+   "date": "2026-12-18",
+   "time": "21:45",
+   "status": "upcoming",
+   "competition": {
+    "code": "SA",
+    "name": "الدوري الإيطالي"
+   },
+   "homeTeam": {
+    "name": "ليتشي",
+    "nameEn": "Lecce",
+    "crest": "",
+    "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/113.png"
+   },
+   "awayTeam": {
+    "name": "إنتر",
+    "nameEn": "Internazionale",
+    "crest": "inter",
+    "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/110.png"
+   },
+   "stadium": "Via Del Mare",
+   "broadcast": [
+    {
+     "badgeColor": "#0B6E4F",
+     "channel": "Abu Dhabi Sports",
+     "encryptionSystem": "Irdeto",
+     "free": false,
+     "frequency": 11411,
+     "polarization": "H",
+     "quality": "HD",
+     "satelliteId": "nilesat7",
+     "symbolRate": 30000
     },
     {
      "badgeColor": "#0EA5E9",
