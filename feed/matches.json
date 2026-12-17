@@ -1,7 +1,7 @@
 {
  "meta": {
   "sample": false,
-  "generatedAt": "2026-12-17T22:40:09+02:00",
+  "generatedAt": "2026-12-17T23:31:24+02:00",
   "timezone": "Africa/Cairo",
   "source": "ESPN scoreboard (per-league) + TheSportsDB (Egyptian PL); broadcast channels: Tarkibti curated rights mapping",
   "note": "مباريات حقيقية — القنوات الناقلة حسب حقوق البث المعتادة لكل بطولة، ورقم قناة beIN الدقيق بيعلنه الناقل قبل الماتش.",
@@ -649,7 +649,7 @@
    "dayOffset": 0,
    "date": "2026-12-17",
    "time": "20:00",
-   "status": "live",
+   "status": "finished",
    "competition": {
     "code": "CDR",
     "name": "كأس ملك إسبانيا"
@@ -692,8 +692,7 @@
     }
    ],
    "source": "espn",
-   "score": "1 - 1",
-   "minute": "120'+1'"
+   "score": "1 - 1"
   },
   {
    "id": 401915731,
@@ -744,7 +743,7 @@
    ],
    "source": "espn",
    "score": "1 - 0",
-   "minute": "39'"
+   "minute": "69'"
   },
   {
    "id": 401915627,
@@ -794,8 +793,8 @@
     }
    ],
    "source": "espn",
-   "score": "3 - 0",
-   "minute": "39'"
+   "score": "5 - 0",
+   "minute": "72'"
   },
   {
    "id": 401915626,
@@ -845,8 +844,8 @@
     }
    ],
    "source": "espn",
-   "score": "2 - 0",
-   "minute": "38'"
+   "score": "3 - 0",
+   "minute": "70'"
   },
   {
    "id": 401915623,
@@ -896,8 +895,8 @@
     }
    ],
    "source": "espn",
-   "score": "0 - 1",
-   "minute": "39'"
+   "score": "0 - 4",
+   "minute": "72'"
   },
   {
    "id": 401915614,
@@ -947,8 +946,8 @@
     }
    ],
    "source": "espn",
-   "score": "2 - 1",
-   "minute": "40'"
+   "score": "4 - 2",
+   "minute": "73'"
   },
   {
    "id": 401915615,
@@ -998,8 +997,8 @@
     }
    ],
    "source": "espn",
-   "score": "1 - 0",
-   "minute": "39'"
+   "score": "3 - 0",
+   "minute": "71'"
   },
   {
    "id": 401915625,
@@ -1050,7 +1049,7 @@
    ],
    "source": "espn",
    "score": "2 - 0",
-   "minute": "39'"
+   "minute": "70'"
   },
   {
    "id": 401915730,
@@ -1101,7 +1100,7 @@
    ],
    "source": "espn",
    "score": "0 - 0",
-   "minute": "39'"
+   "minute": "70'"
   },
   {
    "id": 401915729,
@@ -1151,8 +1150,8 @@
     }
    ],
    "source": "espn",
-   "score": "1 - 0",
-   "minute": "39'"
+   "score": "3 - 0",
+   "minute": "72'"
   },
   {
    "id": 401915624,
@@ -1203,7 +1202,7 @@
    ],
    "source": "espn",
    "score": "1 - 0",
-   "minute": "39'"
+   "minute": "72'"
   },
   {
    "id": 401915619,
@@ -1254,7 +1253,7 @@
    ],
    "source": "espn",
    "score": "0 - 0",
-   "minute": "39'"
+   "minute": "70'"
   },
   {
    "id": 401915621,
@@ -1305,7 +1304,7 @@
    ],
    "source": "espn",
    "score": "0 - 0",
-   "minute": "39'"
+   "minute": "69'"
   },
   {
    "id": 401915618,
@@ -1355,8 +1354,8 @@
     }
    ],
    "source": "espn",
-   "score": "1 - 1",
-   "minute": "39'"
+   "score": "2 - 0",
+   "minute": "68'"
   },
   {
    "id": 401915620,
@@ -1406,8 +1405,8 @@
     }
    ],
    "source": "espn",
-   "score": "0 - 0",
-   "minute": "39'"
+   "score": "0 - 2",
+   "minute": "66'"
   },
   {
    "id": 401915617,
@@ -1458,7 +1457,7 @@
    ],
    "source": "espn",
    "score": "0 - 1",
-   "minute": "39'"
+   "minute": "71'"
   },
   {
    "id": 401915616,
@@ -1508,8 +1507,8 @@
     }
    ],
    "source": "espn",
-   "score": "0 - 1",
-   "minute": "39'"
+   "score": "1 - 1",
+   "minute": "71'"
   },
   {
    "id": 401915622,
@@ -1559,8 +1558,8 @@
     }
    ],
    "source": "espn",
-   "score": "0 - 0",
-   "minute": "39'"
+   "score": "1 - 1",
+   "minute": "72'"
   },
   {
    "id": 401915613,
@@ -1610,8 +1609,8 @@
     }
    ],
    "source": "espn",
-   "score": "0 - 1",
-   "minute": "39'"
+   "score": "0 - 2",
+   "minute": "72'"
   },
   {
    "id": 401938070,
@@ -1661,8 +1660,8 @@
     }
    ],
    "source": "espn",
-   "score": "0 - 3",
-   "minute": "38'"
+   "score": "0 - 5",
+   "minute": "68'"
   },
   {
    "id": 401938083,
@@ -1711,8 +1710,8 @@
     }
    ],
    "source": "espn",
-   "score": "0 - 1",
-   "minute": "39'"
+   "score": "0 - 2",
+   "minute": "74'"
   },
   {
    "id": 401900849,
