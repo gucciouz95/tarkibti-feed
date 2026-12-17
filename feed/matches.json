@@ -1,7 +1,7 @@
 {
  "meta": {
   "sample": false,
-  "generatedAt": "2026-12-17T21:59:54+02:00",
+  "generatedAt": "2026-12-17T22:40:09+02:00",
   "timezone": "Africa/Cairo",
   "source": "ESPN scoreboard (per-league) + TheSportsDB (Egyptian PL); broadcast channels: Tarkibti curated rights mapping",
   "note": "مباريات حقيقية — القنوات الناقلة حسب حقوق البث المعتادة لكل بطولة، ورقم قناة beIN الدقيق بيعلنه الناقل قبل الماتش.",
@@ -599,7 +599,7 @@
    "dayOffset": 0,
    "date": "2026-12-17",
    "time": "20:00",
-   "status": "live",
+   "status": "finished",
    "competition": {
     "code": "CDR",
     "name": "كأس ملك إسبانيا"
@@ -642,8 +642,7 @@
     }
    ],
    "source": "espn",
-   "score": "2 - 1",
-   "minute": "92'"
+   "score": "2 - 4"
   },
   {
    "id": 401938073,
@@ -694,14 +693,14 @@
    ],
    "source": "espn",
    "score": "1 - 1",
-   "minute": "90'+5'"
+   "minute": "120'+1'"
   },
   {
    "id": 401915731,
    "dayOffset": 0,
    "date": "2026-12-17",
    "time": "22:00",
-   "status": "upcoming",
+   "status": "live",
    "competition": {
     "code": "ECL",
     "name": "دوري المؤتمر الأوروبي"
@@ -743,14 +742,16 @@
      "symbolRate": 27500
     }
    ],
-   "source": "espn"
+   "source": "espn",
+   "score": "1 - 0",
+   "minute": "39'"
   },
   {
    "id": 401915627,
    "dayOffset": 0,
    "date": "2026-12-17",
    "time": "22:00",
-   "status": "upcoming",
+   "status": "live",
    "competition": {
     "code": "ECL",
     "name": "دوري المؤتمر الأوروبي"
@@ -792,14 +793,16 @@
      "symbolRate": 27500
     }
    ],
-   "source": "espn"
+   "source": "espn",
+   "score": "3 - 0",
+   "minute": "39'"
   },
   {
    "id": 401915626,
    "dayOffset": 0,
    "date": "2026-12-17",
    "time": "22:00",
-   "status": "upcoming",
+   "status": "live",
    "competition": {
     "code": "ECL",
     "name": "دوري المؤتمر الأوروبي"
@@ -841,14 +844,16 @@
      "symbolRate": 27500
     }
    ],
-   "source": "espn"
+   "source": "espn",
+   "score": "2 - 0",
+   "minute": "38'"
   },
   {
    "id": 401915623,
    "dayOffset": 0,
    "date": "2026-12-17",
    "time": "22:00",
-   "status": "upcoming",
+   "status": "live",
    "competition": {
     "code": "ECL",
     "name": "دوري المؤتمر الأوروبي"
@@ -890,14 +895,16 @@
      "symbolRate": 27500
     }
    ],
-   "source": "espn"
+   "source": "espn",
+   "score": "0 - 1",
+   "minute": "39'"
   },
   {
    "id": 401915614,
    "dayOffset": 0,
    "date": "2026-12-17",
    "time": "22:00",
-   "status": "upcoming",
+   "status": "live",
    "competition": {
     "code": "ECL",
     "name": "دوري المؤتمر الأوروبي"
@@ -939,14 +946,16 @@
      "symbolRate": 27500
     }
    ],
-   "source": "espn"
+   "source": "espn",
+   "score": "2 - 1",
+   "minute": "40'"
   },
   {
    "id": 401915615,
    "dayOffset": 0,
    "date": "2026-12-17",
    "time": "22:00",
-   "status": "upcoming",
+   "status": "live",
    "competition": {
     "code": "ECL",
     "name": "دوري المؤتمر الأوروبي"
@@ -988,14 +997,16 @@
      "symbolRate": 27500
     }
    ],
-   "source": "espn"
+   "source": "espn",
+   "score": "1 - 0",
+   "minute": "39'"
   },
   {
    "id": 401915625,
    "dayOffset": 0,
    "date": "2026-12-17",
    "time": "22:00",
-   "status": "upcoming",
+   "status": "live",
    "competition": {
     "code": "ECL",
     "name": "دوري المؤتمر الأوروبي"
@@ -1037,14 +1048,16 @@
      "symbolRate": 27500
     }
    ],
-   "source": "espn"
+   "source": "espn",
+   "score": "2 - 0",
+   "minute": "39'"
   },
   {
    "id": 401915730,
    "dayOffset": 0,
    "date": "2026-12-17",
    "time": "22:00",
-   "status": "upcoming",
+   "status": "live",
    "competition": {
     "code": "ECL",
     "name": "دوري المؤتمر الأوروبي"
@@ -1086,14 +1099,16 @@
      "symbolRate": 27500
     }
    ],
-   "source": "espn"
+   "source": "espn",
+   "score": "0 - 0",
+   "minute": "39'"
   },
   {
    "id": 401915729,
    "dayOffset": 0,
    "date": "2026-12-17",
    "time": "22:00",
-   "status": "upcoming",
+   "status": "live",
    "competition": {
     "code": "ECL",
     "name": "دوري المؤتمر الأوروبي"
@@ -1135,14 +1150,16 @@
      "symbolRate": 27500
     }
    ],
-   "source": "espn"
+   "source": "espn",
+   "score": "1 - 0",
+   "minute": "39'"
   },
   {
    "id": 401915624,
    "dayOffset": 0,
    "date": "2026-12-17",
    "time": "22:00",
-   "status": "upcoming",
+   "status": "live",
    "competition": {
     "code": "ECL",
     "name": "دوري المؤتمر الأوروبي"
@@ -1184,14 +1201,16 @@
      "symbolRate": 27500
     }
    ],
-   "source": "espn"
+   "source": "espn",
+   "score": "1 - 0",
+   "minute": "39'"
   },
   {
    "id": 401915619,
    "dayOffset": 0,
    "date": "2026-12-17",
    "time": "22:00",
-   "status": "upcoming",
+   "status": "live",
    "competition": {
     "code": "ECL",
     "name": "دوري المؤتمر الأوروبي"
@@ -1233,14 +1252,16 @@
      "symbolRate": 27500
     }
    ],
-   "source": "espn"
+   "source": "espn",
+   "score": "0 - 0",
+   "minute": "39'"
   },
   {
    "id": 401915621,
    "dayOffset": 0,
    "date": "2026-12-17",
    "time": "22:00",
-   "status": "upcoming",
+   "status": "live",
    "competition": {
     "code": "ECL",
     "name": "دوري المؤتمر الأوروبي"
@@ -1282,14 +1303,16 @@
      "symbolRate": 27500
     }
    ],
-   "source": "espn"
+   "source": "espn",
+   "score": "0 - 0",
+   "minute": "39'"
   },
   {
    "id": 401915618,
    "dayOffset": 0,
    "date": "2026-12-17",
    "time": "22:00",
-   "status": "upcoming",
+   "status": "live",
    "competition": {
     "code": "ECL",
     "name": "دوري المؤتمر الأوروبي"
@@ -1331,14 +1354,16 @@
      "symbolRate": 27500
     }
    ],
-   "source": "espn"
+   "source": "espn",
+   "score": "1 - 1",
+   "minute": "39'"
   },
   {
    "id": 401915620,
    "dayOffset": 0,
    "date": "2026-12-17",
    "time": "22:00",
-   "status": "upcoming",
+   "status": "live",
    "competition": {
     "code": "ECL",
     "name": "دوري المؤتمر الأوروبي"
@@ -1380,14 +1405,16 @@
      "symbolRate": 27500
     }
    ],
-   "source": "espn"
+   "source": "espn",
+   "score": "0 - 0",
+   "minute": "39'"
   },
   {
    "id": 401915617,
    "dayOffset": 0,
    "date": "2026-12-17",
    "time": "22:00",
-   "status": "upcoming",
+   "status": "live",
    "competition": {
     "code": "ECL",
     "name": "دوري المؤتمر الأوروبي"
@@ -1429,14 +1456,16 @@
      "symbolRate": 27500
     }
    ],
-   "source": "espn"
+   "source": "espn",
+   "score": "0 - 1",
+   "minute": "39'"
   },
   {
    "id": 401915616,
    "dayOffset": 0,
    "date": "2026-12-17",
    "time": "22:00",
-   "status": "upcoming",
+   "status": "live",
    "competition": {
     "code": "ECL",
     "name": "دوري المؤتمر الأوروبي"
@@ -1478,14 +1507,16 @@
      "symbolRate": 27500
     }
    ],
-   "source": "espn"
+   "source": "espn",
+   "score": "0 - 1",
+   "minute": "39'"
   },
   {
    "id": 401915622,
    "dayOffset": 0,
    "date": "2026-12-17",
    "time": "22:00",
-   "status": "upcoming",
+   "status": "live",
    "competition": {
     "code": "ECL",
     "name": "دوري المؤتمر الأوروبي"
@@ -1527,14 +1558,16 @@
      "symbolRate": 27500
     }
    ],
-   "source": "espn"
+   "source": "espn",
+   "score": "0 - 0",
+   "minute": "39'"
   },
   {
    "id": 401915613,
    "dayOffset": 0,
    "date": "2026-12-17",
    "time": "22:00",
-   "status": "upcoming",
+   "status": "live",
    "competition": {
     "code": "ECL",
     "name": "دوري المؤتمر الأوروبي"
@@ -1576,14 +1609,16 @@
      "symbolRate": 27500
     }
    ],
-   "source": "espn"
+   "source": "espn",
+   "score": "0 - 1",
+   "minute": "39'"
   },
   {
    "id": 401938070,
    "dayOffset": 0,
    "date": "2026-12-17",
    "time": "22:00",
-   "status": "upcoming",
+   "status": "live",
    "competition": {
     "code": "CDR",
     "name": "كأس ملك إسبانيا"
@@ -1625,14 +1660,16 @@
      "symbolRate": 27500
     }
    ],
-   "source": "espn"
+   "source": "espn",
+   "score": "0 - 3",
+   "minute": "38'"
   },
   {
    "id": 401938083,
    "dayOffset": 0,
    "date": "2026-12-17",
    "time": "22:00",
-   "status": "upcoming",
+   "status": "live",
    "competition": {
     "code": "CDR",
     "name": "كأس ملك إسبانيا"
@@ -1673,7 +1710,9 @@
      "symbolRate": 27500
     }
    ],
-   "source": "espn"
+   "source": "espn",
+   "score": "0 - 1",
+   "minute": "39'"
   },
   {
    "id": 401900849,
