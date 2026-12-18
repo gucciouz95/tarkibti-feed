@@ -1,7 +1,7 @@
 {
  "meta": {
   "sample": false,
-  "generatedAt": "2026-12-18T22:06:27+02:00",
+  "generatedAt": "2026-12-18T23:04:34+02:00",
   "timezone": "Africa/Cairo",
   "source": "ESPN scoreboard (per-league) + TheSportsDB (Egyptian PL); broadcast channels: Tarkibti curated rights mapping",
   "note": "مباريات حقيقية — القنوات الناقلة حسب حقوق البث المعتادة لكل بطولة، ورقم قناة beIN الدقيق بيعلنه الناقل قبل الماتش.",
@@ -1642,7 +1642,7 @@
    "dayOffset": 0,
    "date": "2026-12-18",
    "time": "21:00",
-   "status": "live",
+   "status": "finished",
    "competition": {
     "code": "NED",
     "name": "الدوري الهولندي"
@@ -1685,15 +1685,14 @@
     }
    ],
    "source": "espn",
-   "score": "2 - 0",
-   "minute": "49'"
+   "score": "2 - 0"
   },
   {
    "id": 401932154,
    "dayOffset": 0,
    "date": "2026-12-18",
    "time": "21:00",
-   "status": "live",
+   "status": "finished",
    "competition": {
     "code": "CAF_CL",
     "name": "دوري أبطال أفريقيا"
@@ -1735,8 +1734,7 @@
     }
    ],
    "source": "espn",
-   "score": "3 - 1",
-   "minute": "45'+5'"
+   "score": "4 - 3"
   },
   {
    "id": 401884700,
@@ -1797,8 +1795,8 @@
     }
    ],
    "source": "espn",
-   "score": "1 - 0",
-   "minute": "36'"
+   "score": "2 - 0",
+   "minute": "75'"
   },
   {
    "id": 401874996,
@@ -1848,8 +1846,8 @@
     }
    ],
    "source": "espn",
-   "score": "0 - 2",
-   "minute": "19'"
+   "score": "1 - 3",
+   "minute": "59'"
   },
   {
    "id": 401937569,
@@ -1898,8 +1896,8 @@
     }
    ],
    "source": "espn",
-   "score": "0 - 0",
-   "minute": "18'"
+   "score": "1 - 0",
+   "minute": "57'"
   },
   {
    "id": 401937571,
@@ -1949,8 +1947,8 @@
     }
    ],
    "source": "espn",
-   "score": "1 - 0",
-   "minute": "21'"
+   "score": "4 - 0",
+   "minute": "61'"
   },
   {
    "id": 401937581,
@@ -1999,8 +1997,8 @@
     }
    ],
    "source": "espn",
-   "score": "0 - 1",
-   "minute": "21'"
+   "score": "0 - 6",
+   "minute": "63'"
   },
   {
    "id": 401937579,
@@ -2049,8 +2047,8 @@
     }
    ],
    "source": "espn",
-   "score": "0 - 0",
-   "minute": "21'"
+   "score": "0 - 3",
+   "minute": "59'"
   },
   {
    "id": 401937593,
@@ -2100,8 +2098,8 @@
     }
    ],
    "source": "espn",
-   "score": "1 - 0",
-   "minute": "20'"
+   "score": "2 - 0",
+   "minute": "60'"
   },
   {
    "id": 401937563,
@@ -2150,8 +2148,8 @@
     }
    ],
    "source": "espn",
-   "score": "0 - 0",
-   "minute": "6'"
+   "score": "0 - 1",
+   "minute": "46'"
   },
   {
    "id": 401888217,
