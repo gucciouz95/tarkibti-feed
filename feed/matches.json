@@ -1,7 +1,7 @@
 {
  "meta": {
   "sample": false,
-  "generatedAt": "2026-12-18T17:33:03+02:00",
+  "generatedAt": "2026-12-18T18:30:31+02:00",
   "timezone": "Africa/Cairo",
   "source": "ESPN scoreboard (per-league) + TheSportsDB (Egyptian PL); broadcast channels: Tarkibti curated rights mapping",
   "note": "مباريات حقيقية — القنوات الناقلة حسب حقوق البث المعتادة لكل بطولة، ورقم قناة beIN الدقيق بيعلنه الناقل قبل الماتش.",
@@ -1154,7 +1154,8 @@
    "homeTeam": {
     "name": "Real Ávila",
     "nameEn": "Real Ávila",
-    "crest": ""
+    "crest": "",
+    "crestUrl": "https://a.espncdn.com/guid/181b12e8-1cad-3b77-82d2-2820f9e97375/logos/default.png"
    },
    "awayTeam": {
     "name": "ريال مدريد",
@@ -1266,15 +1267,15 @@
     }
    ],
    "source": "espn",
-   "score": "1 - 0",
-   "minute": "45'+3'"
+   "score": "2 - 0",
+   "minute": "84'"
   },
   {
    "id": 401932134,
    "dayOffset": 0,
    "date": "2026-12-18",
    "time": "18:00",
-   "status": "upcoming",
+   "status": "live",
    "competition": {
     "code": "CAF_CL",
     "name": "دوري أبطال أفريقيا"
@@ -1314,7 +1315,9 @@
      "symbolRate": 27500
     }
    ],
-   "source": "espn"
+   "source": "espn",
+   "score": "1 - 1",
+   "minute": "30'"
   },
   {
    "id": 401888363,
