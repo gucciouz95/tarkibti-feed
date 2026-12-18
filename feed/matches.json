@@ -1,7 +1,7 @@
 {
  "meta": {
   "sample": false,
-  "generatedAt": "2026-12-18T19:29:23+02:00",
+  "generatedAt": "2026-12-18T20:02:22+02:00",
   "timezone": "Africa/Cairo",
   "source": "ESPN scoreboard (per-league) + TheSportsDB (Egyptian PL); broadcast channels: Tarkibti curated rights mapping",
   "note": "مباريات حقيقية — القنوات الناقلة حسب حقوق البث المعتادة لكل بطولة، ورقم قناة beIN الدقيق بيعلنه الناقل قبل الماتش.",
@@ -1274,7 +1274,7 @@
    "dayOffset": 0,
    "date": "2026-12-18",
    "time": "18:00",
-   "status": "live",
+   "status": "finished",
    "competition": {
     "code": "CAF_CL",
     "name": "دوري أبطال أفريقيا"
@@ -1315,8 +1315,7 @@
     }
    ],
    "source": "espn",
-   "score": "1 - 1",
-   "minute": "72'"
+   "score": "1 - 1"
   },
   {
    "id": 401888363,
@@ -1378,7 +1377,7 @@
    ],
    "source": "espn",
    "score": "3 - 0",
-   "minute": "28'"
+   "minute": "45'"
   },
   {
    "id": 401888219,
@@ -1440,7 +1439,7 @@
    ],
    "source": "espn",
    "score": "0 - 0",
-   "minute": "27'"
+   "minute": "45'"
   },
   {
    "id": 401937565,
@@ -1490,8 +1489,8 @@
     }
    ],
    "source": "espn",
-   "score": "0 - 0",
-   "minute": "29'"
+   "score": "1 - 0",
+   "minute": "45'+2'"
   },
   {
    "id": 401937562,
@@ -1541,7 +1540,7 @@
    ],
    "source": "espn",
    "score": "1 - 0",
-   "minute": "25'"
+   "minute": "45'+1'"
   },
   {
    "id": 401937597,
@@ -1591,14 +1590,14 @@
    ],
    "source": "espn",
    "score": "0 - 1",
-   "minute": "29'"
+   "minute": "45'+2'"
   },
   {
    "id": 401875016,
    "dayOffset": 0,
    "date": "2026-12-18",
    "time": "19:30",
-   "status": "upcoming",
+   "status": "live",
    "competition": {
     "code": "SA",
     "name": "الدوري الإيطالي"
@@ -1640,7 +1639,9 @@
      "symbolRate": 30000
     }
    ],
-   "source": "espn"
+   "source": "espn",
+   "score": "0 - 1",
+   "minute": "30'"
   },
   {
    "id": 401875503,
