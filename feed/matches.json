@@ -1,7 +1,7 @@
 {
  "meta": {
   "sample": false,
-  "generatedAt": "2026-12-18T20:02:22+02:00",
+  "generatedAt": "2026-12-18T21:18:43+02:00",
   "timezone": "Africa/Cairo",
   "source": "ESPN scoreboard (per-league) + TheSportsDB (Egyptian PL); broadcast channels: Tarkibti curated rights mapping",
   "note": "مباريات حقيقية — القنوات الناقلة حسب حقوق البث المعتادة لكل بطولة، ورقم قناة beIN الدقيق بيعلنه الناقل قبل الماتش.",
@@ -1322,7 +1322,7 @@
    "dayOffset": 0,
    "date": "2026-12-18",
    "time": "19:00",
-   "status": "live",
+   "status": "finished",
    "competition": {
     "code": "TUR",
     "name": "الدوري التركي"
@@ -1376,15 +1376,14 @@
     }
    ],
    "source": "espn",
-   "score": "3 - 0",
-   "minute": "45'"
+   "score": "3 - 0"
   },
   {
    "id": 401888219,
    "dayOffset": 0,
    "date": "2026-12-18",
    "time": "19:00",
-   "status": "live",
+   "status": "finished",
    "competition": {
     "code": "TUR",
     "name": "الدوري التركي"
@@ -1438,15 +1437,14 @@
     }
    ],
    "source": "espn",
-   "score": "0 - 0",
-   "minute": "45'"
+   "score": "0 - 0"
   },
   {
    "id": 401937565,
    "dayOffset": 0,
    "date": "2026-12-18",
    "time": "19:00",
-   "status": "live",
+   "status": "finished",
    "competition": {
     "code": "CDF",
     "name": "كأس فرنسا"
@@ -1489,8 +1487,7 @@
     }
    ],
    "source": "espn",
-   "score": "1 - 0",
-   "minute": "45'+2'"
+   "score": "3 - 1"
   },
   {
    "id": 401937562,
@@ -1539,15 +1536,15 @@
     }
    ],
    "source": "espn",
-   "score": "1 - 0",
-   "minute": "45'+1'"
+   "score": "1 - 1",
+   "minute": "97'"
   },
   {
    "id": 401937597,
    "dayOffset": 0,
    "date": "2026-12-18",
    "time": "19:00",
-   "status": "live",
+   "status": "finished",
    "competition": {
     "code": "CDF",
     "name": "كأس فرنسا"
@@ -1589,8 +1586,7 @@
     }
    ],
    "source": "espn",
-   "score": "0 - 1",
-   "minute": "45'+2'"
+   "score": "2 - 2"
   },
   {
    "id": 401875016,
@@ -1640,15 +1636,15 @@
     }
    ],
    "source": "espn",
-   "score": "0 - 1",
-   "minute": "30'"
+   "score": "2 - 6",
+   "minute": "89'"
   },
   {
    "id": 401875503,
    "dayOffset": 0,
    "date": "2026-12-18",
    "time": "21:00",
-   "status": "upcoming",
+   "status": "live",
    "competition": {
     "code": "NED",
     "name": "الدوري الهولندي"
@@ -1690,14 +1686,16 @@
      "symbolRate": 27500
     }
    ],
-   "source": "espn"
+   "source": "espn",
+   "score": "0 - 0",
+   "minute": "17'"
   },
   {
    "id": 401932154,
    "dayOffset": 0,
    "date": "2026-12-18",
    "time": "21:00",
-   "status": "upcoming",
+   "status": "live",
    "competition": {
     "code": "CAF_CL",
     "name": "دوري أبطال أفريقيا"
@@ -1738,7 +1736,9 @@
      "symbolRate": 27500
     }
    ],
-   "source": "espn"
+   "source": "espn",
+   "score": "1 - 0",
+   "minute": "18'"
   },
   {
    "id": 401884700,
