@@ -1,7 +1,7 @@
 {
  "meta": {
   "sample": false,
-  "generatedAt": "2026-12-19T14:36:42+02:00",
+  "generatedAt": "2026-12-19T15:35:22+02:00",
   "timezone": "Africa/Cairo",
   "source": "ESPN scoreboard (per-league) + TheSportsDB (Egyptian PL); broadcast channels: Tarkibti curated rights mapping",
   "note": "مباريات حقيقية — القنوات الناقلة حسب حقوق البث المعتادة لكل بطولة، ورقم قناة beIN الدقيق بيعلنه الناقل قبل الماتش.",
@@ -1073,7 +1073,7 @@
    ],
    "source": "espn",
    "score": "1 - 0",
-   "minute": "34'"
+   "minute": "75'"
   },
   {
    "id": 401879203,
@@ -1156,15 +1156,15 @@
     }
    ],
    "source": "espn",
-   "score": "1 - 0",
-   "minute": "7'"
+   "score": "1 - 1",
+   "minute": "45'+6'"
   },
   {
    "id": 401882758,
    "dayOffset": 0,
    "date": "2026-12-19",
    "time": "15:00",
-   "status": "upcoming",
+   "status": "live",
    "competition": {
     "code": "PD",
     "name": "الدوري الإسباني"
@@ -1217,14 +1217,16 @@
      "symbolRate": 30000
     }
    ],
-   "source": "espn"
+   "source": "espn",
+   "score": "1 - 0",
+   "minute": "34'"
   },
   {
    "id": 401888218,
    "dayOffset": 0,
    "date": "2026-12-19",
    "time": "15:00",
-   "status": "upcoming",
+   "status": "live",
    "competition": {
     "code": "TUR",
     "name": "الدوري التركي"
@@ -1277,7 +1279,9 @@
      "symbolRate": 30000
     }
    ],
-   "source": "espn"
+   "source": "espn",
+   "score": "0 - 1",
+   "minute": "35'"
   },
   {
    "id": 401874973,
