@@ -1,7 +1,7 @@
 {
  "meta": {
   "sample": false,
-  "generatedAt": "2026-12-19T19:05:16+02:00",
+  "generatedAt": "2026-12-19T19:55:23+02:00",
   "timezone": "Africa/Cairo",
   "source": "ESPN scoreboard (per-league) + TheSportsDB (Egyptian PL); broadcast channels: Tarkibti curated rights mapping",
   "note": "مباريات حقيقية — القنوات الناقلة حسب حقوق البث المعتادة لكل بطولة، ورقم قناة beIN الدقيق بيعلنه الناقل قبل الماتش.",
@@ -2072,7 +2072,7 @@
    "dayOffset": 0,
    "date": "2026-12-19",
    "time": "17:15",
-   "status": "live",
+   "status": "finished",
    "competition": {
     "code": "PD",
     "name": "الدوري الإسباني"
@@ -2126,15 +2126,14 @@
     }
    ],
    "source": "espn",
-   "score": "0 - 2",
-   "minute": "88'"
+   "score": "0 - 2"
   },
   {
    "id": 401875511,
    "dayOffset": 0,
    "date": "2026-12-19",
    "time": "17:30",
-   "status": "live",
+   "status": "finished",
    "competition": {
     "code": "NED",
     "name": "الدوري الهولندي"
@@ -2177,15 +2176,14 @@
     }
    ],
    "source": "espn",
-   "score": "1 - 2",
-   "minute": "77'"
+   "score": "1 - 3"
   },
   {
    "id": 401888216,
    "dayOffset": 0,
    "date": "2026-12-19",
    "time": "18:00",
-   "status": "live",
+   "status": "finished",
    "competition": {
     "code": "TUR",
     "name": "الدوري التركي"
@@ -2239,8 +2237,7 @@
     }
    ],
    "source": "espn",
-   "score": "1 - 0",
-   "minute": "45'+2'"
+   "score": "1 - 1"
   },
   {
    "id": 401932152,
@@ -2289,7 +2286,7 @@
    ],
    "source": "espn",
    "score": "3 - 1",
-   "minute": "45'+4'"
+   "minute": "90'+5'"
   },
   {
    "id": 401932153,
@@ -2337,8 +2334,8 @@
     }
    ],
    "source": "espn",
-   "score": "0 - 0",
-   "minute": "45'"
+   "score": "0 - 1",
+   "minute": "69'"
   },
   {
    "id": 401875044,
@@ -2388,8 +2385,8 @@
     }
    ],
    "source": "espn",
-   "score": "0 - 0",
-   "minute": "4'"
+   "score": "1 - 0",
+   "minute": "45'+4'"
   },
   {
    "id": 401937572,
@@ -2439,7 +2436,7 @@
    ],
    "source": "espn",
    "score": "0 - 0",
-   "minute": "4'"
+   "minute": "45'"
   },
   {
    "id": 401937576,
@@ -2489,7 +2486,7 @@
    ],
    "source": "espn",
    "score": "0 - 0",
-   "minute": "4'"
+   "minute": "45'"
   },
   {
    "id": 401937582,
@@ -2539,7 +2536,7 @@
    ],
    "source": "espn",
    "score": "0 - 0",
-   "minute": "5'"
+   "minute": "45'+2'"
   },
   {
    "id": 401937560,
@@ -2588,8 +2585,8 @@
     }
    ],
    "source": "espn",
-   "score": "0 - 0",
-   "minute": "5'"
+   "score": "0 - 3",
+   "minute": "45'+2'"
   },
   {
    "id": 401937564,
@@ -2639,14 +2636,14 @@
    ],
    "source": "espn",
    "score": "0 - 0",
-   "minute": "5'"
+   "minute": "45'+1'"
   },
   {
    "id": 401884699,
    "dayOffset": 0,
    "date": "2026-12-19",
    "time": "19:30",
-   "status": "upcoming",
+   "status": "live",
    "competition": {
     "code": "BL",
     "name": "الدوري الألماني"
@@ -2699,14 +2696,16 @@
      "symbolRate": 30000
     }
    ],
-   "source": "espn"
+   "source": "espn",
+   "score": "1 - 0",
+   "minute": "25'"
   },
   {
    "id": 401882760,
    "dayOffset": 0,
    "date": "2026-12-19",
    "time": "19:30",
-   "status": "upcoming",
+   "status": "live",
    "competition": {
     "code": "PD",
     "name": "الدوري الإسباني"
@@ -2759,14 +2758,16 @@
      "symbolRate": 30000
     }
    ],
-   "source": "espn"
+   "source": "espn",
+   "score": "1 - 1",
+   "minute": "24'"
   },
   {
    "id": 401879200,
    "dayOffset": 0,
    "date": "2026-12-19",
    "time": "19:30",
-   "status": "upcoming",
+   "status": "live",
    "competition": {
     "code": "PL",
     "name": "الدوري الإنجليزي"
@@ -2841,14 +2842,16 @@
      "symbolRate": 30000
     }
    ],
-   "source": "espn"
+   "source": "espn",
+   "score": "0 - 0",
+   "minute": "25'"
   },
   {
    "id": 401875508,
    "dayOffset": 0,
    "date": "2026-12-19",
    "time": "19:45",
-   "status": "upcoming",
+   "status": "live",
    "competition": {
     "code": "NED",
     "name": "الدوري الهولندي"
@@ -2890,7 +2893,9 @@
      "symbolRate": 27500
     }
    ],
-   "source": "espn"
+   "source": "espn",
+   "score": "0 - 0",
+   "minute": "8'"
   },
   {
    "id": 401885366,
