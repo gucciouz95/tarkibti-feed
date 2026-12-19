@@ -1,7 +1,7 @@
 {
  "meta": {
   "sample": false,
-  "generatedAt": "2026-12-19T17:32:41+02:00",
+  "generatedAt": "2026-12-19T18:28:54+02:00",
   "timezone": "Africa/Cairo",
   "source": "ESPN scoreboard (per-league) + TheSportsDB (Egyptian PL); broadcast channels: Tarkibti curated rights mapping",
   "note": "مباريات حقيقية — القنوات الناقلة حسب حقوق البث المعتادة لكل بطولة، ورقم قناة beIN الدقيق بيعلنه الناقل قبل الماتش.",
@@ -1284,7 +1284,7 @@
    "dayOffset": 0,
    "date": "2026-12-19",
    "time": "16:00",
-   "status": "live",
+   "status": "finished",
    "competition": {
     "code": "SA",
     "name": "الدوري الإيطالي"
@@ -1327,15 +1327,14 @@
     }
    ],
    "source": "espn",
-   "score": "1 - 1",
-   "minute": "75'"
+   "score": "4 - 1"
   },
   {
    "id": 401884698,
    "dayOffset": 0,
    "date": "2026-12-19",
    "time": "16:30",
-   "status": "live",
+   "status": "finished",
    "competition": {
     "code": "BL",
     "name": "الدوري الألماني"
@@ -1389,15 +1388,14 @@
     }
    ],
    "source": "espn",
-   "score": "1 - 0",
-   "minute": "45'+3'"
+   "score": "4 - 1"
   },
   {
    "id": 401884696,
    "dayOffset": 0,
    "date": "2026-12-19",
    "time": "16:30",
-   "status": "live",
+   "status": "finished",
    "competition": {
     "code": "BL",
     "name": "الدوري الألماني"
@@ -1451,15 +1449,14 @@
     }
    ],
    "source": "espn",
-   "score": "0 - 1",
-   "minute": "45'+3'"
+   "score": "3 - 2"
   },
   {
    "id": 401884695,
    "dayOffset": 0,
    "date": "2026-12-19",
    "time": "16:30",
-   "status": "live",
+   "status": "finished",
    "competition": {
     "code": "BL",
     "name": "الدوري الألماني"
@@ -1513,15 +1510,14 @@
     }
    ],
    "source": "espn",
-   "score": "2 - 1",
-   "minute": "45'+3'"
+   "score": "2 - 2"
   },
   {
    "id": 401884692,
    "dayOffset": 0,
    "date": "2026-12-19",
    "time": "16:30",
-   "status": "live",
+   "status": "finished",
    "competition": {
     "code": "BL",
     "name": "الدوري الألماني"
@@ -1575,15 +1571,14 @@
     }
    ],
    "source": "espn",
-   "score": "0 - 0",
-   "minute": "45'+1'"
+   "score": "1 - 1"
   },
   {
    "id": 401937594,
    "dayOffset": 0,
    "date": "2026-12-19",
    "time": "16:30",
-   "status": "live",
+   "status": "finished",
    "competition": {
     "code": "CDF",
     "name": "كأس فرنسا"
@@ -1625,15 +1620,14 @@
     }
    ],
    "source": "espn",
-   "score": "0 - 1",
-   "minute": "45'+3'"
+   "score": "2 - 1"
   },
   {
    "id": 401937595,
    "dayOffset": 0,
    "date": "2026-12-19",
    "time": "16:30",
-   "status": "live",
+   "status": "finished",
    "competition": {
     "code": "CDF",
     "name": "كأس فرنسا"
@@ -1675,8 +1669,7 @@
     }
    ],
    "source": "espn",
-   "score": "2 - 0",
-   "minute": "45'+3'"
+   "score": "4 - 0"
   },
   {
    "id": 401937575,
@@ -1725,15 +1718,15 @@
     }
    ],
    "source": "espn",
-   "score": "0 - 1",
-   "minute": "46'"
+   "score": "1 - 1",
+   "minute": "95'"
   },
   {
    "id": 401937561,
    "dayOffset": 0,
    "date": "2026-12-19",
    "time": "16:30",
-   "status": "live",
+   "status": "finished",
    "competition": {
     "code": "CDF",
     "name": "كأس فرنسا"
@@ -1775,8 +1768,7 @@
     }
    ],
    "source": "espn",
-   "score": "1 - 1",
-   "minute": "45'+3'"
+   "score": "4 - 2"
   },
   {
    "id": 401937567,
@@ -1826,7 +1818,7 @@
    ],
    "source": "espn",
    "score": "0 - 1",
-   "minute": "45'+7'"
+   "minute": "90'+2'"
   },
   {
    "id": 401878740,
@@ -1909,8 +1901,8 @@
     }
    ],
    "source": "espn",
-   "score": "0 - 0",
-   "minute": "33'"
+   "score": "1 - 0",
+   "minute": "72'"
   },
   {
    "id": 401879201,
@@ -1994,7 +1986,7 @@
    ],
    "source": "espn",
    "score": "0 - 0",
-   "minute": "33'"
+   "minute": "65'"
   },
   {
    "id": 401879199,
@@ -2077,8 +2069,8 @@
     }
    ],
    "source": "espn",
-   "score": "0 - 0",
-   "minute": "31'"
+   "score": "1 - 0",
+   "minute": "66'"
   },
   {
    "id": 401882757,
@@ -2139,8 +2131,8 @@
     }
    ],
    "source": "espn",
-   "score": "0 - 1",
-   "minute": "15'"
+   "score": "0 - 2",
+   "minute": "52'"
   },
   {
    "id": 401875511,
@@ -2190,15 +2182,15 @@
     }
    ],
    "source": "espn",
-   "score": "0 - 0",
-   "minute": "2'"
+   "score": "1 - 1",
+   "minute": "45'+1'"
   },
   {
    "id": 401888216,
    "dayOffset": 0,
    "date": "2026-12-19",
    "time": "18:00",
-   "status": "upcoming",
+   "status": "live",
    "competition": {
     "code": "TUR",
     "name": "الدوري التركي"
@@ -2251,61 +2243,16 @@
      "symbolRate": 30000
     }
    ],
-   "source": "espn"
-  },
-  {
-   "id": 401932153,
-   "dayOffset": 0,
-   "date": "2026-12-19",
-   "time": "18:00",
-   "status": "upcoming",
-   "competition": {
-    "code": "CAF_CL",
-    "name": "دوري أبطال أفريقيا"
-   },
-   "homeTeam": {
-    "name": "Club Africain",
-    "nameEn": "Club Africain",
-    "crest": ""
-   },
-   "awayTeam": {
-    "name": "MC Alger",
-    "nameEn": "MC Alger",
-    "crest": ""
-   },
-   "stadium": "Stade Olympique de Radès",
-   "broadcast": [
-    {
-     "badgeColor": "#5C2D91",
-     "channel": "beIN Sports",
-     "encryptionSystem": "Irdeto",
-     "free": false,
-     "frequency": 11013,
-     "polarization": "H",
-     "quality": "HD",
-     "satelliteId": "nilesat7",
-     "symbolRate": 27500
-    },
-    {
-     "badgeColor": "#5C2D91",
-     "channel": "beIN Sports",
-     "encryptionSystem": "Irdeto",
-     "free": false,
-     "frequency": 10810,
-     "polarization": "H",
-     "quality": "HD",
-     "satelliteId": "badr26",
-     "symbolRate": 27500
-    }
-   ],
-   "source": "espn"
+   "source": "espn",
+   "score": "1 - 0",
+   "minute": "28'"
   },
   {
    "id": 401932152,
    "dayOffset": 0,
    "date": "2026-12-19",
    "time": "18:00",
-   "status": "upcoming",
+   "status": "live",
    "competition": {
     "code": "CAF_CL",
     "name": "دوري أبطال أفريقيا"
@@ -2345,7 +2292,58 @@
      "symbolRate": 27500
     }
    ],
-   "source": "espn"
+   "source": "espn",
+   "score": "1 - 0",
+   "minute": "28'"
+  },
+  {
+   "id": 401932153,
+   "dayOffset": 0,
+   "date": "2026-12-19",
+   "time": "18:15",
+   "status": "live",
+   "competition": {
+    "code": "CAF_CL",
+    "name": "دوري أبطال أفريقيا"
+   },
+   "homeTeam": {
+    "name": "Club Africain",
+    "nameEn": "Club Africain",
+    "crest": ""
+   },
+   "awayTeam": {
+    "name": "MC Alger",
+    "nameEn": "MC Alger",
+    "crest": ""
+   },
+   "stadium": "Stade Olympique de Radès",
+   "broadcast": [
+    {
+     "badgeColor": "#5C2D91",
+     "channel": "beIN Sports",
+     "encryptionSystem": "Irdeto",
+     "free": false,
+     "frequency": 11013,
+     "polarization": "H",
+     "quality": "HD",
+     "satelliteId": "nilesat7",
+     "symbolRate": 27500
+    },
+    {
+     "badgeColor": "#5C2D91",
+     "channel": "beIN Sports",
+     "encryptionSystem": "Irdeto",
+     "free": false,
+     "frequency": 10810,
+     "polarization": "H",
+     "quality": "HD",
+     "satelliteId": "badr26",
+     "symbolRate": 27500
+    }
+   ],
+   "source": "espn",
+   "score": "0 - 0",
+   "minute": "8'"
   },
   {
    "id": 401875044,
