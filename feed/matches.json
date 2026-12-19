@@ -1,7 +1,7 @@
 {
  "meta": {
   "sample": false,
-  "generatedAt": "2026-12-19T16:26:17+02:00",
+  "generatedAt": "2026-12-19T16:59:06+02:00",
   "timezone": "Africa/Cairo",
   "source": "ESPN scoreboard (per-league) + TheSportsDB (Egyptian PL); broadcast channels: Tarkibti curated rights mapping",
   "note": "مباريات حقيقية — القنوات الناقلة حسب حقوق البث المعتادة لكل بطولة، ورقم قناة beIN الدقيق بيعلنه الناقل قبل الماتش.",
@@ -1079,7 +1079,7 @@
    "dayOffset": 0,
    "date": "2026-12-19",
    "time": "14:30",
-   "status": "live",
+   "status": "finished",
    "competition": {
     "code": "PL",
     "name": "الدوري الإنجليزي"
@@ -1155,15 +1155,14 @@
     }
    ],
    "source": "espn",
-   "score": "1 - 4",
-   "minute": "90'+6'"
+   "score": "1 - 4"
   },
   {
    "id": 401882758,
    "dayOffset": 0,
    "date": "2026-12-19",
    "time": "15:00",
-   "status": "live",
+   "status": "finished",
    "competition": {
     "code": "PD",
     "name": "الدوري الإسباني"
@@ -1217,15 +1216,14 @@
     }
    ],
    "source": "espn",
-   "score": "2 - 0",
-   "minute": "65'"
+   "score": "4 - 0"
   },
   {
    "id": 401888218,
    "dayOffset": 0,
    "date": "2026-12-19",
    "time": "15:00",
-   "status": "live",
+   "status": "finished",
    "competition": {
     "code": "TUR",
     "name": "الدوري التركي"
@@ -1279,8 +1277,7 @@
     }
    ],
    "source": "espn",
-   "score": "1 - 1",
-   "minute": "66'"
+   "score": "1 - 1"
   },
   {
    "id": 401874973,
@@ -1330,15 +1327,15 @@
     }
    ],
    "source": "espn",
-   "score": "0 - 0",
-   "minute": "26'"
+   "score": "0 - 1",
+   "minute": "45'+2'"
   },
   {
    "id": 401884698,
    "dayOffset": 0,
    "date": "2026-12-19",
    "time": "16:30",
-   "status": "upcoming",
+   "status": "live",
    "competition": {
     "code": "BL",
     "name": "الدوري الألماني"
@@ -1391,14 +1388,16 @@
      "symbolRate": 30000
     }
    ],
-   "source": "espn"
+   "source": "espn",
+   "score": "1 - 0",
+   "minute": "29'"
   },
   {
    "id": 401884696,
    "dayOffset": 0,
    "date": "2026-12-19",
    "time": "16:30",
-   "status": "upcoming",
+   "status": "live",
    "competition": {
     "code": "BL",
     "name": "الدوري الألماني"
@@ -1451,14 +1450,16 @@
      "symbolRate": 30000
     }
    ],
-   "source": "espn"
+   "source": "espn",
+   "score": "0 - 1",
+   "minute": "29'"
   },
   {
    "id": 401884695,
    "dayOffset": 0,
    "date": "2026-12-19",
    "time": "16:30",
-   "status": "upcoming",
+   "status": "live",
    "competition": {
     "code": "BL",
     "name": "الدوري الألماني"
@@ -1511,14 +1512,16 @@
      "symbolRate": 30000
     }
    ],
-   "source": "espn"
+   "source": "espn",
+   "score": "2 - 1",
+   "minute": "29'"
   },
   {
    "id": 401884692,
    "dayOffset": 0,
    "date": "2026-12-19",
    "time": "16:30",
-   "status": "upcoming",
+   "status": "live",
    "competition": {
     "code": "BL",
     "name": "الدوري الألماني"
@@ -1571,14 +1574,16 @@
      "symbolRate": 30000
     }
    ],
-   "source": "espn"
+   "source": "espn",
+   "score": "0 - 0",
+   "minute": "28'"
   },
   {
    "id": 401937594,
    "dayOffset": 0,
    "date": "2026-12-19",
    "time": "16:30",
-   "status": "upcoming",
+   "status": "live",
    "competition": {
     "code": "CDF",
     "name": "كأس فرنسا"
@@ -1619,14 +1624,16 @@
      "symbolRate": 27500
     }
    ],
-   "source": "espn"
+   "source": "espn",
+   "score": "0 - 1",
+   "minute": "29'"
   },
   {
    "id": 401937595,
    "dayOffset": 0,
    "date": "2026-12-19",
    "time": "16:30",
-   "status": "upcoming",
+   "status": "live",
    "competition": {
     "code": "CDF",
     "name": "كأس فرنسا"
@@ -1667,14 +1674,16 @@
      "symbolRate": 27500
     }
    ],
-   "source": "espn"
+   "source": "espn",
+   "score": "0 - 0",
+   "minute": "29'"
   },
   {
    "id": 401937575,
    "dayOffset": 0,
    "date": "2026-12-19",
    "time": "16:30",
-   "status": "upcoming",
+   "status": "live",
    "competition": {
     "code": "CDF",
     "name": "كأس فرنسا"
@@ -1715,14 +1724,16 @@
      "symbolRate": 27500
     }
    ],
-   "source": "espn"
+   "source": "espn",
+   "score": "0 - 1",
+   "minute": "30'"
   },
   {
    "id": 401937561,
    "dayOffset": 0,
    "date": "2026-12-19",
    "time": "16:30",
-   "status": "upcoming",
+   "status": "live",
    "competition": {
     "code": "CDF",
     "name": "كأس فرنسا"
@@ -1763,14 +1774,16 @@
      "symbolRate": 27500
     }
    ],
-   "source": "espn"
+   "source": "espn",
+   "score": "1 - 1",
+   "minute": "27'"
   },
   {
    "id": 401937567,
    "dayOffset": 0,
    "date": "2026-12-19",
    "time": "16:30",
-   "status": "upcoming",
+   "status": "live",
    "competition": {
     "code": "CDF",
     "name": "كأس فرنسا"
@@ -1811,7 +1824,9 @@
      "symbolRate": 27500
     }
    ],
-   "source": "espn"
+   "source": "espn",
+   "score": "0 - 0",
+   "minute": "27'"
   },
   {
    "id": 401878740,
