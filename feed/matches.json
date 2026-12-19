@@ -1,7 +1,7 @@
 {
  "meta": {
   "sample": false,
-  "generatedAt": "2026-12-19T23:24:37+02:00",
+  "generatedAt": "2026-12-19T23:57:26+02:00",
   "timezone": "Africa/Cairo",
   "source": "ESPN scoreboard (per-league) + TheSportsDB (Egyptian PL); broadcast channels: Tarkibti curated rights mapping",
   "note": "مباريات حقيقية — القنوات الناقلة حسب حقوق البث المعتادة لكل بطولة، ورقم قناة beIN الدقيق بيعلنه الناقل قبل الماتش.",
@@ -3036,7 +3036,7 @@
    "dayOffset": 0,
    "date": "2026-12-19",
    "time": "21:45",
-   "status": "live",
+   "status": "finished",
    "competition": {
     "code": "SA",
     "name": "الدوري الإيطالي"
@@ -3079,8 +3079,7 @@
     }
    ],
    "source": "espn",
-   "score": "0 - 2",
-   "minute": "79'"
+   "score": "0 - 3"
   },
   {
    "id": 401882762,
@@ -3142,14 +3141,14 @@
    ],
    "source": "espn",
    "score": "3 - 0",
-   "minute": "57'"
+   "minute": "90'"
   },
   {
    "id": 401875510,
    "dayOffset": 0,
    "date": "2026-12-19",
    "time": "22:00",
-   "status": "live",
+   "status": "finished",
    "competition": {
     "code": "NED",
     "name": "الدوري الهولندي"
@@ -3192,15 +3191,14 @@
     }
    ],
    "source": "espn",
-   "score": "0 - 0",
-   "minute": "63'"
+   "score": "0 - 0"
   },
   {
    "id": 401937577,
    "dayOffset": 0,
    "date": "2026-12-19",
    "time": "22:00",
-   "status": "live",
+   "status": "finished",
    "competition": {
     "code": "CDF",
     "name": "كأس فرنسا"
@@ -3242,8 +3240,7 @@
     }
    ],
    "source": "espn",
-   "score": "0 - 3",
-   "minute": "67'"
+   "score": "0 - 6"
   },
   {
    "id": 401885364,
@@ -3294,7 +3291,7 @@
    ],
    "source": "espn",
    "score": "1 - 1",
-   "minute": "45'+6'"
+   "minute": "62'"
   },
   {
    "id": 401888362,
