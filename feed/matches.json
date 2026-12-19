@@ -1,7 +1,7 @@
 {
  "meta": {
   "sample": false,
-  "generatedAt": "2026-12-20T00:28:28+02:00",
+  "generatedAt": "2026-12-20T00:58:51+02:00",
   "timezone": "Africa/Cairo",
   "source": "ESPN scoreboard (per-league) + TheSportsDB (Egyptian PL); broadcast channels: Tarkibti curated rights mapping",
   "note": "مباريات حقيقية — القنوات الناقلة حسب حقوق البث المعتادة لكل بطولة، ورقم قناة beIN الدقيق بيعلنه الناقل قبل الماتش.",
@@ -2294,7 +2294,7 @@
    "dayOffset": -1,
    "date": "2026-12-19",
    "time": "22:30",
-   "status": "live",
+   "status": "finished",
    "competition": {
     "code": "POR",
     "name": "الدوري البرتغالي"
@@ -2337,8 +2337,7 @@
     }
    ],
    "source": "espn",
-   "score": "1 - 1",
-   "minute": "90'+3'"
+   "score": "1 - 1"
   },
   {
    "id": 401888362,
