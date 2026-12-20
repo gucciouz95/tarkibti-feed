@@ -1,7 +1,7 @@
 {
  "meta": {
   "sample": false,
-  "generatedAt": "2026-12-20T12:58:45+02:00",
+  "generatedAt": "2026-12-20T13:31:08+02:00",
   "timezone": "Africa/Cairo",
   "source": "ESPN scoreboard (per-league) + TheSportsDB (Egyptian PL); broadcast channels: Tarkibti curated rights mapping",
   "note": "مباريات حقيقية — القنوات الناقلة حسب حقوق البث المعتادة لكل بطولة، ورقم قناة beIN الدقيق بيعلنه الناقل قبل الماتش.",
@@ -2399,14 +2399,14 @@
    ],
    "source": "espn",
    "score": "1 - 1",
-   "minute": "27'"
+   "minute": "45'+2'"
   },
   {
    "id": 401875506,
    "dayOffset": 0,
    "date": "2026-12-20",
    "time": "13:15",
-   "status": "upcoming",
+   "status": "live",
    "competition": {
     "code": "NED",
     "name": "الدوري الهولندي"
@@ -2448,7 +2448,9 @@
      "symbolRate": 27500
     }
    ],
-   "source": "espn"
+   "source": "espn",
+   "score": "0 - 0",
+   "minute": "14'"
   },
   {
    "id": 401874836,
