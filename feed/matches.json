@@ -1,7 +1,7 @@
 {
  "meta": {
   "sample": false,
-  "generatedAt": "2026-12-20T15:46:54+02:00",
+  "generatedAt": "2026-12-20T16:43:06+02:00",
   "timezone": "Africa/Cairo",
   "source": "ESPN scoreboard (per-league) + TheSportsDB (Egyptian PL); broadcast channels: Tarkibti curated rights mapping",
   "note": "مباريات حقيقية — القنوات الناقلة حسب حقوق البث المعتادة لكل بطولة، ورقم قناة beIN الدقيق بيعلنه الناقل قبل الماتش.",
@@ -2559,8 +2559,8 @@
     }
    ],
    "source": "espn",
-   "score": "1 - 1",
-   "minute": "45'"
+   "score": "3 - 2",
+   "minute": "83'"
   },
   {
    "id": 401888214,
@@ -2622,7 +2622,7 @@
    ],
    "source": "espn",
    "score": "1 - 0",
-   "minute": "45'+2'"
+   "minute": "82'"
   },
   {
    "id": 401875509,
@@ -2673,7 +2673,7 @@
    ],
    "source": "espn",
    "score": "1 - 0",
-   "minute": "15'"
+   "minute": "52'"
   },
   {
    "id": 401875504,
@@ -2723,8 +2723,8 @@
     }
    ],
    "source": "espn",
-   "score": "0 - 0",
-   "minute": "15'"
+   "score": "1 - 0",
+   "minute": "52'"
   },
   {
    "id": 401937566,
@@ -2773,8 +2773,8 @@
     }
    ],
    "source": "espn",
-   "score": "0 - 0",
-   "minute": "1'"
+   "score": "0 - 2",
+   "minute": "45'+2'"
   },
   {
    "id": 401937584,
@@ -2824,8 +2824,8 @@
     }
    ],
    "source": "espn",
-   "score": "0 - 0",
-   "minute": "1'"
+   "score": "2 - 1",
+   "minute": "45'+4'"
   },
   {
    "id": 401937599,
@@ -2875,8 +2875,8 @@
     }
    ],
    "source": "espn",
-   "score": "0 - 0",
-   "minute": "1'"
+   "score": "1 - 0",
+   "minute": "45'+2'"
   },
   {
    "id": 401937568,
@@ -2925,8 +2925,8 @@
     }
    ],
    "source": "espn",
-   "score": "0 - 0",
-   "minute": "1'"
+   "score": "0 - 4",
+   "minute": "45'+3'"
   },
   {
    "id": 401937596,
@@ -2976,15 +2976,15 @@
     }
    ],
    "source": "espn",
-   "score": "0 - 0",
-   "minute": "1'"
+   "score": "0 - 1",
+   "minute": "45'+2'"
   },
   {
    "id": 401878739,
    "dayOffset": 0,
    "date": "2026-12-20",
    "time": "16:00",
-   "status": "upcoming",
+   "status": "live",
    "competition": {
     "code": "PL",
     "name": "الدوري الإنجليزي"
@@ -3059,14 +3059,16 @@
      "symbolRate": 30000
     }
    ],
-   "source": "espn"
+   "source": "espn",
+   "score": "1 - 0",
+   "minute": "43'"
   },
   {
    "id": 401879198,
    "dayOffset": 0,
    "date": "2026-12-20",
    "time": "16:00",
-   "status": "upcoming",
+   "status": "live",
    "competition": {
     "code": "PL",
     "name": "الدوري الإنجليزي"
@@ -3141,14 +3143,16 @@
      "symbolRate": 30000
     }
    ],
-   "source": "espn"
+   "source": "espn",
+   "score": "1 - 0",
+   "minute": "43'"
   },
   {
    "id": 401878738,
    "dayOffset": 0,
    "date": "2026-12-20",
    "time": "16:00",
-   "status": "upcoming",
+   "status": "live",
    "competition": {
     "code": "PL",
     "name": "الدوري الإنجليزي"
@@ -3223,14 +3227,16 @@
      "symbolRate": 30000
     }
    ],
-   "source": "espn"
+   "source": "espn",
+   "score": "0 - 1",
+   "minute": "43'"
   },
   {
    "id": 401874785,
    "dayOffset": 0,
    "date": "2026-12-20",
    "time": "16:00",
-   "status": "upcoming",
+   "status": "live",
    "competition": {
     "code": "SA",
     "name": "الدوري الإيطالي"
@@ -3272,14 +3278,16 @@
      "symbolRate": 30000
     }
    ],
-   "source": "espn"
+   "source": "espn",
+   "score": "1 - 0",
+   "minute": "41'"
   },
   {
    "id": 401875118,
    "dayOffset": 0,
    "date": "2026-12-20",
    "time": "16:00",
-   "status": "upcoming",
+   "status": "live",
    "competition": {
     "code": "SA",
     "name": "الدوري الإيطالي"
@@ -3321,14 +3329,16 @@
      "symbolRate": 30000
     }
    ],
-   "source": "espn"
+   "source": "espn",
+   "score": "1 - 1",
+   "minute": "42'"
   },
   {
    "id": 401884697,
    "dayOffset": 0,
    "date": "2026-12-20",
    "time": "16:30",
-   "status": "upcoming",
+   "status": "live",
    "competition": {
     "code": "BL",
     "name": "الدوري الألماني"
@@ -3381,7 +3391,9 @@
      "symbolRate": 30000
     }
    ],
-   "source": "espn"
+   "source": "espn",
+   "score": "0 - 0",
+   "minute": "13'"
   },
   {
    "id": 401882764,
