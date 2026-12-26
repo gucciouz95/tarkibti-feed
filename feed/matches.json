@@ -1,21 +1,21 @@
 {
  "meta": {
   "sample": false,
-  "generatedAt": "2026-12-26T21:18:54+02:00",
+  "generatedAt": "2026-12-27T00:56:48+02:00",
   "timezone": "Africa/Cairo",
   "source": "ESPN scoreboard (per-league) + TheSportsDB (Egyptian PL); broadcast channels: Tarkibti curated rights mapping",
   "note": "مباريات حقيقية — القنوات الناقلة حسب حقوق البث المعتادة لكل بطولة، ورقم قناة beIN الدقيق بيعلنه الناقل قبل الماتش.",
   "schema": "football-data.org-like + broadcast[] curated layer",
   "errors": [
-   "thesportsdb egypt 2026-12-25: HTTP Error 404: Not Found",
    "thesportsdb egypt 2026-12-26: HTTP Error 404: Not Found",
-   "thesportsdb egypt 2026-12-27: HTTP Error 404: Not Found"
+   "thesportsdb egypt 2026-12-27: HTTP Error 404: Not Found",
+   "thesportsdb egypt 2026-12-28: HTTP Error 404: Not Found"
   ]
  },
  "matches": [
   {
    "id": 401878737,
-   "dayOffset": 0,
+   "dayOffset": -1,
    "date": "2026-12-26",
    "time": "14:30",
    "status": "finished",
@@ -98,7 +98,7 @@
   },
   {
    "id": 401879197,
-   "dayOffset": 0,
+   "dayOffset": -1,
    "date": "2026-12-26",
    "time": "17:00",
    "status": "finished",
@@ -181,7 +181,7 @@
   },
   {
    "id": 401878734,
-   "dayOffset": 0,
+   "dayOffset": -1,
    "date": "2026-12-26",
    "time": "17:00",
    "status": "finished",
@@ -264,7 +264,7 @@
   },
   {
    "id": 401879196,
-   "dayOffset": 0,
+   "dayOffset": -1,
    "date": "2026-12-26",
    "time": "17:00",
    "status": "finished",
@@ -347,7 +347,7 @@
   },
   {
    "id": 401878731,
-   "dayOffset": 0,
+   "dayOffset": -1,
    "date": "2026-12-26",
    "time": "17:00",
    "status": "finished",
@@ -430,10 +430,10 @@
   },
   {
    "id": 401878733,
-   "dayOffset": 0,
+   "dayOffset": -1,
    "date": "2026-12-26",
    "time": "19:30",
-   "status": "live",
+   "status": "finished",
    "competition": {
     "code": "PL",
     "name": "الدوري الإنجليزي"
@@ -509,15 +509,14 @@
     }
    ],
    "source": "espn",
-   "score": "1 - 1",
-   "minute": "90'+1'"
+   "score": "1 - 1"
   },
   {
    "id": 401878732,
-   "dayOffset": 0,
+   "dayOffset": -1,
    "date": "2026-12-26",
    "time": "22:00",
-   "status": "upcoming",
+   "status": "finished",
    "competition": {
     "code": "PL",
     "name": "الدوري الإنجليزي"
@@ -592,11 +591,12 @@
      "symbolRate": 30000
     }
    ],
-   "source": "espn"
+   "source": "espn",
+   "score": "1 - 2"
   },
   {
    "id": 401878736,
-   "dayOffset": 1,
+   "dayOffset": 0,
    "date": "2026-12-27",
    "time": "16:00",
    "status": "upcoming",
@@ -678,7 +678,7 @@
   },
   {
    "id": 401885351,
-   "dayOffset": 1,
+   "dayOffset": 0,
    "date": "2026-12-27",
    "time": "17:30",
    "status": "upcoming",
@@ -727,7 +727,7 @@
   },
   {
    "id": 401879195,
-   "dayOffset": 1,
+   "dayOffset": 0,
    "date": "2026-12-27",
    "time": "18:30",
    "status": "upcoming",
@@ -809,7 +809,7 @@
   },
   {
    "id": 401878735,
-   "dayOffset": 1,
+   "dayOffset": 0,
    "date": "2026-12-27",
    "time": "21:00",
    "status": "upcoming",
@@ -885,6 +885,153 @@
      "quality": "HD",
      "satelliteId": "amos4",
      "symbolRate": 30000
+    }
+   ],
+   "source": "espn"
+  },
+  {
+   "id": 401885354,
+   "dayOffset": 1,
+   "date": "2026-12-28",
+   "time": "20:00",
+   "status": "upcoming",
+   "competition": {
+    "code": "POR",
+    "name": "الدوري البرتغالي"
+   },
+   "homeTeam": {
+    "name": "Maritimo",
+    "nameEn": "Maritimo",
+    "crest": "",
+    "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/552.png"
+   },
+   "awayTeam": {
+    "name": "براجا",
+    "nameEn": "Braga",
+    "crest": "feed_7153e01852",
+    "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/2994.png"
+   },
+   "stadium": "Estádio do Marítimo",
+   "broadcast": [
+    {
+     "badgeColor": "#5C2D91",
+     "channel": "beIN Sports",
+     "encryptionSystem": "Irdeto",
+     "free": false,
+     "frequency": 11013,
+     "polarization": "H",
+     "quality": "HD",
+     "satelliteId": "nilesat7",
+     "symbolRate": 27500
+    },
+    {
+     "badgeColor": "#5C2D91",
+     "channel": "beIN Sports",
+     "encryptionSystem": "Irdeto",
+     "free": false,
+     "frequency": 10810,
+     "polarization": "H",
+     "quality": "HD",
+     "satelliteId": "badr26",
+     "symbolRate": 27500
+    }
+   ],
+   "source": "espn"
+  },
+  {
+   "id": 401885355,
+   "dayOffset": 1,
+   "date": "2026-12-28",
+   "time": "20:45",
+   "status": "upcoming",
+   "competition": {
+    "code": "POR",
+    "name": "الدوري البرتغالي"
+   },
+   "homeTeam": {
+    "name": "Gil Vicente",
+    "nameEn": "Gil Vicente",
+    "crest": "",
+    "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/3699.png"
+   },
+   "awayTeam": {
+    "name": "Arouca",
+    "nameEn": "Arouca",
+    "crest": "",
+    "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/15784.png"
+   },
+   "stadium": "Estádio Cidade de Barcelos",
+   "broadcast": [
+    {
+     "badgeColor": "#5C2D91",
+     "channel": "beIN Sports",
+     "encryptionSystem": "Irdeto",
+     "free": false,
+     "frequency": 11013,
+     "polarization": "H",
+     "quality": "HD",
+     "satelliteId": "nilesat7",
+     "symbolRate": 27500
+    },
+    {
+     "badgeColor": "#5C2D91",
+     "channel": "beIN Sports",
+     "encryptionSystem": "Irdeto",
+     "free": false,
+     "frequency": 10810,
+     "polarization": "H",
+     "quality": "HD",
+     "satelliteId": "badr26",
+     "symbolRate": 27500
+    }
+   ],
+   "source": "espn"
+  },
+  {
+   "id": 401885352,
+   "dayOffset": 1,
+   "date": "2026-12-28",
+   "time": "22:45",
+   "status": "upcoming",
+   "competition": {
+    "code": "POR",
+    "name": "الدوري البرتغالي"
+   },
+   "homeTeam": {
+    "name": "بورتو",
+    "nameEn": "FC Porto",
+    "crest": "feed_66af12d8aa",
+    "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/437.png"
+   },
+   "awayTeam": {
+    "name": "ناسيونال",
+    "nameEn": "C.D. Nacional",
+    "crest": "feed_d7972297f8",
+    "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/3472.png"
+   },
+   "stadium": "Estádio do Dragão",
+   "broadcast": [
+    {
+     "badgeColor": "#5C2D91",
+     "channel": "beIN Sports",
+     "encryptionSystem": "Irdeto",
+     "free": false,
+     "frequency": 11013,
+     "polarization": "H",
+     "quality": "HD",
+     "satelliteId": "nilesat7",
+     "symbolRate": 27500
+    },
+    {
+     "badgeColor": "#5C2D91",
+     "channel": "beIN Sports",
+     "encryptionSystem": "Irdeto",
+     "free": false,
+     "frequency": 10810,
+     "polarization": "H",
+     "quality": "HD",
+     "satelliteId": "badr26",
+     "symbolRate": 27500
     }
    ],
    "source": "espn"
