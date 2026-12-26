@@ -1,7 +1,7 @@
 {
  "meta": {
   "sample": false,
-  "generatedAt": "2026-12-26T16:44:49+02:00",
+  "generatedAt": "2026-12-26T21:18:54+02:00",
   "timezone": "Africa/Cairo",
   "source": "ESPN scoreboard (per-league) + TheSportsDB (Egyptian PL); broadcast channels: Tarkibti curated rights mapping",
   "note": "مباريات حقيقية — القنوات الناقلة حسب حقوق البث المعتادة لكل بطولة، ورقم قناة beIN الدقيق بيعلنه الناقل قبل الماتش.",
@@ -101,7 +101,7 @@
    "dayOffset": 0,
    "date": "2026-12-26",
    "time": "17:00",
-   "status": "upcoming",
+   "status": "finished",
    "competition": {
     "code": "PL",
     "name": "الدوري الإنجليزي"
@@ -176,14 +176,15 @@
      "symbolRate": 30000
     }
    ],
-   "source": "espn"
+   "source": "espn",
+   "score": "0 - 2"
   },
   {
    "id": 401878734,
    "dayOffset": 0,
    "date": "2026-12-26",
    "time": "17:00",
-   "status": "upcoming",
+   "status": "finished",
    "competition": {
     "code": "PL",
     "name": "الدوري الإنجليزي"
@@ -258,14 +259,15 @@
      "symbolRate": 30000
     }
    ],
-   "source": "espn"
+   "source": "espn",
+   "score": "0 - 4"
   },
   {
    "id": 401879196,
    "dayOffset": 0,
    "date": "2026-12-26",
    "time": "17:00",
-   "status": "upcoming",
+   "status": "finished",
    "competition": {
     "code": "PL",
     "name": "الدوري الإنجليزي"
@@ -340,14 +342,15 @@
      "symbolRate": 30000
     }
    ],
-   "source": "espn"
+   "source": "espn",
+   "score": "0 - 0"
   },
   {
    "id": 401878731,
    "dayOffset": 0,
    "date": "2026-12-26",
    "time": "17:00",
-   "status": "upcoming",
+   "status": "finished",
    "competition": {
     "code": "PL",
     "name": "الدوري الإنجليزي"
@@ -422,14 +425,15 @@
      "symbolRate": 30000
     }
    ],
-   "source": "espn"
+   "source": "espn",
+   "score": "1 - 0"
   },
   {
    "id": 401878733,
    "dayOffset": 0,
    "date": "2026-12-26",
    "time": "19:30",
-   "status": "upcoming",
+   "status": "live",
    "competition": {
     "code": "PL",
     "name": "الدوري الإنجليزي"
@@ -504,7 +508,9 @@
      "symbolRate": 30000
     }
    ],
-   "source": "espn"
+   "source": "espn",
+   "score": "1 - 1",
+   "minute": "90'+1'"
   },
   {
    "id": 401878732,
