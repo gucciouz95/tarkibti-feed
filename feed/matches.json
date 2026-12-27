@@ -1,7 +1,7 @@
 {
  "meta": {
   "sample": false,
-  "generatedAt": "2026-12-27T17:10:00+02:00",
+  "generatedAt": "2026-12-27T21:57:04+02:00",
   "timezone": "Africa/Cairo",
   "source": "ESPN scoreboard (per-league) + TheSportsDB (Egyptian PL); broadcast channels: Tarkibti curated rights mapping",
   "note": "مباريات حقيقية — القنوات الناقلة حسب حقوق البث المعتادة لكل بطولة، ورقم قناة beIN الدقيق بيعلنه الناقل قبل الماتش.",
@@ -599,7 +599,7 @@
    "dayOffset": 0,
    "date": "2026-12-27",
    "time": "16:00",
-   "status": "live",
+   "status": "finished",
    "competition": {
     "code": "PL",
     "name": "الدوري الإنجليزي"
@@ -675,15 +675,14 @@
     }
    ],
    "source": "espn",
-   "score": "0 - 1",
-   "minute": "53'"
+   "score": "1 - 3"
   },
   {
    "id": 401885351,
    "dayOffset": 0,
    "date": "2026-12-27",
    "time": "17:30",
-   "status": "upcoming",
+   "status": "finished",
    "competition": {
     "code": "POR",
     "name": "الدوري البرتغالي"
@@ -725,14 +724,15 @@
      "symbolRate": 27500
     }
    ],
-   "source": "espn"
+   "source": "espn",
+   "score": "4 - 0"
   },
   {
    "id": 401879195,
    "dayOffset": 0,
    "date": "2026-12-27",
    "time": "18:30",
-   "status": "upcoming",
+   "status": "finished",
    "competition": {
     "code": "PL",
     "name": "الدوري الإنجليزي"
@@ -807,14 +807,15 @@
      "symbolRate": 30000
     }
    ],
-   "source": "espn"
+   "source": "espn",
+   "score": "2 - 0"
   },
   {
    "id": 401878735,
    "dayOffset": 0,
    "date": "2026-12-27",
    "time": "21:00",
-   "status": "upcoming",
+   "status": "live",
    "competition": {
     "code": "PL",
     "name": "الدوري الإنجليزي"
@@ -889,7 +890,9 @@
      "symbolRate": 30000
     }
    ],
-   "source": "espn"
+   "source": "espn",
+   "score": "0 - 0",
+   "minute": "45'+1'"
   },
   {
    "id": 401885354,
