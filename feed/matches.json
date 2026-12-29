@@ -1,174 +1,24 @@
 {
  "meta": {
   "sample": false,
-  "generatedAt": "2026-12-29T18:17:48+02:00",
+  "generatedAt": "2026-12-30T00:19:45+02:00",
   "timezone": "Africa/Cairo",
   "source": "ESPN scoreboard (per-league) + TheSportsDB (Egyptian PL); broadcast channels: Tarkibti curated rights mapping",
   "note": "مباريات حقيقية — القنوات الناقلة حسب حقوق البث المعتادة لكل بطولة، ورقم قناة beIN الدقيق بيعلنه الناقل قبل الماتش.",
   "schema": "football-data.org-like + broadcast[] curated layer",
   "errors": [
-   "thesportsdb egypt 2026-12-28: HTTP Error 404: Not Found",
    "thesportsdb egypt 2026-12-29: HTTP Error 404: Not Found",
-   "thesportsdb egypt 2026-12-30: HTTP Error 404: Not Found"
+   "thesportsdb egypt 2026-12-30: HTTP Error 404: Not Found",
+   "thesportsdb egypt 2026-12-31: HTTP Error 404: Not Found"
   ]
  },
  "matches": [
   {
-   "id": 401885354,
-   "dayOffset": -1,
-   "date": "2026-12-28",
-   "time": "20:00",
-   "status": "finished",
-   "competition": {
-    "code": "POR",
-    "name": "الدوري البرتغالي"
-   },
-   "homeTeam": {
-    "name": "Maritimo",
-    "nameEn": "Maritimo",
-    "crest": "",
-    "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/552.png"
-   },
-   "awayTeam": {
-    "name": "براجا",
-    "nameEn": "Braga",
-    "crest": "feed_7153e01852",
-    "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/2994.png"
-   },
-   "stadium": "Estádio do Marítimo",
-   "broadcast": [
-    {
-     "badgeColor": "#5C2D91",
-     "channel": "beIN Sports",
-     "encryptionSystem": "Irdeto",
-     "free": false,
-     "frequency": 11013,
-     "polarization": "H",
-     "quality": "HD",
-     "satelliteId": "nilesat7",
-     "symbolRate": 27500
-    },
-    {
-     "badgeColor": "#5C2D91",
-     "channel": "beIN Sports",
-     "encryptionSystem": "Irdeto",
-     "free": false,
-     "frequency": 10810,
-     "polarization": "H",
-     "quality": "HD",
-     "satelliteId": "badr26",
-     "symbolRate": 27500
-    }
-   ],
-   "source": "espn",
-   "score": "0 - 2"
-  },
-  {
-   "id": 401885355,
-   "dayOffset": -1,
-   "date": "2026-12-28",
-   "time": "20:45",
-   "status": "finished",
-   "competition": {
-    "code": "POR",
-    "name": "الدوري البرتغالي"
-   },
-   "homeTeam": {
-    "name": "Gil Vicente",
-    "nameEn": "Gil Vicente",
-    "crest": "",
-    "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/3699.png"
-   },
-   "awayTeam": {
-    "name": "Arouca",
-    "nameEn": "Arouca",
-    "crest": "",
-    "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/15784.png"
-   },
-   "stadium": "Estádio Cidade de Barcelos",
-   "broadcast": [
-    {
-     "badgeColor": "#5C2D91",
-     "channel": "beIN Sports",
-     "encryptionSystem": "Irdeto",
-     "free": false,
-     "frequency": 11013,
-     "polarization": "H",
-     "quality": "HD",
-     "satelliteId": "nilesat7",
-     "symbolRate": 27500
-    },
-    {
-     "badgeColor": "#5C2D91",
-     "channel": "beIN Sports",
-     "encryptionSystem": "Irdeto",
-     "free": false,
-     "frequency": 10810,
-     "polarization": "H",
-     "quality": "HD",
-     "satelliteId": "badr26",
-     "symbolRate": 27500
-    }
-   ],
-   "source": "espn",
-   "score": "1 - 1"
-  },
-  {
-   "id": 401885352,
-   "dayOffset": -1,
-   "date": "2026-12-28",
-   "time": "22:45",
-   "status": "finished",
-   "competition": {
-    "code": "POR",
-    "name": "الدوري البرتغالي"
-   },
-   "homeTeam": {
-    "name": "بورتو",
-    "nameEn": "FC Porto",
-    "crest": "feed_66af12d8aa",
-    "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/437.png"
-   },
-   "awayTeam": {
-    "name": "ناسيونال",
-    "nameEn": "C.D. Nacional",
-    "crest": "feed_d7972297f8",
-    "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/3472.png"
-   },
-   "stadium": "Estádio do Dragão",
-   "broadcast": [
-    {
-     "badgeColor": "#5C2D91",
-     "channel": "beIN Sports",
-     "encryptionSystem": "Irdeto",
-     "free": false,
-     "frequency": 11013,
-     "polarization": "H",
-     "quality": "HD",
-     "satelliteId": "nilesat7",
-     "symbolRate": 27500
-    },
-    {
-     "badgeColor": "#5C2D91",
-     "channel": "beIN Sports",
-     "encryptionSystem": "Irdeto",
-     "free": false,
-     "frequency": 10810,
-     "polarization": "H",
-     "quality": "HD",
-     "satelliteId": "badr26",
-     "symbolRate": 27500
-    }
-   ],
-   "source": "espn",
-   "score": "3 - 1"
-  },
-  {
    "id": 401885357,
-   "dayOffset": 0,
+   "dayOffset": -1,
    "date": "2026-12-29",
    "time": "20:45",
-   "status": "upcoming",
+   "status": "finished",
    "competition": {
     "code": "POR",
     "name": "الدوري البرتغالي"
@@ -210,14 +60,15 @@
      "symbolRate": 27500
     }
    ],
-   "source": "espn"
+   "source": "espn",
+   "score": "2 - 2"
   },
   {
    "id": 401879190,
-   "dayOffset": 0,
+   "dayOffset": -1,
    "date": "2026-12-29",
    "time": "21:30",
-   "status": "upcoming",
+   "status": "finished",
    "competition": {
     "code": "PL",
     "name": "الدوري الإنجليزي"
@@ -292,14 +143,15 @@
      "symbolRate": 30000
     }
    ],
-   "source": "espn"
+   "source": "espn",
+   "score": "0 - 5"
   },
   {
    "id": 401879186,
-   "dayOffset": 0,
+   "dayOffset": -1,
    "date": "2026-12-29",
    "time": "21:30",
-   "status": "upcoming",
+   "status": "finished",
    "competition": {
     "code": "PL",
     "name": "الدوري الإنجليزي"
@@ -374,14 +226,15 @@
      "symbolRate": 30000
     }
    ],
-   "source": "espn"
+   "source": "espn",
+   "score": "1 - 1"
   },
   {
    "id": 401879192,
-   "dayOffset": 0,
+   "dayOffset": -1,
    "date": "2026-12-29",
    "time": "22:15",
-   "status": "upcoming",
+   "status": "finished",
    "competition": {
     "code": "PL",
     "name": "الدوري الإنجليزي"
@@ -456,14 +309,15 @@
      "symbolRate": 30000
     }
    ],
-   "source": "espn"
+   "source": "espn",
+   "score": "0 - 0"
   },
   {
    "id": 401885350,
-   "dayOffset": 0,
+   "dayOffset": -1,
    "date": "2026-12-29",
    "time": "22:45",
-   "status": "upcoming",
+   "status": "live",
    "competition": {
     "code": "POR",
     "name": "الدوري البرتغالي"
@@ -505,11 +359,13 @@
      "symbolRate": 27500
     }
    ],
-   "source": "espn"
+   "source": "espn",
+   "score": "2 - 1",
+   "minute": "69'"
   },
   {
    "id": 401878730,
-   "dayOffset": 1,
+   "dayOffset": 0,
    "date": "2026-12-30",
    "time": "21:30",
    "status": "upcoming",
@@ -591,7 +447,7 @@
   },
   {
    "id": 401879193,
-   "dayOffset": 1,
+   "dayOffset": 0,
    "date": "2026-12-30",
    "time": "21:30",
    "status": "upcoming",
@@ -673,7 +529,7 @@
   },
   {
    "id": 401879191,
-   "dayOffset": 1,
+   "dayOffset": 0,
    "date": "2026-12-30",
    "time": "21:30",
    "status": "upcoming",
@@ -755,7 +611,7 @@
   },
   {
    "id": 401879188,
-   "dayOffset": 1,
+   "dayOffset": 0,
    "date": "2026-12-30",
    "time": "21:30",
    "status": "upcoming",
@@ -837,7 +693,7 @@
   },
   {
    "id": 401879187,
-   "dayOffset": 1,
+   "dayOffset": 0,
    "date": "2026-12-30",
    "time": "21:30",
    "status": "upcoming",
@@ -919,7 +775,7 @@
   },
   {
    "id": 401879194,
-   "dayOffset": 1,
+   "dayOffset": 0,
    "date": "2026-12-30",
    "time": "22:15",
    "status": "upcoming",
@@ -1001,7 +857,7 @@
   },
   {
    "id": 401879189,
-   "dayOffset": 1,
+   "dayOffset": 0,
    "date": "2026-12-30",
    "time": "22:15",
    "status": "upcoming",
@@ -1083,7 +939,7 @@
   },
   {
    "id": 401885356,
-   "dayOffset": 1,
+   "dayOffset": 0,
    "date": "2026-12-30",
    "time": "22:15",
    "status": "upcoming",
@@ -1122,6 +978,120 @@
      "encryptionSystem": "Irdeto",
      "free": false,
      "frequency": 10810,
+     "polarization": "H",
+     "quality": "HD",
+     "satelliteId": "badr26",
+     "symbolRate": 27500
+    }
+   ],
+   "source": "espn"
+  },
+  {
+   "id": 401900844,
+   "dayOffset": 1,
+   "date": "2026-12-31",
+   "time": "15:10",
+   "status": "upcoming",
+   "competition": {
+    "code": "KSA",
+    "name": "الدوري السعودي"
+   },
+   "homeTeam": {
+    "name": "الاتفاق",
+    "nameEn": "Al Ettifaq",
+    "crest": "feed_cf3e1b6bc2",
+    "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/8363.png"
+   },
+   "awayTeam": {
+    "name": "Al Fayha",
+    "nameEn": "Al Fayha",
+    "crest": "",
+    "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/21827.png"
+   },
+   "stadium": "Prince Mohammed Bin Fahd Stadium",
+   "broadcast": [
+    {
+     "badgeColor": "#00A651",
+     "channel": "ثمانية Thmanyah",
+     "encryptionSystem": "",
+     "free": true,
+     "frequency": 11919,
+     "polarization": "H",
+     "quality": "HD",
+     "satelliteId": "badr26",
+     "symbolRate": 27500
+    }
+   ],
+   "source": "espn"
+  },
+  {
+   "id": 401900842,
+   "dayOffset": 1,
+   "date": "2026-12-31",
+   "time": "17:10",
+   "status": "upcoming",
+   "competition": {
+    "code": "KSA",
+    "name": "الدوري السعودي"
+   },
+   "homeTeam": {
+    "name": "Al Kholood",
+    "nameEn": "Al Kholood",
+    "crest": "",
+    "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/22028.png"
+   },
+   "awayTeam": {
+    "name": "الحزم",
+    "nameEn": "Al Hazem",
+    "crest": "feed_a1540241bf",
+    "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/21964.png"
+   },
+   "stadium": "Al-Hazm Club Stadium",
+   "broadcast": [
+    {
+     "badgeColor": "#00A651",
+     "channel": "ثمانية Thmanyah",
+     "encryptionSystem": "",
+     "free": true,
+     "frequency": 11919,
+     "polarization": "H",
+     "quality": "HD",
+     "satelliteId": "badr26",
+     "symbolRate": 27500
+    }
+   ],
+   "source": "espn"
+  },
+  {
+   "id": 401900843,
+   "dayOffset": 1,
+   "date": "2026-12-31",
+   "time": "19:00",
+   "status": "upcoming",
+   "competition": {
+    "code": "KSA",
+    "name": "الدوري السعودي"
+   },
+   "homeTeam": {
+    "name": "الاتحاد السعودي",
+    "nameEn": "Al Ittihad",
+    "crest": "",
+    "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/2276.png"
+   },
+   "awayTeam": {
+    "name": "Al Taawoun",
+    "nameEn": "Al Taawoun",
+    "crest": "",
+    "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/18459.png"
+   },
+   "stadium": "Prince Abdullah Al-Faisal Stadium",
+   "broadcast": [
+    {
+     "badgeColor": "#00A651",
+     "channel": "ثمانية Thmanyah",
+     "encryptionSystem": "",
+     "free": true,
+     "frequency": 11919,
      "polarization": "H",
      "quality": "HD",
      "satelliteId": "badr26",
