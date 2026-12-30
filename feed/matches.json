@@ -1,7 +1,7 @@
 {
  "meta": {
   "sample": false,
-  "generatedAt": "2026-12-30T17:52:03+02:00",
+  "generatedAt": "2026-12-30T23:53:14+02:00",
   "timezone": "Africa/Cairo",
   "source": "ESPN scoreboard (per-league) + TheSportsDB (Egyptian PL); broadcast channels: Tarkibti curated rights mapping",
   "note": "مباريات حقيقية — القنوات الناقلة حسب حقوق البث المعتادة لكل بطولة، ورقم قناة beIN الدقيق بيعلنه الناقل قبل الماتش.",
@@ -367,7 +367,7 @@
    "dayOffset": 0,
    "date": "2026-12-30",
    "time": "21:30",
-   "status": "upcoming",
+   "status": "finished",
    "competition": {
     "code": "PL",
     "name": "الدوري الإنجليزي"
@@ -442,14 +442,15 @@
      "symbolRate": 30000
     }
    ],
-   "source": "espn"
+   "source": "espn",
+   "score": "1 - 3"
   },
   {
    "id": 401879193,
    "dayOffset": 0,
    "date": "2026-12-30",
    "time": "21:30",
-   "status": "upcoming",
+   "status": "finished",
    "competition": {
     "code": "PL",
     "name": "الدوري الإنجليزي"
@@ -524,14 +525,15 @@
      "symbolRate": 30000
     }
    ],
-   "source": "espn"
+   "source": "espn",
+   "score": "0 - 2"
   },
   {
    "id": 401879191,
    "dayOffset": 0,
    "date": "2026-12-30",
    "time": "21:30",
-   "status": "upcoming",
+   "status": "finished",
    "competition": {
     "code": "PL",
     "name": "الدوري الإنجليزي"
@@ -606,14 +608,15 @@
      "symbolRate": 30000
     }
    ],
-   "source": "espn"
+   "source": "espn",
+   "score": "1 - 2"
   },
   {
    "id": 401879188,
    "dayOffset": 0,
    "date": "2026-12-30",
    "time": "21:30",
-   "status": "upcoming",
+   "status": "finished",
    "competition": {
     "code": "PL",
     "name": "الدوري الإنجليزي"
@@ -688,14 +691,15 @@
      "symbolRate": 30000
     }
    ],
-   "source": "espn"
+   "source": "espn",
+   "score": "2 - 0"
   },
   {
    "id": 401879187,
    "dayOffset": 0,
    "date": "2026-12-30",
    "time": "21:30",
-   "status": "upcoming",
+   "status": "finished",
    "competition": {
     "code": "PL",
     "name": "الدوري الإنجليزي"
@@ -770,14 +774,15 @@
      "symbolRate": 30000
     }
    ],
-   "source": "espn"
+   "source": "espn",
+   "score": "2 - 2"
   },
   {
    "id": 401879194,
    "dayOffset": 0,
    "date": "2026-12-30",
    "time": "22:15",
-   "status": "upcoming",
+   "status": "live",
    "competition": {
     "code": "PL",
     "name": "الدوري الإنجليزي"
@@ -852,14 +857,16 @@
      "symbolRate": 30000
     }
    ],
-   "source": "espn"
+   "source": "espn",
+   "score": "2 - 3",
+   "minute": "73'"
   },
   {
    "id": 401879189,
    "dayOffset": 0,
    "date": "2026-12-30",
    "time": "22:15",
-   "status": "upcoming",
+   "status": "live",
    "competition": {
     "code": "PL",
     "name": "الدوري الإنجليزي"
@@ -934,14 +941,16 @@
      "symbolRate": 30000
     }
    ],
-   "source": "espn"
+   "source": "espn",
+   "score": "0 - 3",
+   "minute": "81'"
   },
   {
    "id": 401885356,
    "dayOffset": 0,
    "date": "2026-12-30",
    "time": "22:15",
-   "status": "upcoming",
+   "status": "live",
    "competition": {
     "code": "POR",
     "name": "الدوري البرتغالي"
@@ -983,7 +992,9 @@
      "symbolRate": 27500
     }
    ],
-   "source": "espn"
+   "source": "espn",
+   "score": "1 - 1",
+   "minute": "78'"
   },
   {
    "id": 401900844,
