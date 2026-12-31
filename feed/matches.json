@@ -1,7 +1,7 @@
 {
  "meta": {
   "sample": false,
-  "generatedAt": "2026-12-31T04:16:49+02:00",
+  "generatedAt": "2026-12-31T18:03:58+02:00",
   "timezone": "Africa/Cairo",
   "source": "ESPN scoreboard (per-league) + TheSportsDB (Egyptian PL); broadcast channels: Tarkibti curated rights mapping",
   "note": "مباريات حقيقية — القنوات الناقلة حسب حقوق البث المعتادة لكل بطولة، ورقم قناة beIN الدقيق بيعلنه الناقل قبل الماتش.",
@@ -649,7 +649,7 @@
    "dayOffset": 0,
    "date": "2026-12-31",
    "time": "15:10",
-   "status": "upcoming",
+   "status": "finished",
    "competition": {
     "code": "KSA",
     "name": "الدوري السعودي"
@@ -680,14 +680,15 @@
      "symbolRate": 27500
     }
    ],
-   "source": "espn"
+   "source": "espn",
+   "score": "2 - 1"
   },
   {
    "id": 401900842,
    "dayOffset": 0,
    "date": "2026-12-31",
    "time": "17:10",
-   "status": "upcoming",
+   "status": "live",
    "competition": {
     "code": "KSA",
     "name": "الدوري السعودي"
@@ -718,7 +719,9 @@
      "symbolRate": 27500
     }
    ],
-   "source": "espn"
+   "source": "espn",
+   "score": "0 - 1",
+   "minute": "45'+3'"
   },
   {
    "id": 401900843,
