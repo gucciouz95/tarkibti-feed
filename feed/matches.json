@@ -1,138 +1,21 @@
 {
  "meta": {
   "sample": false,
-  "generatedAt": "2027-01-01T18:27:56+02:00",
+  "generatedAt": "2027-01-02T00:25:03+02:00",
   "timezone": "Africa/Cairo",
   "source": "ESPN scoreboard (per-league) + TheSportsDB (Egyptian PL); broadcast channels: Tarkibti curated rights mapping",
   "note": "مباريات حقيقية — القنوات الناقلة حسب حقوق البث المعتادة لكل بطولة، ورقم قناة beIN الدقيق بيعلنه الناقل قبل الماتش.",
   "schema": "football-data.org-like + broadcast[] curated layer",
   "errors": [
-   "thesportsdb egypt 2026-12-31: HTTP Error 404: Not Found",
    "thesportsdb egypt 2027-01-01: HTTP Error 404: Not Found",
-   "thesportsdb egypt 2027-01-02: HTTP Error 404: Not Found"
+   "thesportsdb egypt 2027-01-02: HTTP Error 404: Not Found",
+   "thesportsdb egypt 2027-01-03: HTTP Error 404: Not Found"
   ]
  },
  "matches": [
   {
-   "id": 401900844,
-   "dayOffset": -1,
-   "date": "2026-12-31",
-   "time": "15:10",
-   "status": "finished",
-   "competition": {
-    "code": "KSA",
-    "name": "الدوري السعودي"
-   },
-   "homeTeam": {
-    "name": "الاتفاق",
-    "nameEn": "Al Ettifaq",
-    "crest": "feed_cf3e1b6bc2",
-    "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/8363.png"
-   },
-   "awayTeam": {
-    "name": "Al Fayha",
-    "nameEn": "Al Fayha",
-    "crest": "",
-    "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/21827.png"
-   },
-   "stadium": "Prince Mohammed Bin Fahd Stadium",
-   "broadcast": [
-    {
-     "badgeColor": "#00A651",
-     "channel": "ثمانية Thmanyah",
-     "encryptionSystem": "",
-     "free": true,
-     "frequency": 11919,
-     "polarization": "H",
-     "quality": "HD",
-     "satelliteId": "badr26",
-     "symbolRate": 27500
-    }
-   ],
-   "source": "espn",
-   "score": "2 - 1"
-  },
-  {
-   "id": 401900842,
-   "dayOffset": -1,
-   "date": "2026-12-31",
-   "time": "17:10",
-   "status": "finished",
-   "competition": {
-    "code": "KSA",
-    "name": "الدوري السعودي"
-   },
-   "homeTeam": {
-    "name": "Al Kholood",
-    "nameEn": "Al Kholood",
-    "crest": "",
-    "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/22028.png"
-   },
-   "awayTeam": {
-    "name": "الحزم",
-    "nameEn": "Al Hazem",
-    "crest": "feed_a1540241bf",
-    "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/21964.png"
-   },
-   "stadium": "Al-Hazm Club Stadium",
-   "broadcast": [
-    {
-     "badgeColor": "#00A651",
-     "channel": "ثمانية Thmanyah",
-     "encryptionSystem": "",
-     "free": true,
-     "frequency": 11919,
-     "polarization": "H",
-     "quality": "HD",
-     "satelliteId": "badr26",
-     "symbolRate": 27500
-    }
-   ],
-   "source": "espn",
-   "score": "1 - 3"
-  },
-  {
-   "id": 401900843,
-   "dayOffset": -1,
-   "date": "2026-12-31",
-   "time": "19:00",
-   "status": "finished",
-   "competition": {
-    "code": "KSA",
-    "name": "الدوري السعودي"
-   },
-   "homeTeam": {
-    "name": "الاتحاد السعودي",
-    "nameEn": "Al Ittihad",
-    "crest": "",
-    "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/2276.png"
-   },
-   "awayTeam": {
-    "name": "Al Taawoun",
-    "nameEn": "Al Taawoun",
-    "crest": "",
-    "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/18459.png"
-   },
-   "stadium": "Prince Abdullah Al-Faisal Stadium",
-   "broadcast": [
-    {
-     "badgeColor": "#00A651",
-     "channel": "ثمانية Thmanyah",
-     "encryptionSystem": "",
-     "free": true,
-     "frequency": 11919,
-     "polarization": "H",
-     "quality": "HD",
-     "satelliteId": "badr26",
-     "symbolRate": 27500
-    }
-   ],
-   "source": "espn",
-   "score": "2 - 2"
-  },
-  {
    "id": 401900845,
-   "dayOffset": 0,
+   "dayOffset": -1,
    "date": "2027-01-01",
    "time": "14:50",
    "status": "finished",
@@ -171,7 +54,7 @@
   },
   {
    "id": 401900838,
-   "dayOffset": 0,
+   "dayOffset": -1,
    "date": "2027-01-01",
    "time": "16:00",
    "status": "finished",
@@ -210,10 +93,10 @@
   },
   {
    "id": 401900840,
-   "dayOffset": 0,
+   "dayOffset": -1,
    "date": "2027-01-01",
    "time": "18:30",
-   "status": "upcoming",
+   "status": "finished",
    "competition": {
     "code": "KSA",
     "name": "الدوري السعودي"
@@ -244,14 +127,15 @@
      "symbolRate": 27500
     }
    ],
-   "source": "espn"
+   "source": "espn",
+   "score": "0 - 1"
   },
   {
    "id": 401879182,
-   "dayOffset": 0,
+   "dayOffset": -1,
    "date": "2027-01-01",
    "time": "22:00",
-   "status": "upcoming",
+   "status": "finished",
    "competition": {
     "code": "PL",
     "name": "الدوري الإنجليزي"
@@ -326,11 +210,12 @@
      "symbolRate": 30000
     }
    ],
-   "source": "espn"
+   "source": "espn",
+   "score": "3 - 1"
   },
   {
    "id": 401875057,
-   "dayOffset": 1,
+   "dayOffset": 0,
    "date": "2027-01-02",
    "time": "13:30",
    "status": "upcoming",
@@ -379,7 +264,7 @@
   },
   {
    "id": 401878728,
-   "dayOffset": 1,
+   "dayOffset": 0,
    "date": "2027-01-02",
    "time": "14:30",
    "status": "upcoming",
@@ -461,7 +346,7 @@
   },
   {
    "id": 401882750,
-   "dayOffset": 1,
+   "dayOffset": 0,
    "date": "2027-01-02",
    "time": "15:00",
    "status": "upcoming",
@@ -521,7 +406,7 @@
   },
   {
    "id": 401900841,
-   "dayOffset": 1,
+   "dayOffset": 0,
    "date": "2027-01-02",
    "time": "15:30",
    "status": "upcoming",
@@ -559,7 +444,7 @@
   },
   {
    "id": 401875014,
-   "dayOffset": 1,
+   "dayOffset": 0,
    "date": "2027-01-02",
    "time": "16:00",
    "status": "upcoming",
@@ -608,7 +493,7 @@
   },
   {
    "id": 401875042,
-   "dayOffset": 1,
+   "dayOffset": 0,
    "date": "2027-01-02",
    "time": "16:00",
    "status": "upcoming",
@@ -657,7 +542,7 @@
   },
   {
    "id": 401900438,
-   "dayOffset": 1,
+   "dayOffset": 0,
    "date": "2027-01-02",
    "time": "16:55",
    "status": "upcoming",
@@ -695,7 +580,7 @@
   },
   {
    "id": 401879185,
-   "dayOffset": 1,
+   "dayOffset": 0,
    "date": "2027-01-02",
    "time": "17:00",
    "status": "upcoming",
@@ -777,7 +662,7 @@
   },
   {
    "id": 401879184,
-   "dayOffset": 1,
+   "dayOffset": 0,
    "date": "2027-01-02",
    "time": "17:00",
    "status": "upcoming",
@@ -859,7 +744,7 @@
   },
   {
    "id": 401879181,
-   "dayOffset": 1,
+   "dayOffset": 0,
    "date": "2027-01-02",
    "time": "17:00",
    "status": "upcoming",
@@ -941,7 +826,7 @@
   },
   {
    "id": 401879179,
-   "dayOffset": 1,
+   "dayOffset": 0,
    "date": "2027-01-02",
    "time": "17:00",
    "status": "upcoming",
@@ -1023,7 +908,7 @@
   },
   {
    "id": 401879178,
-   "dayOffset": 1,
+   "dayOffset": 0,
    "date": "2027-01-02",
    "time": "17:00",
    "status": "upcoming",
@@ -1105,7 +990,7 @@
   },
   {
    "id": 401882753,
-   "dayOffset": 1,
+   "dayOffset": 0,
    "date": "2027-01-02",
    "time": "17:15",
    "status": "upcoming",
@@ -1165,7 +1050,7 @@
   },
   {
    "id": 401876367,
-   "dayOffset": 1,
+   "dayOffset": 0,
    "date": "2027-01-02",
    "time": "18:00",
    "status": "upcoming",
@@ -1225,7 +1110,7 @@
   },
   {
    "id": 401900839,
-   "dayOffset": 1,
+   "dayOffset": 0,
    "date": "2027-01-02",
    "time": "18:30",
    "status": "upcoming",
@@ -1263,7 +1148,7 @@
   },
   {
    "id": 401875076,
-   "dayOffset": 1,
+   "dayOffset": 0,
    "date": "2027-01-02",
    "time": "19:00",
    "status": "upcoming",
@@ -1312,7 +1197,7 @@
   },
   {
    "id": 401882748,
-   "dayOffset": 1,
+   "dayOffset": 0,
    "date": "2027-01-02",
    "time": "19:30",
    "status": "upcoming",
@@ -1372,7 +1257,7 @@
   },
   {
    "id": 401878729,
-   "dayOffset": 1,
+   "dayOffset": 0,
    "date": "2027-01-02",
    "time": "19:30",
    "status": "upcoming",
@@ -1454,7 +1339,7 @@
   },
   {
    "id": 401874986,
-   "dayOffset": 1,
+   "dayOffset": 0,
    "date": "2027-01-02",
    "time": "21:45",
    "status": "upcoming",
@@ -1503,7 +1388,7 @@
   },
   {
    "id": 401882754,
-   "dayOffset": 1,
+   "dayOffset": 0,
    "date": "2027-01-02",
    "time": "22:00",
    "status": "upcoming",
@@ -1563,7 +1448,7 @@
   },
   {
    "id": 401876363,
-   "dayOffset": 1,
+   "dayOffset": 0,
    "date": "2027-01-02",
    "time": "22:00",
    "status": "upcoming",
@@ -1623,7 +1508,7 @@
   },
   {
    "id": 401876364,
-   "dayOffset": 1,
+   "dayOffset": 0,
    "date": "2027-01-02",
    "time": "22:00",
    "status": "upcoming",
@@ -1683,7 +1568,7 @@
   },
   {
    "id": 401876361,
-   "dayOffset": 1,
+   "dayOffset": 0,
    "date": "2027-01-02",
    "time": "22:00",
    "status": "upcoming",
@@ -1743,7 +1628,7 @@
   },
   {
    "id": 401876360,
-   "dayOffset": 1,
+   "dayOffset": 0,
    "date": "2027-01-02",
    "time": "22:00",
    "status": "upcoming",
@@ -1803,7 +1688,7 @@
   },
   {
    "id": 401885340,
-   "dayOffset": 1,
+   "dayOffset": 0,
    "date": "2027-01-02",
    "time": "22:30",
    "status": "upcoming",
@@ -1824,6 +1709,1053 @@
     "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/12215.png"
    },
    "stadium": "Estádio José Alvalade",
+   "broadcast": [
+    {
+     "badgeColor": "#5C2D91",
+     "channel": "beIN Sports",
+     "encryptionSystem": "Irdeto",
+     "free": false,
+     "frequency": 11013,
+     "polarization": "H",
+     "quality": "HD",
+     "satelliteId": "nilesat7",
+     "symbolRate": 27500
+    },
+    {
+     "badgeColor": "#5C2D91",
+     "channel": "beIN Sports",
+     "encryptionSystem": "Irdeto",
+     "free": false,
+     "frequency": 10810,
+     "polarization": "H",
+     "quality": "HD",
+     "satelliteId": "badr26",
+     "symbolRate": 27500
+    }
+   ],
+   "source": "espn"
+  },
+  {
+   "id": 401874793,
+   "dayOffset": 1,
+   "date": "2027-01-03",
+   "time": "13:30",
+   "status": "upcoming",
+   "competition": {
+    "code": "SA",
+    "name": "الدوري الإيطالي"
+   },
+   "homeTeam": {
+    "name": "إنتر",
+    "nameEn": "Internazionale",
+    "crest": "inter",
+    "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/110.png"
+   },
+   "awayTeam": {
+    "name": "ساسولو",
+    "nameEn": "Sassuolo",
+    "crest": "",
+    "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/3997.png"
+   },
+   "stadium": "San Siro",
+   "broadcast": [
+    {
+     "badgeColor": "#0B6E4F",
+     "channel": "Abu Dhabi Sports",
+     "encryptionSystem": "Irdeto",
+     "free": false,
+     "frequency": 11411,
+     "polarization": "H",
+     "quality": "HD",
+     "satelliteId": "nilesat7",
+     "symbolRate": 30000
+    },
+    {
+     "badgeColor": "#0EA5E9",
+     "channel": "Arena Sport 1",
+     "encryptionSystem": "Conax",
+     "free": false,
+     "frequency": 11366,
+     "polarization": "V",
+     "quality": "HD",
+     "satelliteId": "eutelsat16",
+     "symbolRate": 30000
+    }
+   ],
+   "source": "espn"
+  },
+  {
+   "id": 401882747,
+   "dayOffset": 1,
+   "date": "2027-01-03",
+   "time": "15:00",
+   "status": "upcoming",
+   "competition": {
+    "code": "PD",
+    "name": "الدوري الإسباني"
+   },
+   "homeTeam": {
+    "name": "فياريال",
+    "nameEn": "Villarreal",
+    "crest": "feed_27ac674b21",
+    "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/102.png"
+   },
+   "awayTeam": {
+    "name": "إشبيلية",
+    "nameEn": "Sevilla",
+    "crest": "sevilla",
+    "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/243.png"
+   },
+   "stadium": "Estadio de la Cerámica",
+   "broadcast": [
+    {
+     "badgeColor": "#5C2D91",
+     "channel": "beIN Sports",
+     "encryptionSystem": "Irdeto",
+     "free": false,
+     "frequency": 11013,
+     "polarization": "H",
+     "quality": "HD",
+     "satelliteId": "nilesat7",
+     "symbolRate": 27500
+    },
+    {
+     "badgeColor": "#5C2D91",
+     "channel": "beIN Sports",
+     "encryptionSystem": "Irdeto",
+     "free": false,
+     "frequency": 10810,
+     "polarization": "H",
+     "quality": "HD",
+     "satelliteId": "badr26",
+     "symbolRate": 27500
+    },
+    {
+     "badgeColor": "#0EA5E9",
+     "channel": "Arena Sport 1",
+     "encryptionSystem": "Conax",
+     "free": false,
+     "frequency": 11366,
+     "polarization": "V",
+     "quality": "HD",
+     "satelliteId": "eutelsat16",
+     "symbolRate": 30000
+    }
+   ],
+   "source": "espn"
+  },
+  {
+   "id": 401879183,
+   "dayOffset": 1,
+   "date": "2027-01-03",
+   "time": "16:00",
+   "status": "upcoming",
+   "competition": {
+    "code": "PL",
+    "name": "الدوري الإنجليزي"
+   },
+   "homeTeam": {
+    "name": "تشيلسي",
+    "nameEn": "Chelsea",
+    "crest": "chelsea",
+    "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/363.png"
+   },
+   "awayTeam": {
+    "name": "نيوكاسل يونايتد",
+    "nameEn": "Newcastle United",
+    "crest": "",
+    "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/361.png"
+   },
+   "stadium": "Stamford Bridge",
+   "broadcast": [
+    {
+     "badgeColor": "#5C2D91",
+     "channel": "beIN Sports",
+     "encryptionSystem": "Irdeto",
+     "free": false,
+     "frequency": 11013,
+     "polarization": "H",
+     "quality": "HD",
+     "satelliteId": "nilesat7",
+     "symbolRate": 27500
+    },
+    {
+     "badgeColor": "#5C2D91",
+     "channel": "beIN Sports",
+     "encryptionSystem": "Irdeto",
+     "free": false,
+     "frequency": 10810,
+     "polarization": "H",
+     "quality": "HD",
+     "satelliteId": "badr26",
+     "symbolRate": 27500
+    },
+    {
+     "badgeColor": "#239F40",
+     "channel": "IRIB Varzesh",
+     "encryptionSystem": "",
+     "free": true,
+     "frequency": 11564,
+     "polarization": "H",
+     "quality": "HD",
+     "satelliteId": "eutelsat21",
+     "symbolRate": 4000
+    },
+    {
+     "badgeColor": "#0057B8",
+     "channel": "Polsat Sport",
+     "encryptionSystem": "Nagra",
+     "free": false,
+     "frequency": 12265,
+     "polarization": "V",
+     "quality": "HD",
+     "satelliteId": "hotbird13",
+     "symbolRate": 27500
+    },
+    {
+     "badgeColor": "#F26522",
+     "channel": "Sport 1",
+     "encryptionSystem": "Conax",
+     "free": false,
+     "frequency": 10972,
+     "polarization": "V",
+     "quality": "HD",
+     "satelliteId": "amos4",
+     "symbolRate": 30000
+    }
+   ],
+   "source": "espn"
+  },
+  {
+   "id": 401874830,
+   "dayOffset": 1,
+   "date": "2027-01-03",
+   "time": "16:00",
+   "status": "upcoming",
+   "competition": {
+    "code": "SA",
+    "name": "الدوري الإيطالي"
+   },
+   "homeTeam": {
+    "name": "كومو",
+    "nameEn": "Como",
+    "crest": "",
+    "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/2572.png"
+   },
+   "awayTeam": {
+    "name": "ليتشي",
+    "nameEn": "Lecce",
+    "crest": "",
+    "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/113.png"
+   },
+   "stadium": "Giuseppe Sinigaglia",
+   "broadcast": [
+    {
+     "badgeColor": "#0B6E4F",
+     "channel": "Abu Dhabi Sports",
+     "encryptionSystem": "Irdeto",
+     "free": false,
+     "frequency": 11411,
+     "polarization": "H",
+     "quality": "HD",
+     "satelliteId": "nilesat7",
+     "symbolRate": 30000
+    },
+    {
+     "badgeColor": "#0EA5E9",
+     "channel": "Arena Sport 1",
+     "encryptionSystem": "Conax",
+     "free": false,
+     "frequency": 11366,
+     "polarization": "V",
+     "quality": "HD",
+     "satelliteId": "eutelsat16",
+     "symbolRate": 30000
+    }
+   ],
+   "source": "espn"
+  },
+  {
+   "id": 401874770,
+   "dayOffset": 1,
+   "date": "2027-01-03",
+   "time": "16:00",
+   "status": "upcoming",
+   "competition": {
+    "code": "SA",
+    "name": "الدوري الإيطالي"
+   },
+   "homeTeam": {
+    "name": "أودينيزي",
+    "nameEn": "Udinese",
+    "crest": "",
+    "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/118.png"
+   },
+   "awayTeam": {
+    "name": "أتالانتا",
+    "nameEn": "Atalanta",
+    "crest": "feed_e341c0b208",
+    "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/105.png"
+   },
+   "stadium": "Stadio Friuli",
+   "broadcast": [
+    {
+     "badgeColor": "#0B6E4F",
+     "channel": "Abu Dhabi Sports",
+     "encryptionSystem": "Irdeto",
+     "free": false,
+     "frequency": 11411,
+     "polarization": "H",
+     "quality": "HD",
+     "satelliteId": "nilesat7",
+     "symbolRate": 30000
+    },
+    {
+     "badgeColor": "#0EA5E9",
+     "channel": "Arena Sport 1",
+     "encryptionSystem": "Conax",
+     "free": false,
+     "frequency": 11366,
+     "polarization": "V",
+     "quality": "HD",
+     "satelliteId": "eutelsat16",
+     "symbolRate": 30000
+    }
+   ],
+   "source": "espn"
+  },
+  {
+   "id": 401876366,
+   "dayOffset": 1,
+   "date": "2027-01-03",
+   "time": "16:00",
+   "status": "upcoming",
+   "competition": {
+    "code": "FL1",
+    "name": "الدوري الفرنسي"
+   },
+   "homeTeam": {
+    "name": "Le Mans",
+    "nameEn": "Le Mans",
+    "crest": "",
+    "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/2697.png"
+   },
+   "awayTeam": {
+    "name": "ليون",
+    "nameEn": "Lyon",
+    "crest": "feed_debecab907",
+    "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/167.png"
+   },
+   "stadium": "Stade Marie-Marvingt",
+   "broadcast": [
+    {
+     "badgeColor": "#5C2D91",
+     "channel": "beIN Sports",
+     "encryptionSystem": "Irdeto",
+     "free": false,
+     "frequency": 11013,
+     "polarization": "H",
+     "quality": "HD",
+     "satelliteId": "nilesat7",
+     "symbolRate": 27500
+    },
+    {
+     "badgeColor": "#5C2D91",
+     "channel": "beIN Sports",
+     "encryptionSystem": "Irdeto",
+     "free": false,
+     "frequency": 10810,
+     "polarization": "H",
+     "quality": "HD",
+     "satelliteId": "badr26",
+     "symbolRate": 27500
+    },
+    {
+     "badgeColor": "#0EA5E9",
+     "channel": "Arena Sport 1",
+     "encryptionSystem": "Conax",
+     "free": false,
+     "frequency": 11366,
+     "polarization": "V",
+     "quality": "HD",
+     "satelliteId": "eutelsat16",
+     "symbolRate": 30000
+    }
+   ],
+   "source": "espn"
+  },
+  {
+   "id": 401882749,
+   "dayOffset": 1,
+   "date": "2027-01-03",
+   "time": "17:15",
+   "status": "upcoming",
+   "competition": {
+    "code": "PD",
+    "name": "الدوري الإسباني"
+   },
+   "homeTeam": {
+    "name": "ريال مدريد",
+    "nameEn": "Real Madrid",
+    "crest": "real_madrid",
+    "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/86.png"
+   },
+   "awayTeam": {
+    "name": "خيتافي",
+    "nameEn": "Getafe",
+    "crest": "feed_7273a8875a",
+    "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/2922.png"
+   },
+   "stadium": "Santiago Bernabéu",
+   "broadcast": [
+    {
+     "badgeColor": "#5C2D91",
+     "channel": "beIN Sports",
+     "encryptionSystem": "Irdeto",
+     "free": false,
+     "frequency": 11013,
+     "polarization": "H",
+     "quality": "HD",
+     "satelliteId": "nilesat7",
+     "symbolRate": 27500
+    },
+    {
+     "badgeColor": "#5C2D91",
+     "channel": "beIN Sports",
+     "encryptionSystem": "Irdeto",
+     "free": false,
+     "frequency": 10810,
+     "polarization": "H",
+     "quality": "HD",
+     "satelliteId": "badr26",
+     "symbolRate": 27500
+    },
+    {
+     "badgeColor": "#0EA5E9",
+     "channel": "Arena Sport 1",
+     "encryptionSystem": "Conax",
+     "free": false,
+     "frequency": 11366,
+     "polarization": "V",
+     "quality": "HD",
+     "satelliteId": "eutelsat16",
+     "symbolRate": 30000
+    }
+   ],
+   "source": "espn"
+  },
+  {
+   "id": 401885353,
+   "dayOffset": 1,
+   "date": "2027-01-03",
+   "time": "17:30",
+   "status": "upcoming",
+   "competition": {
+    "code": "POR",
+    "name": "الدوري البرتغالي"
+   },
+   "homeTeam": {
+    "name": "موريرينسي",
+    "nameEn": "Moreirense",
+    "crest": "feed_07727bed66",
+    "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/3696.png"
+   },
+   "awayTeam": {
+    "name": "Académico de Viseu",
+    "nameEn": "Académico de Viseu",
+    "crest": "",
+    "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/21607.png"
+   },
+   "stadium": "Estádio Comendador Joaquim de Almeida Freitas",
+   "broadcast": [
+    {
+     "badgeColor": "#5C2D91",
+     "channel": "beIN Sports",
+     "encryptionSystem": "Irdeto",
+     "free": false,
+     "frequency": 11013,
+     "polarization": "H",
+     "quality": "HD",
+     "satelliteId": "nilesat7",
+     "symbolRate": 27500
+    },
+    {
+     "badgeColor": "#5C2D91",
+     "channel": "beIN Sports",
+     "encryptionSystem": "Irdeto",
+     "free": false,
+     "frequency": 10810,
+     "polarization": "H",
+     "quality": "HD",
+     "satelliteId": "badr26",
+     "symbolRate": 27500
+    }
+   ],
+   "source": "espn"
+  },
+  {
+   "id": 401876365,
+   "dayOffset": 1,
+   "date": "2027-01-03",
+   "time": "18:15",
+   "status": "upcoming",
+   "competition": {
+    "code": "FL1",
+    "name": "الدوري الفرنسي"
+   },
+   "homeTeam": {
+    "name": "ليل",
+    "nameEn": "Lille",
+    "crest": "feed_c56e94a985",
+    "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/166.png"
+   },
+   "awayTeam": {
+    "name": "ستراسبورج",
+    "nameEn": "Strasbourg",
+    "crest": "",
+    "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/180.png"
+   },
+   "stadium": "Decathlon Arena - Stade Pierre-Mauroy",
+   "broadcast": [
+    {
+     "badgeColor": "#5C2D91",
+     "channel": "beIN Sports",
+     "encryptionSystem": "Irdeto",
+     "free": false,
+     "frequency": 11013,
+     "polarization": "H",
+     "quality": "HD",
+     "satelliteId": "nilesat7",
+     "symbolRate": 27500
+    },
+    {
+     "badgeColor": "#5C2D91",
+     "channel": "beIN Sports",
+     "encryptionSystem": "Irdeto",
+     "free": false,
+     "frequency": 10810,
+     "polarization": "H",
+     "quality": "HD",
+     "satelliteId": "badr26",
+     "symbolRate": 27500
+    },
+    {
+     "badgeColor": "#0EA5E9",
+     "channel": "Arena Sport 1",
+     "encryptionSystem": "Conax",
+     "free": false,
+     "frequency": 11366,
+     "polarization": "V",
+     "quality": "HD",
+     "satelliteId": "eutelsat16",
+     "symbolRate": 30000
+    }
+   ],
+   "source": "espn"
+  },
+  {
+   "id": 401876362,
+   "dayOffset": 1,
+   "date": "2027-01-03",
+   "time": "18:15",
+   "status": "upcoming",
+   "competition": {
+    "code": "FL1",
+    "name": "الدوري الفرنسي"
+   },
+   "homeTeam": {
+    "name": "باريس إف سي",
+    "nameEn": "Paris FC",
+    "crest": "",
+    "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/6851.png"
+   },
+   "awayTeam": {
+    "name": "Le Havre AC",
+    "nameEn": "Le Havre AC",
+    "crest": "",
+    "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/3236.png"
+   },
+   "stadium": "Stade Jean Bouin",
+   "broadcast": [
+    {
+     "badgeColor": "#5C2D91",
+     "channel": "beIN Sports",
+     "encryptionSystem": "Irdeto",
+     "free": false,
+     "frequency": 11013,
+     "polarization": "H",
+     "quality": "HD",
+     "satelliteId": "nilesat7",
+     "symbolRate": 27500
+    },
+    {
+     "badgeColor": "#5C2D91",
+     "channel": "beIN Sports",
+     "encryptionSystem": "Irdeto",
+     "free": false,
+     "frequency": 10810,
+     "polarization": "H",
+     "quality": "HD",
+     "satelliteId": "badr26",
+     "symbolRate": 27500
+    },
+    {
+     "badgeColor": "#0EA5E9",
+     "channel": "Arena Sport 1",
+     "encryptionSystem": "Conax",
+     "free": false,
+     "frequency": 11366,
+     "polarization": "V",
+     "quality": "HD",
+     "satelliteId": "eutelsat16",
+     "symbolRate": 30000
+    }
+   ],
+   "source": "espn"
+  },
+  {
+   "id": 401879180,
+   "dayOffset": 1,
+   "date": "2027-01-03",
+   "time": "18:30",
+   "status": "upcoming",
+   "competition": {
+    "code": "PL",
+    "name": "الدوري الإنجليزي"
+   },
+   "homeTeam": {
+    "name": "مانشستر سيتي",
+    "nameEn": "Manchester City",
+    "crest": "man_city",
+    "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/382.png"
+   },
+   "awayTeam": {
+    "name": "توتنهام",
+    "nameEn": "Tottenham Hotspur",
+    "crest": "feed_97b4fdb3df",
+    "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/367.png"
+   },
+   "stadium": "Etihad Stadium",
+   "broadcast": [
+    {
+     "badgeColor": "#5C2D91",
+     "channel": "beIN Sports",
+     "encryptionSystem": "Irdeto",
+     "free": false,
+     "frequency": 11013,
+     "polarization": "H",
+     "quality": "HD",
+     "satelliteId": "nilesat7",
+     "symbolRate": 27500
+    },
+    {
+     "badgeColor": "#5C2D91",
+     "channel": "beIN Sports",
+     "encryptionSystem": "Irdeto",
+     "free": false,
+     "frequency": 10810,
+     "polarization": "H",
+     "quality": "HD",
+     "satelliteId": "badr26",
+     "symbolRate": 27500
+    },
+    {
+     "badgeColor": "#239F40",
+     "channel": "IRIB Varzesh",
+     "encryptionSystem": "",
+     "free": true,
+     "frequency": 11564,
+     "polarization": "H",
+     "quality": "HD",
+     "satelliteId": "eutelsat21",
+     "symbolRate": 4000
+    },
+    {
+     "badgeColor": "#0057B8",
+     "channel": "Polsat Sport",
+     "encryptionSystem": "Nagra",
+     "free": false,
+     "frequency": 12265,
+     "polarization": "V",
+     "quality": "HD",
+     "satelliteId": "hotbird13",
+     "symbolRate": 27500
+    },
+    {
+     "badgeColor": "#F26522",
+     "channel": "Sport 1",
+     "encryptionSystem": "Conax",
+     "free": false,
+     "frequency": 10972,
+     "polarization": "V",
+     "quality": "HD",
+     "satelliteId": "amos4",
+     "symbolRate": 30000
+    }
+   ],
+   "source": "espn"
+  },
+  {
+   "id": 401875020,
+   "dayOffset": 1,
+   "date": "2027-01-03",
+   "time": "19:00",
+   "status": "upcoming",
+   "competition": {
+    "code": "SA",
+    "name": "الدوري الإيطالي"
+   },
+   "homeTeam": {
+    "name": "بارما",
+    "nameEn": "Parma",
+    "crest": "feed_85bf516cb6",
+    "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/115.png"
+   },
+   "awayTeam": {
+    "name": "نابولي",
+    "nameEn": "Napoli",
+    "crest": "feed_c600c031a1",
+    "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/114.png"
+   },
+   "stadium": "Ennio Tardini",
+   "broadcast": [
+    {
+     "badgeColor": "#0B6E4F",
+     "channel": "Abu Dhabi Sports",
+     "encryptionSystem": "Irdeto",
+     "free": false,
+     "frequency": 11411,
+     "polarization": "H",
+     "quality": "HD",
+     "satelliteId": "nilesat7",
+     "symbolRate": 30000
+    },
+    {
+     "badgeColor": "#0EA5E9",
+     "channel": "Arena Sport 1",
+     "encryptionSystem": "Conax",
+     "free": false,
+     "frequency": 11366,
+     "polarization": "V",
+     "quality": "HD",
+     "satelliteId": "eutelsat16",
+     "symbolRate": 30000
+    }
+   ],
+   "source": "espn"
+  },
+  {
+   "id": 401882752,
+   "dayOffset": 1,
+   "date": "2027-01-03",
+   "time": "19:30",
+   "status": "upcoming",
+   "competition": {
+    "code": "PD",
+    "name": "الدوري الإسباني"
+   },
+   "homeTeam": {
+    "name": "مالاجا",
+    "nameEn": "Málaga",
+    "crest": "feed_9282ad4f29",
+    "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/99.png"
+   },
+   "awayTeam": {
+    "name": "إلتشي",
+    "nameEn": "Elche",
+    "crest": "",
+    "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/3751.png"
+   },
+   "stadium": "La Rosaleda",
+   "broadcast": [
+    {
+     "badgeColor": "#5C2D91",
+     "channel": "beIN Sports",
+     "encryptionSystem": "Irdeto",
+     "free": false,
+     "frequency": 11013,
+     "polarization": "H",
+     "quality": "HD",
+     "satelliteId": "nilesat7",
+     "symbolRate": 27500
+    },
+    {
+     "badgeColor": "#5C2D91",
+     "channel": "beIN Sports",
+     "encryptionSystem": "Irdeto",
+     "free": false,
+     "frequency": 10810,
+     "polarization": "H",
+     "quality": "HD",
+     "satelliteId": "badr26",
+     "symbolRate": 27500
+    },
+    {
+     "badgeColor": "#0EA5E9",
+     "channel": "Arena Sport 1",
+     "encryptionSystem": "Conax",
+     "free": false,
+     "frequency": 11366,
+     "polarization": "V",
+     "quality": "HD",
+     "satelliteId": "eutelsat16",
+     "symbolRate": 30000
+    }
+   ],
+   "source": "espn"
+  },
+  {
+   "id": 401882751,
+   "dayOffset": 1,
+   "date": "2027-01-03",
+   "time": "19:30",
+   "status": "upcoming",
+   "competition": {
+    "code": "PD",
+    "name": "الدوري الإسباني"
+   },
+   "homeTeam": {
+    "name": "Racing Santander",
+    "nameEn": "Racing Santander",
+    "crest": "",
+    "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/87.png"
+   },
+   "awayTeam": {
+    "name": "أتلتيك بيلباو",
+    "nameEn": "Athletic Club",
+    "crest": "feed_0587f59e01",
+    "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/93.png"
+   },
+   "stadium": "El Sardineros",
+   "broadcast": [
+    {
+     "badgeColor": "#5C2D91",
+     "channel": "beIN Sports",
+     "encryptionSystem": "Irdeto",
+     "free": false,
+     "frequency": 11013,
+     "polarization": "H",
+     "quality": "HD",
+     "satelliteId": "nilesat7",
+     "symbolRate": 27500
+    },
+    {
+     "badgeColor": "#5C2D91",
+     "channel": "beIN Sports",
+     "encryptionSystem": "Irdeto",
+     "free": false,
+     "frequency": 10810,
+     "polarization": "H",
+     "quality": "HD",
+     "satelliteId": "badr26",
+     "symbolRate": 27500
+    },
+    {
+     "badgeColor": "#0EA5E9",
+     "channel": "Arena Sport 1",
+     "encryptionSystem": "Conax",
+     "free": false,
+     "frequency": 11366,
+     "polarization": "V",
+     "quality": "HD",
+     "satelliteId": "eutelsat16",
+     "symbolRate": 30000
+    }
+   ],
+   "source": "espn"
+  },
+  {
+   "id": 401875000,
+   "dayOffset": 1,
+   "date": "2027-01-03",
+   "time": "21:45",
+   "status": "upcoming",
+   "competition": {
+    "code": "SA",
+    "name": "الدوري الإيطالي"
+   },
+   "homeTeam": {
+    "name": "بولونيا",
+    "nameEn": "Bologna",
+    "crest": "feed_7014d01819",
+    "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/107.png"
+   },
+   "awayTeam": {
+    "name": "يوفنتوس",
+    "nameEn": "Juventus",
+    "crest": "juventus",
+    "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/111.png"
+   },
+   "stadium": "Renato Dall'Ara",
+   "broadcast": [
+    {
+     "badgeColor": "#0B6E4F",
+     "channel": "Abu Dhabi Sports",
+     "encryptionSystem": "Irdeto",
+     "free": false,
+     "frequency": 11411,
+     "polarization": "H",
+     "quality": "HD",
+     "satelliteId": "nilesat7",
+     "symbolRate": 30000
+    },
+    {
+     "badgeColor": "#0EA5E9",
+     "channel": "Arena Sport 1",
+     "encryptionSystem": "Conax",
+     "free": false,
+     "frequency": 11366,
+     "polarization": "V",
+     "quality": "HD",
+     "satelliteId": "eutelsat16",
+     "symbolRate": 30000
+    }
+   ],
+   "source": "espn"
+  },
+  {
+   "id": 401876359,
+   "dayOffset": 1,
+   "date": "2027-01-03",
+   "time": "21:45",
+   "status": "upcoming",
+   "competition": {
+    "code": "FL1",
+    "name": "الدوري الفرنسي"
+   },
+   "homeTeam": {
+    "name": "لانس",
+    "nameEn": "Lens",
+    "crest": "",
+    "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/175.png"
+   },
+   "awayTeam": {
+    "name": "باريس سان جيرمان",
+    "nameEn": "Paris Saint-Germain",
+    "crest": "psg",
+    "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/160.png"
+   },
+   "stadium": "Stade Bollaert-Delelis",
+   "broadcast": [
+    {
+     "badgeColor": "#5C2D91",
+     "channel": "beIN Sports",
+     "encryptionSystem": "Irdeto",
+     "free": false,
+     "frequency": 11013,
+     "polarization": "H",
+     "quality": "HD",
+     "satelliteId": "nilesat7",
+     "symbolRate": 27500
+    },
+    {
+     "badgeColor": "#5C2D91",
+     "channel": "beIN Sports",
+     "encryptionSystem": "Irdeto",
+     "free": false,
+     "frequency": 10810,
+     "polarization": "H",
+     "quality": "HD",
+     "satelliteId": "badr26",
+     "symbolRate": 27500
+    },
+    {
+     "badgeColor": "#0EA5E9",
+     "channel": "Arena Sport 1",
+     "encryptionSystem": "Conax",
+     "free": false,
+     "frequency": 11366,
+     "polarization": "V",
+     "quality": "HD",
+     "satelliteId": "eutelsat16",
+     "symbolRate": 30000
+    }
+   ],
+   "source": "espn"
+  },
+  {
+   "id": 401882755,
+   "dayOffset": 1,
+   "date": "2027-01-03",
+   "time": "22:00",
+   "status": "upcoming",
+   "competition": {
+    "code": "PD",
+    "name": "الدوري الإسباني"
+   },
+   "homeTeam": {
+    "name": "سيلتا فيجو",
+    "nameEn": "Celta Vigo",
+    "crest": "feed_720795a0f3",
+    "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/85.png"
+   },
+   "awayTeam": {
+    "name": "ديبورتيفو لاكورونيا",
+    "nameEn": "Deportivo",
+    "crest": "feed_21785764ef",
+    "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/90.png"
+   },
+   "stadium": "Balaidos",
+   "broadcast": [
+    {
+     "badgeColor": "#5C2D91",
+     "channel": "beIN Sports",
+     "encryptionSystem": "Irdeto",
+     "free": false,
+     "frequency": 11013,
+     "polarization": "H",
+     "quality": "HD",
+     "satelliteId": "nilesat7",
+     "symbolRate": 27500
+    },
+    {
+     "badgeColor": "#5C2D91",
+     "channel": "beIN Sports",
+     "encryptionSystem": "Irdeto",
+     "free": false,
+     "frequency": 10810,
+     "polarization": "H",
+     "quality": "HD",
+     "satelliteId": "badr26",
+     "symbolRate": 27500
+    },
+    {
+     "badgeColor": "#0EA5E9",
+     "channel": "Arena Sport 1",
+     "encryptionSystem": "Conax",
+     "free": false,
+     "frequency": 11366,
+     "polarization": "V",
+     "quality": "HD",
+     "satelliteId": "eutelsat16",
+     "symbolRate": 30000
+    }
+   ],
+   "source": "espn"
+  },
+  {
+   "id": 401885349,
+   "dayOffset": 1,
+   "date": "2027-01-03",
+   "time": "22:30",
+   "status": "upcoming",
+   "competition": {
+    "code": "POR",
+    "name": "الدوري البرتغالي"
+   },
+   "homeTeam": {
+    "name": "فيتوريا جيمارايش",
+    "nameEn": "Vitória de Guimaraes",
+    "crest": "feed_dd23ce67db",
+    "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/5309.png"
+   },
+   "awayTeam": {
+    "name": "Rio Ave",
+    "nameEn": "Rio Ave",
+    "crest": "",
+    "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/3822.png"
+   },
+   "stadium": "Estádio D. Afonso Henriques",
    "broadcast": [
     {
      "badgeColor": "#5C2D91",
