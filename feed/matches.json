@@ -1,7 +1,7 @@
 {
  "meta": {
   "sample": false,
-  "generatedAt": "2027-01-02T04:50:41+02:00",
+  "generatedAt": "2027-01-02T17:11:15+02:00",
   "timezone": "Africa/Cairo",
   "source": "ESPN scoreboard (per-league) + TheSportsDB (Egyptian PL); broadcast channels: Tarkibti curated rights mapping",
   "note": "مباريات حقيقية — القنوات الناقلة حسب حقوق البث المعتادة لكل بطولة، ورقم قناة beIN الدقيق بيعلنه الناقل قبل الماتش.",
@@ -218,7 +218,7 @@
    "dayOffset": 0,
    "date": "2027-01-02",
    "time": "13:30",
-   "status": "upcoming",
+   "status": "finished",
    "competition": {
     "code": "SA",
     "name": "الدوري الإيطالي"
@@ -260,14 +260,15 @@
      "symbolRate": 30000
     }
    ],
-   "source": "espn"
+   "source": "espn",
+   "score": "2 - 1"
   },
   {
    "id": 401878728,
    "dayOffset": 0,
    "date": "2027-01-02",
    "time": "14:30",
-   "status": "upcoming",
+   "status": "finished",
    "competition": {
     "code": "PL",
     "name": "الدوري الإنجليزي"
@@ -342,14 +343,15 @@
      "symbolRate": 30000
     }
    ],
-   "source": "espn"
+   "source": "espn",
+   "score": "4 - 2"
   },
   {
    "id": 401882750,
    "dayOffset": 0,
    "date": "2027-01-02",
    "time": "15:00",
-   "status": "upcoming",
+   "status": "finished",
    "competition": {
     "code": "PD",
     "name": "الدوري الإسباني"
@@ -402,14 +404,15 @@
      "symbolRate": 30000
     }
    ],
-   "source": "espn"
+   "source": "espn",
+   "score": "1 - 2"
   },
   {
    "id": 401900841,
    "dayOffset": 0,
    "date": "2027-01-02",
    "time": "15:30",
-   "status": "upcoming",
+   "status": "live",
    "competition": {
     "code": "KSA",
     "name": "الدوري السعودي"
@@ -440,14 +443,16 @@
      "symbolRate": 27500
     }
    ],
-   "source": "espn"
+   "source": "espn",
+   "score": "3 - 1",
+   "minute": "79'"
   },
   {
    "id": 401875014,
    "dayOffset": 0,
    "date": "2027-01-02",
    "time": "16:00",
-   "status": "upcoming",
+   "status": "live",
    "competition": {
     "code": "SA",
     "name": "الدوري الإيطالي"
@@ -489,14 +494,16 @@
      "symbolRate": 30000
     }
    ],
-   "source": "espn"
+   "source": "espn",
+   "score": "2 - 1",
+   "minute": "49'"
   },
   {
    "id": 401875042,
    "dayOffset": 0,
    "date": "2027-01-02",
    "time": "16:00",
-   "status": "upcoming",
+   "status": "live",
    "competition": {
     "code": "SA",
     "name": "الدوري الإيطالي"
@@ -538,14 +545,16 @@
      "symbolRate": 30000
     }
    ],
-   "source": "espn"
+   "source": "espn",
+   "score": "1 - 1",
+   "minute": "50'"
   },
   {
    "id": 401900438,
    "dayOffset": 0,
    "date": "2027-01-02",
    "time": "16:55",
-   "status": "upcoming",
+   "status": "finished",
    "competition": {
     "code": "KSA",
     "name": "الدوري السعودي"
@@ -576,14 +585,15 @@
      "symbolRate": 27500
     }
    ],
-   "source": "espn"
+   "source": "espn",
+   "score": "0 - 0"
   },
   {
    "id": 401879185,
    "dayOffset": 0,
    "date": "2027-01-02",
    "time": "17:00",
-   "status": "upcoming",
+   "status": "live",
    "competition": {
     "code": "PL",
     "name": "الدوري الإنجليزي"
@@ -658,14 +668,16 @@
      "symbolRate": 30000
     }
    ],
-   "source": "espn"
+   "source": "espn",
+   "score": "0 - 0",
+   "minute": "10'"
   },
   {
    "id": 401879184,
    "dayOffset": 0,
    "date": "2027-01-02",
    "time": "17:00",
-   "status": "upcoming",
+   "status": "live",
    "competition": {
     "code": "PL",
     "name": "الدوري الإنجليزي"
@@ -740,14 +752,16 @@
      "symbolRate": 30000
     }
    ],
-   "source": "espn"
+   "source": "espn",
+   "score": "0 - 1",
+   "minute": "11'"
   },
   {
    "id": 401879181,
    "dayOffset": 0,
    "date": "2027-01-02",
    "time": "17:00",
-   "status": "upcoming",
+   "status": "live",
    "competition": {
     "code": "PL",
     "name": "الدوري الإنجليزي"
@@ -822,14 +836,16 @@
      "symbolRate": 30000
     }
    ],
-   "source": "espn"
+   "source": "espn",
+   "score": "0 - 0",
+   "minute": "11'"
   },
   {
    "id": 401879179,
    "dayOffset": 0,
    "date": "2027-01-02",
    "time": "17:00",
-   "status": "upcoming",
+   "status": "live",
    "competition": {
     "code": "PL",
     "name": "الدوري الإنجليزي"
@@ -904,14 +920,16 @@
      "symbolRate": 30000
     }
    ],
-   "source": "espn"
+   "source": "espn",
+   "score": "0 - 0",
+   "minute": "11'"
   },
   {
    "id": 401879178,
    "dayOffset": 0,
    "date": "2027-01-02",
    "time": "17:00",
-   "status": "upcoming",
+   "status": "live",
    "competition": {
     "code": "PL",
     "name": "الدوري الإنجليزي"
@@ -986,7 +1004,9 @@
      "symbolRate": 30000
     }
    ],
-   "source": "espn"
+   "source": "espn",
+   "score": "0 - 0",
+   "minute": "9'"
   },
   {
    "id": 401882753,
